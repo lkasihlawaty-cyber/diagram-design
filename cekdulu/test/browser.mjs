@@ -90,9 +90,46 @@ const tests = {
   },
   async 'beranda: menu HP dan pesan yang bisa diperiksa'() {
     const c = await ctx(), p = await open(c, 'index.html');
-    await p.locator('.menu summary').click(); assert.equal(await p.locator('.menu a:visible').count(), 7); await p.locator('.menu summary').click();
+    await p.locator('.menu summary').click(); assert.equal(await p.locator('.menu a:visible').count(), 8); await p.locator('.menu summary').click();
     const seen = new Set(); for (let i = 0; i < 5; i++) { await p.locator('.mark').nth(i).click(); seen.add(await p.locator('.clue').innerText()); } assert.equal(seen.size, 5);
   },
+  async 'periksa pesan: stabilo, penjelasan, langkah berikutnya, kode HTML tidak dijalankan'() {
+    const c = await ctx(), p = await open(c, 'periksa-pesan.html'), go = () => p.getByRole('button', { name: 'Periksa pesan' }).click(), out = p.locator('[data-scan-out]');
+    await go(); assert.equal(await out.isVisible(), false);
+    for (const [i, re] of [/OJK 157/, /hubungi bank Anda/, /polisi di 110/].entries()) { await p.locator('[data-sample]').nth(i).click(); assert.match(await out.locator('[data-next-t]').innerText(), re); assert.ok(await out.locator('mark').count() >= 2); assert.match(await out.locator('h2').innerText(), new RegExp(`Ada ${await out.locator('li').count()} hal`)); }
+    await p.fill('#pesan', '<img src=x onerror=alert(1)> Besok arisan ya'); assert.equal(await out.isVisible(), false); await go();
+    assert.match(await out.innerText(), /tidak berarti pesannya aman/); assert.equal(await out.locator('img').count(), 0); assert.match(await out.locator('[data-marked]').innerText(), /<img src=x/);
+  },
+  async 'dengarkan: membaca berurutan, jeda, berhenti; tersembunyi tanpa suara Indonesia'() {
+    for (const lang of ['id-ID', 'en-US']) {
+      const c = await ctx();
+      await c.addInitScript((l) => { const said = []; let cur; window.said = said; window.fin = () => cur.onend(); window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } }; Object.defineProperty(window, 'speechSynthesis', { value: { cancel() {}, getVoices: () => [{ lang: l, localService: true }], speak(u) { cur = u; said.push(u.text); }, addEventListener() {} } }); }, lang);
+      const p = await open(c, modules[0].file), b = p.locator('.listen button');
+      if (lang === 'en-US') { assert.equal(await b.count(), 0); continue; }
+      await b.first().click(); await p.evaluate(() => fin()); assert.equal(await p.evaluate(() => said.length), 2); assert.equal(await p.locator('.reading').count(), 1); assert.equal(await b.first().innerText(), 'Jeda');
+      await b.first().click(); assert.equal(await p.locator('.reading').count(), 0); await b.first().click(); assert.ok(await p.evaluate(() => said[2] === said[1]));
+      await p.evaluate(() => { for (let i = 0; i < 400 && document.querySelector('.reading'); i++) fin(); }); assert.equal(await b.first().innerText(), 'Dengarkan modul ini');
+      assert.ok(await p.evaluate(() => said.every((t) => t.trim()) && !said.some((t) => /Periksa jawaban|WhatsApp|Lihat jawaban/.test(t))));
+    }
+  },
+  async 'berbagi WhatsApp: tautan utuh'() {
+    const c = await ctx();
+    for (const f of [...modules.map((m) => m.file), 'lembar.html']) { const p = await open(c, f), t = new URL(await p.locator('[data-wa]').getAttribute('href')).searchParams.get('text'); assert.ok(t.length > 80 && t.includes('#CEKDULU') && !/[<>]|undefined|\\n/.test(t), f); await p.close(); }
+  },
+  ...Object.fromEntries(['', '-padat'].map((v) => [`Google Sites${v}: satu kode berfungsi di bingkai yang sangat dibatasi`, async () => {
+    const code = readFileSync(new URL(`../google-sites/kode-google-sites${v}.txt`, import.meta.url), 'utf8'), c = await ctx(), h = await c.newPage(), errs = [];
+    h.on('pageerror', (e) => errs.push(e.message)); await h.route('https://fonts.*/**', (r) => r.abort());
+    await h.setContent('<iframe sandbox="allow-scripts allow-popups" style="width:100%;height:760px;border:0"></iframe>');
+    await h.evaluate((x) => { document.querySelector('iframe').srcdoc = x; }, code);
+    const f = h.frameLocator('iframe'), menu = async (n) => { await f.locator('.menu summary').click(); await f.locator('.menu nav').getByRole('link', { name: n, exact: true }).click(); };
+    await menu('Kuis'); for (const [i, q] of quiz.entries()) { await answer(f.locator('[data-step]').nth(i), right(q)); await f.locator('.stepnav .main').click(); } assert.equal(await f.locator('[data-score]').innerText(), '10 dari 10 jawaban tepat');
+    await menu('Kalkulator'); await f.locator('#pokok').fill('2000000'); await f.getByRole('button', { name: 'Hitung' }).click(); assert.equal(await f.locator('[data-v=biaya]').innerText(), 'Rp230.000');
+    await menu('Periksa Pesan'); await f.locator('#pesan').fill('pasti cair'); await f.getByRole('button', { name: 'Periksa pesan' }).click(); assert.equal(await f.locator('[data-marked] mark').count(), 1);
+    await f.locator('[data-found] a').click(); assert.match(await f.locator('h1').innerText(), /tanda-tanda/i); assert.ok(await f.locator('#tanda-7').isVisible());
+    await menu('Belajar'); const n = await f.locator('.mod-list h2 a').count(); assert.equal(n, 5);
+    for (const t of await f.locator('template[data-page]').evaluateAll((x) => x.map((e) => e.dataset.page))) { await f.locator('body').evaluate((_, u) => { const a = document.createElement('a'); a.href = u; document.body.append(a); a.click(); a.remove(); }, t); assert.equal(await f.locator('h1').count(), 1, t); }
+    assert.deepEqual(errs, []);
+  }])),
   async 'papan ketik: soal bisa dijawab tanpa tetikus'() {
     const c = await ctx(), p = await open(c, 'kuis.html');
     await p.locator('input').first().focus(); await p.keyboard.press('ArrowDown'); await p.keyboard.press('ArrowDown'); await p.keyboard.press('Tab'); await p.keyboard.press('Enter');
@@ -103,7 +140,8 @@ const tests = {
     const s = await open(c, 'skenario.html'); assert.equal(await s.locator('.scen:visible').count(), 6); await s.locator('.key summary').first().click(); assert.ok(await s.locator('.after').first().isVisible());
     const k = await open(c, 'kuis.html'); assert.equal(await k.locator('.q:visible').count(), 10);
     const l = await open(c, 'cek-sebelum-pinjam.html'); assert.equal(await l.locator('.why:visible').count(), 9); assert.equal(await l.getByRole('button', { name: 'Lihat hasil' }).count(), 0);
-    const m = await open(c, 'index.html'); await m.locator('.menu summary').click(); assert.equal(await m.locator('.menu a:visible').count(), 7);
+    const m = await open(c, 'index.html'); await m.locator('.menu summary').click(); assert.equal(await m.locator('.menu a:visible').count(), 8);
+    const q = await open(c, 'periksa-pesan.html'); assert.equal(await q.locator('textarea:visible').count(), 0); assert.ok(await q.locator('.rules > div:visible').count() >= 9);
   },
 };
 for (const w of [320, 390, 768, 1024, 1280, 1920]) tests[`lebar ${w}: tidak ada yang meluber`] = async () => {
@@ -121,6 +159,7 @@ if (process.env.AXE && existsSync(process.env.AXE)) tests['aksesibilitas (axe): 
   for (const f of readdirSync(dist).filter((x) => x.endsWith('.html'))) { const p = await open(c, f); await scan(p, f); await p.close(); }
   for (const f of ['skenario.html', 'kuis.html']) for (const i of [0, 2]) { const p = await open(c, f); await answer(p.locator('[data-step]').first(), i); await scan(p, `${f} jawaban ${i}`); await p.close(); }
   const p = await open(c, 'cek-sebelum-pinjam.html'); for (const x of checklist) await p.locator(`[data-id=${x.id}] label:has([value=belum])`).click(); await p.getByRole('button', { name: 'Lihat hasil' }).click(); await scan(p, 'hasil daftar periksa');
+  const z = await open(c, 'periksa-pesan.html'); await z.locator('[data-sample]').first().click(); await scan(z, 'hasil periksa pesan');
   const k = await open(c, 'kalkulator.html'); await k.fill('#pokok', 'x'); await k.getByRole('button', { name: 'Hitung' }).click(); await scan(k, 'kalkulator salah isi');
 };
 let failed = 0;

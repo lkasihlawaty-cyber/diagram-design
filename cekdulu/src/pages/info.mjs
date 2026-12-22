@@ -1,6 +1,6 @@
 import { site } from '../content/site.mjs';
 import { sources, stats } from '../content/sources.mjs';
-import { pageHead, refList, reviewed } from '../components.mjs';
+import { pageHead, waShare, refList, reviewed } from '../components.mjs';
 import { warung } from '../figures.mjs';
 import { cite } from '../util.mjs';
 
@@ -11,7 +11,7 @@ const bantuan = {
   desc: 'Kanal resmi untuk mengecek izin pinjaman online, melaporkan pinjol ilegal, menangani penipuan transfer, dan mengadukan penagihan: OJK 157, SIPASTI, IASC, LAPS SJK, polisi.',
   body: pageHead('Apa yang sedang Anda hadapi?', 'Pilih yang paling sesuai. Kami arahkan ke lembaga resmi yang menanganinya.', `
 <ul class="pick">
-<li><a href="#cek-izin">Saya mau mengecek izin</a></li><li><a href="#ilegal">Saya menemukan pinjol ilegal</a></li><li><a href="#tertipu">Uang saya telanjur ditransfer ke penipu</a></li><li><a href="#penagihan">Saya ditagih dengan cara yang buruk</a></li><li><a href="#umum">Saya punya pertanyaan lain</a></li></ul>`) + cite(`
+<li><a href="#cek-izin">Saya mau mengecek izin</a></li><li><a href="#ilegal">Saya menemukan pinjol ilegal</a></li><li><a href="#tertipu">Uang saya telanjur ditransfer ke penipu</a></li><li><a href="#penagihan">Saya ditagih dengan cara yang buruk</a></li><li><a href="#umum">Saya punya pertanyaan lain</a></li></ul>`, 'bantuan') + cite(`
 <div class="wrap pad help-page">
 <p class="notice urgent"><strong>Merasa terancam atau dalam bahaya?</strong> Hubungi polisi di <a href="tel:110">110</a>. [[polri110]]</p>
 
@@ -55,24 +55,24 @@ const tentang = {
   body: pageHead('Dibuat pelajar, untuk siapa saja', 'watchout adalah inisiatif nirlaba yang dijalankan pelajar, di bidang pelindungan keuangan dan pemberdayaan ekonomi. #CEKDULU adalah proyek pertama kami.') + cite(`
 <div class="wrap pad about"><div class="about-top">${warung}<div><h2>Visi</h2><p class="big">Indonesia di mana setiap orang, apa pun keadaan ekonominya, punya pengetahuan dan sumber daya untuk mengambil keputusan keuangan yang tepat.</p>
 <h2>Misi</h2><p>Meningkatkan kesadaran dan ketahanan keuangan masyarakat yang kurang terlayani melalui edukasi digital yang mudah diakses, keterlibatan komunitas, dan materi belajar yang praktis.</p></div></div>
-<div class="prose">
-<h2>Mengapa pelindungan keuangan?</h2><p>Layanan keuangan digital kini ada di hampir setiap HP. Penjelasan yang mudah dimengerti belum sebanyak itu. Survei nasional 2026 mencatat indeks literasi keuangan 72,54% di perkotaan dan 64,42% di perdesaan. [[snlik]] Kami ingin membantu memperkecil jarak itu.</p>
-<h2>Mengapa mulai dari pinjol ilegal?</h2><p>Karena masalahnya dekat dan bisa dicegah. Dari 48.047 pengaduan yang diterima Satgas PASTI pada Januari sampai November 2026, 43.229 di antaranya tentang pinjaman online ilegal. [[pasti]] Banyak kerugian bisa dihindari dengan satu kebiasaan sederhana: cek dulu.</p>
-<h2>Siapa yang ingin kami bantu?</h2><ul class="ticks"><li>Keluarga berpenghasilan rendah</li><li>Pekerja informal, seperti buruh harian, pengemudi, dan asisten rumah tangga</li><li>Pedagang kecil</li><li>Siapa pun yang memakai layanan keuangan digital tetapi belum pernah mendapat penjelasannya</li></ul>
-<h2>Cara kami mengajar</h2><p><strong>Berlatih, bukan menghafal.</strong> Setiap modul punya cerita, contoh hitungan, dan soal. <strong>Tanpa menghakimi.</strong> Orang meminjam karena punya kebutuhan nyata, dan kami menghormati itu. <strong>Bisa dibawa pulang.</strong> Ringkasannya <a href="lembar.html">tersedia untuk dicetak</a>.</p>
-<h2>Janji kami soal isi</h2><p>Setiap angka dan aturan disertai sumber yang bisa Anda buka. Kami mengutamakan OJK dan lembaga negara, mencantumkan tanggal pemeriksaan, dan tidak mengarang angka. Kami tidak merekomendasikan pemberi pinjaman mana pun dan tidak menerima bayaran untuk itu.</p>
-<h2 id="mitra">Bekerja sama</h2><p>Kami terbuka bekerja sama dengan sekolah, karang taruna, PKK, koperasi, rumah ibadah, dan organisasi masyarakat. Contohnya:</p>
+<div class="rows">
+<section><h2>Mengapa pelindungan keuangan?</h2><div class="prose"><p>Layanan keuangan digital kini ada di hampir setiap HP. Penjelasan yang mudah dimengerti belum sebanyak itu. Survei nasional 2026 mencatat indeks literasi keuangan 72,54% di perkotaan dan 64,42% di perdesaan. [[snlik]] Kami ingin membantu memperkecil jarak itu.</p></div></section>
+<section><h2>Mengapa mulai dari pinjol ilegal?</h2><div class="prose"><p>Karena masalahnya dekat dan bisa dicegah. Dari 48.047 pengaduan yang diterima Satgas PASTI pada Januari sampai November 2026, 43.229 di antaranya tentang pinjaman online ilegal. [[pasti]] Banyak kerugian bisa dihindari dengan satu kebiasaan sederhana: cek dulu.</p></div></section>
+<section><h2>Siapa yang ingin kami bantu?</h2><div class="prose"><ul class="ticks"><li>Keluarga berpenghasilan rendah</li><li>Pekerja informal, seperti buruh harian, pengemudi, dan asisten rumah tangga</li><li>Pedagang kecil</li><li>Siapa pun yang memakai layanan keuangan digital tetapi belum pernah mendapat penjelasannya</li></ul></div></section>
+<section><h2>Cara kami mengajar</h2><div class="prose"><p><strong>Berlatih, bukan menghafal.</strong> Setiap modul punya cerita, contoh hitungan, dan soal. <strong>Tanpa menghakimi.</strong> Orang meminjam karena punya kebutuhan nyata, dan kami menghormati itu. <strong>Bisa dibawa pulang.</strong> Ringkasannya <a href="lembar.html">tersedia untuk dicetak</a>.</p></div></section>
+<section><h2>Janji kami soal isi</h2><div class="prose"><p>Setiap angka dan aturan disertai sumber yang bisa Anda buka. Kami mengutamakan OJK dan lembaga negara, mencantumkan tanggal pemeriksaan, dan tidak mengarang angka. Kami tidak merekomendasikan pemberi pinjaman mana pun dan tidak menerima bayaran untuk itu.</p></div></section>
+<section><h2 id="mitra">Bekerja sama</h2><div class="prose"><p>Kami terbuka bekerja sama dengan sekolah, karang taruna, PKK, koperasi, rumah ibadah, dan organisasi masyarakat. Contohnya:</p>
 <ul class="ticks"><li>Sesi belajar bersama untuk 20 sampai 30 warga</li><li>Pembagian lembar ringkasan di posyandu, pasar, atau balai warga</li><li>Pemeriksaan isi oleh praktisi keuangan atau hukum</li></ul>
-<p>${site.contactEmail ? `Hubungi kami di <a href="mailto:${site.contactEmail}">${site.contactEmail}</a>.` : 'Alamat kontak kemitraan akan kami umumkan di halaman ini. Sementara itu, semua materi di situs ini boleh langsung dipakai untuk kegiatan belajar di komunitas Anda.'}</p>
-<h2 id="privasi">Privasi</h2><p>Tidak ada akun, formulir pendaftaran, iklan, atau pelacak di situs ini. Jawaban kuis dan angka kalkulator hanya diproses di HP Anda. Satu-satunya yang disimpan adalah catatan modul yang sudah Anda selesaikan, di peramban Anda sendiri, dan bisa dihapus dari <a href="belajar.html">Pusat belajar</a>.</p>
-<h2>Yang perlu diketahui</h2><p class="notice">Kami bukan lembaga pemerintah, firma hukum, lembaga keuangan, atau penasihat keuangan, dan tidak berafiliasi dengan OJK. Isi situs ini untuk belajar dan tidak menggantikan nasihat profesional atau informasi resmi.</p>
+<p>${site.contactEmail ? `Hubungi kami di <a href="mailto:${site.contactEmail}">${site.contactEmail}</a>.` : 'Alamat kontak kemitraan akan kami umumkan di halaman ini. Sementara itu, semua materi di situs ini boleh langsung dipakai untuk kegiatan belajar di komunitas Anda.'}</p></div></section>
+<section><h2 id="privasi">Privasi</h2><div class="prose"><p>Tidak ada akun, formulir pendaftaran, iklan, atau pelacak di situs ini. Jawaban kuis, angka kalkulator, dan pesan yang Anda periksa hanya diproses di HP Anda. Tombol “Dengarkan” memakai suara bawaan peramban Anda. Satu-satunya yang disimpan adalah catatan modul yang sudah Anda selesaikan, di peramban Anda sendiri, dan bisa dihapus dari <a href="belajar.html">Pusat belajar</a>.</p></div></section>
+<section><h2>Yang perlu diketahui</h2><div class="prose"><p class="notice">Kami bukan lembaga pemerintah, firma hukum, lembaga keuangan, atau penasihat keuangan, dan tidak berafiliasi dengan OJK. Isi situs ini untuk belajar dan tidak menggantikan nasihat profesional atau informasi resmi.</p></div></section>
 </div></div>`),
 };
 
 const sumber = {
   file: 'sumber.html', title: 'Sumber dan data',
   desc: 'Semua sumber yang dipakai #CEKDULU beserta tanggal terbitnya, dan penjelasan apa yang sebenarnya diukur oleh setiap angka.',
-  body: pageHead('Sumber dan data', 'Dari mana informasi kami berasal, dan cara membaca angkanya dengan benar.') + cite(`
+  body: pageHead('Sumber dan data', 'Dari mana informasi kami berasal, dan cara membaca angkanya dengan benar.', '', 'cek') + cite(`
 <div class="wrap pad"><h2>Membaca angka dengan hati-hati</h2>
 <div class="stats">${stats.map((s) => `<article><p class="num">${s.value}</p><h3>${s.label}</h3><p class="meta">${s.period}</p><p>${s.means}</p><p><strong>Yang tidak ditunjukkan:</strong> ${s.not}</p><p>[[${s.source}]]</p></article>`).join('')}</div>
 <h2>Daftar sumber</h2>${refList(Object.keys(sources))}
@@ -82,7 +82,7 @@ const sumber = {
 const lembar = (preview) => ({
   file: 'lembar.html', title: 'Lembar ringkasan untuk dicetak', scripts: ['app.js'], cls: 'sheet-page',
   desc: 'Satu lembar ringkasan untuk ditempel di rumah, warung, atau balai warga: langkah cek dulu, daftar periksa, dan kontak resmi.',
-  body: pageHead('Lembar untuk dicetak', 'Satu halaman A4. Boleh diperbanyak dan dibagikan gratis.', preview ? '' : `<p class="acts"><a class="btn main" href="files/lembar-cekdulu.pdf" download>Unduh PDF</a><button type="button" class="btn line js-only" data-print>Cetak halaman ini</button></p>`) + `
+  body: pageHead('Lembar untuk dicetak', 'Satu halaman A4. Boleh diperbanyak dan dibagikan gratis.', `<p class="acts">${preview ? '' : `<a class="btn main" href="files/lembar-cekdulu.pdf" download>Unduh PDF</a><button type="button" class="btn line js-only" data-print>Cetak halaman ini</button>`}${waShare('Ada tawaran pinjaman? Cek dulu.\n1. Berhenti. Jangan klik tautan. Jangan kirim uang, KTP, atau kode OTP.\n2. Cek. Tanyakan nama perusahaannya ke OJK 157 atau WhatsApp OJK 081157157157.\n3. Cerita. Bicarakan dengan orang yang Anda percaya sebelum setuju.', 'Kirim lewat WhatsApp', 'btn line')}</p>`) + `
 <div class="wrap pad"><article class="sheet"><header><p class="sheet-b">#CEKDULU</p><h2>Ada tawaran pinjaman? Cek dulu.</h2></header>
 <ol class="three"><li><b>Berhenti</b><span>Jangan klik tautan. Jangan kirim uang, KTP, atau kode OTP.</span></li><li><b>Cek</b><span>Tanyakan nama perusahaannya ke OJK 157 atau WhatsApp 081 157 157 157.</span></li><li><b>Cerita</b><span>Bicarakan dengan orang yang Anda percaya sebelum setuju.</span></li></ol>
 <div class="sheet-2"><section><h3>Sebelum setuju, pastikan:</h3><ul class="boxes">${['Nama dan alamat perusahaan jelas', 'Izinnya sudah dicek ke OJK', 'Yang menghubungi memang perusahaan itu', 'Tahu berapa rupiah yang diterima', 'Tahu berapa rupiah yang harus dibayar', 'Tahu tanggal jatuh temponya', 'Aplikasi tidak meminta kontak atau foto', 'Cicilannya sanggup dibayar dari sisa uang'].map((x) => `<li>${x}</li>`).join('')}</ul></section>

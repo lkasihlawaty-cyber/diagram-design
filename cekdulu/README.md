@@ -17,10 +17,27 @@ npm run build        # write the site to dist/
 
 `dist/index.html` also opens directly from disk.
 
+## Google Sites edition
+
+Google Sites has no API for creating a site, so the whole site is also built as one block of code to paste in:
+
+```bash
+npm run build:google-sites
+```
+
+1. Open https://sites.google.com/new and create a blank site.
+2. In the **Pages** tab, point at **+** and choose **Full page embed**. Name it `Beranda`.
+3. Choose **Add embed**, then **Embed code**. Paste all of `google-sites/kode-google-sites.txt` and insert it.
+4. Make it the homepage, remove the empty one, preview on phone and computer, then publish.
+
+If Google Sites refuses the code because of its length, use `google-sites/kode-google-sites-padat.txt`, the same site
+compressed. It needs a browser from 2023 or later on iPhone. Printing and the PDF are left out of this edition.
+Rebuild and paste again after changing any content.
+
 ## Test
 
 ```bash
-npm test             # calculator maths, content rules, internal links, page weight
+npm test             # calculator maths, message checker, content rules, internal links, page weight
 npm run test:browser # scenarios, quiz scoring, checklist, calculator, keyboard, no-JS, overflow
 npm run check:links  # requests every external link
 ```
@@ -34,6 +51,8 @@ npm run check:links  # requests every external link
 | Name, contact address, review date, navigation | `src/content/site.mjs` |
 | Modules | `src/content/modules.mjs` |
 | Scenarios, quiz, checklist | `src/content/practice.mjs` |
+| Glossary | `src/content/glossary.mjs` |
+| Words the message checker looks for | `src/static/js/pesan.js` |
 | Sources and statistics | `src/content/sources.mjs` |
 | Official contacts and complaint routes | `src/pages/info.mjs` |
 

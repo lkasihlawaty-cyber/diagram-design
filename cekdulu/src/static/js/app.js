@@ -1,5 +1,6 @@
 // Peningkatan interaktif. Semua isi sudah ada di HTML, jadi halaman tetap berguna tanpa berkas ini.
-(function () {
+// Dibungkus sebagai fungsi supaya versi Google Sites bisa menjalankannya lagi setiap ganti halaman.
+self.CekMulai = function () {
   'use strict';
   document.documentElement.classList.add('js');
   const $ = (s, r = document) => r.querySelector(s);
@@ -215,5 +216,69 @@
     run(false);
   });
 
+  /* Periksa pesan */
+  $$('[data-scan]').forEach((box) => {
+    const { rules, scan } = self.CekPesan, form = $('form', box), ta = $('textarea', box), out = $('[data-scan-out]', box);
+    const eg = $('[data-eg]', box), clear = () => { out.hidden = true; eg.hidden = false; };
+    function run() {
+      const text = ta.value.trim();
+      if (!text) { clear(); ta.focus(); return; }
+      const hits = scan(text), order = [...new Set(hits.map((h) => h.rule))].sort((a, b) => a - b), marked = $('[data-marked]', out);
+      marked.replaceChildren(); let at = 0;
+      hits.forEach((h) => {
+        const m = el('mark', '', text.slice(h.start, h.end)); m.append(el('sup', '', String(order.indexOf(h.rule) + 1)));
+        marked.append(text.slice(at, h.start), m); at = h.end;
+      });
+      marked.append(text.slice(at));
+      $('h2', out).textContent = order.length ? `Ada ${order.length} hal yang perlu diperiksa` : 'Tidak ada kata yang kami kenali';
+      $('[data-lead]', out).textContent = order.length ? 'Angka pada stabilo cocok dengan penjelasan di bawah.' : 'Ini tidak berarti pesannya aman. Penipu bisa memakai kata-kata lain.';
+      $('[data-found]', out).replaceChildren(...order.map((k) => {
+        const li = el('li'), a = el('a', '', rules[k].link[1]); a.href = rules[k].link[0];
+        li.append(el('b', '', rules[k].name), rules[k].why + ' ', a); return li;
+      }));
+      const has = (id) => order.some((k) => rules[k].id === id), a = $('[data-next-a]', out);
+      const [t, href] = has('ancam') ? ['Simpan pesan ini sebagai bukti. Kalau Anda merasa terancam, hubungi polisi di 110.', 'bantuan.html#penagihan']
+        : has('dulu') || has('rahasia') ? ['Jangan kirim uang, kode, atau data. Kalau sudah telanjur, segera hubungi bank Anda.', 'bantuan.html#tertipu']
+          : ['Jangan balas dulu. Tanyakan nama perusahaannya ke OJK 157 atau WhatsApp 081 157 157 157.', 'bantuan.html#cek-izin'];
+      $('[data-next-t]', out).textContent = t; a.href = href;
+      out.hidden = false; eg.hidden = true; out.focus({ preventScroll: true });
+      if (matchMedia('(max-width:860px)').matches) out.scrollIntoView({ block: 'start' });
+    }
+    form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    ta.addEventListener('input', clear);
+    $('[data-clear]', form).addEventListener('click', () => { ta.value = ''; clear(); ta.focus(); });
+    $$('[data-sample]', form).forEach((b) => b.addEventListener('click', () => { ta.value = b.dataset.sample; run(); }));
+  });
+
+  /* Dengarkan: hanya muncul bila perangkat punya suara bahasa Indonesia */
+  const synth = self.speechSynthesis;
+  if (synth) synth.cancel();
+  $$('[data-read]').forEach((art) => {
+    if (!synth || !self.SpeechSynthesisUtterance) return;
+    const voice = () => { const v = synth.getVoices().filter((x) => /^(id|in)([-_]|$)/i.test(x.lang)); return v.find((x) => x.localService) || v[0]; };
+    const bar = el('div', 'listen'), play = btn('Dengarkan modul ini', 'main'), stop = btn('Berhenti'); let made = false, run = 0, at = 0, on = false;
+    const parts = $$('h2,h3,p,li,dt,dd', art).filter((n) => !n.closest('.quiz,.src,.acts,figure,nav,table') && !$('p,li,h3', n));
+    const mark = (n) => { $$('.reading', art).forEach((x) => x.classList.remove('reading')); if (n) n.classList.add('reading'); };
+    const label = () => { play.textContent = on ? 'Jeda' : at ? 'Lanjutkan' : 'Dengarkan modul ini'; stop.hidden = !on && !at; };
+    const halt = (zero) => { run++; on = false; if (zero) at = 0; synth.cancel(); mark(); label(); };
+    function speak() {
+      if (at >= parts.length) { halt(true); return; }
+      const id = run, n = parts[at], c = n.cloneNode(true); $$('.cite', c).forEach((x) => x.remove());
+      const u = new SpeechSynthesisUtterance(c.textContent.replace(/Rp([\d.]+)/g, (_, d) => `${d.replace(/\./g, '')} rupiah`).trim());
+      u.voice = voice(); u.lang = 'id-ID'; u.rate = 0.95;
+      u.onend = () => { if (id === run) { at++; speak(); } };
+      u.onerror = () => { if (id === run) halt(false); };
+      mark(n); const r = n.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > innerHeight) n.scrollIntoView({ block: 'center' });
+      synth.speak(u);
+    }
+    play.addEventListener('click', () => { if (on) { halt(false); return; } run++; on = true; label(); speak(); });
+    stop.addEventListener('click', () => { halt(true); play.focus(); });
+    const show = () => { if (made || !voice()) return; made = true; bar.append(play, stop); label(); art.prepend(bar); };
+    show(); synth.addEventListener?.('voiceschanged', show);
+    addEventListener('pagehide', () => synth.cancel());
+  });
+
   $$('[data-print]').forEach((b) => b.addEventListener('click', () => window.print()));
-})();
+};
+self.CekMulai();

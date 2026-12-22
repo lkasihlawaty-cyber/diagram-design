@@ -8,13 +8,16 @@ import { site } from './src/content/site.mjs';
 import home from './src/pages/home.mjs';
 import learn from './src/pages/learn.mjs';
 import practice from './src/pages/practice.mjs';
+import tools from './src/pages/tools.mjs';
 import info from './src/pages/info.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const preview = !!process.env.PREVIEW;
 const out = `${root}${preview ? 'dist-preview' : 'dist'}`;
 const siteUrl = (process.env.SITE_URL || '').replace(/\/+$/, '');
-const pages = [home, ...learn, ...practice, ...info(preview)];
+export const pages = [home, ...learn, ...practice, ...tools, ...info(preview)];
+
+export { layout };
 
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });

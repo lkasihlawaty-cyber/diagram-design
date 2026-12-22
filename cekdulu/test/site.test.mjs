@@ -47,6 +47,6 @@ test('modul dan halaman bantuan memuat tanggal pemeriksaan', () => {
 });
 test('ringan: setiap halaman beserta css, js, dan font di bawah 150 KB', () => {
   const size = (p) => statSync(new URL(p, dist)).size;
-  const shared = size('css/style.css') + size('js/app.js') + size('js/calc.js') + size('fonts/atkinson-plain-zero.woff2');
+  const shared = size('css/style.css') + size('js/app.js') + Math.max(size('js/calc.js'), size('js/pesan.js')) + size('fonts/atkinson-plain-zero.woff2');
   for (const f of files) assert.ok(shared + size(f) < 150e3, `${f}: ${shared + size(f)}`);
 });

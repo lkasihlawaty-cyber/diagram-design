@@ -15,6 +15,7 @@ export const nav = [
   ['belajar.html', 'Belajar'],
   ['skenario.html', 'Skenario'],
   ['kuis.html', 'Kuis'],
+  ['periksa-pesan.html', 'Periksa Pesan'],
   ['cek-sebelum-pinjam.html', 'Cek Sebelum Pinjam'],
   ['kalkulator.html', 'Kalkulator'],
   ['tentang.html', 'Tentang'],

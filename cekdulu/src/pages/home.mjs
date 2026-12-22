@@ -16,6 +16,8 @@ export default {
 ${heroMessage()}
 </div></section>
 
+<section class="strip"><div class="wrap"><div><h2>Baru dapat pesan tawaran pinjaman?</h2><p>Tempel pesannya. Bagian yang mencurigakan langsung distabilo.</p></div><a class="btn main" href="periksa-pesan.html">Periksa pesan</a></div></section>
+
 <section class="band"><div class="wrap two">
 <h2>Apa itu pinjaman online ilegal?</h2>
 <div class="prose"><p class="big">Layanan yang meminjamkan uang lewat internet <mark>tanpa izin</mark> dari Otoritas Jasa Keuangan (OJK), lembaga negara yang mengawasi jasa keuangan.</p>

@@ -8,8 +8,9 @@
   "scripts": {
     "build": "node build.mjs",
     "start": "node build.mjs && node serve.mjs",
+    "build:google-sites": "node google-sites/build.mjs",
     "test": "node build.mjs && node --test test/*.test.mjs",
-    "test:browser": "node build.mjs && node test/browser.mjs",
+    "test:browser": "node google-sites/build.mjs && node build.mjs && node test/browser.mjs",
     "check:links": "node test/links.mjs"
   }
 }

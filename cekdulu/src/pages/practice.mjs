@@ -8,7 +8,7 @@ const fileOf = (slug) => modules.find((m) => m.slug === slug).file;
 const skenario = {
   file: 'skenario.html', title: 'Skenario: apa yang akan Anda lakukan?', scripts: ['app.js'],
   desc: 'Enam cerita latihan tentang tawaran pinjaman yang mencurigakan. Pilih tindakan, lalu lihat tanda yang perlu diperiksa dan pilihan yang lebih aman.',
-  body: pageHead('Apa yang akan Anda lakukan?', 'Enam cerita, makin lama makin menantang. Salah pilih tidak apa-apa. Di sini tempatnya berlatih.') + `
+  body: pageHead('Apa yang akan Anda lakukan?', 'Enam cerita, makin lama makin menantang. Salah pilih tidak apa-apa. Di sini tempatnya berlatih.', '', 'skenario') + `
 <div class="wrap pad" data-steps="Skenario"><p class="small">Semua nama, pesan, dan layanan di halaman ini karangan.</p>
 ${scenarios.map((s, i) => `<section class="step scen" data-step><h2 tabindex="-1"><small>Skenario ${i + 1} dari ${scenarios.length}, tingkat ${s.level.toLowerCase()}</small>${s.title}</h2>
 <div class="scen-grid"><div><p>${s.context}</p><div class="phone"><p class="phone-from">${s.from}<span>${s.via}</span></p>${s.msg.map((m) => `<p class="bubble">${m}</p>`).join('')}</div></div>
@@ -21,7 +21,7 @@ ${question({ id: `skenario-${i + 1}`, q: s.q, o: s.o, after: `<div class="after"
 const kuis = {
   file: 'kuis.html', title: 'Kuis keamanan finansial', scripts: ['app.js'],
   desc: 'Sepuluh soal pilihan ganda tentang pinjaman online, dengan penjelasan langsung dan ringkasan topik yang perlu dipelajari lagi.',
-  body: pageHead('Kuis keamanan finansial', 'Sepuluh soal. Penjelasan langsung muncul setelah setiap jawaban. Di akhir, Anda tahu topik mana yang perlu diulang.') + `
+  body: pageHead('Kuis keamanan finansial', 'Sepuluh soal. Penjelasan langsung muncul setelah setiap jawaban. Di akhir, Anda tahu topik mana yang perlu diulang.', '', 'kuis') + `
 <div class="wrap pad narrow" data-steps="Soal" data-quiz>
 ${quiz.map((x, i) => `<section class="step" data-step>${question({ id: `kuis-${i + 1}`, ...x, label: `Soal ${i + 1} dari ${quiz.length}` })}</section>`).join('\n')}
 <section class="step end" data-end hidden><h2 tabindex="-1">Hasil belajar Anda</h2><p class="score" data-score></p><p data-verdict></p>
@@ -33,7 +33,7 @@ ${quiz.map((x, i) => `<section class="step" data-step>${question({ id: `kuis-${i
 const cek = {
   file: 'cek-sebelum-pinjam.html', title: 'Cek Sebelum Pinjam', scripts: ['app.js'],
   desc: 'Daftar periksa interaktif sebelum menyetujui pinjaman: identitas, izin OJK, biaya, jatuh tempo, data pribadi, dan kemampuan bayar.',
-  body: pageHead('Cek Sebelum Pinjam', 'Sembilan pertanyaan untuk memastikan Anda punya cukup informasi sebelum menyetujui pinjaman.') + `
+  body: pageHead('Cek Sebelum Pinjam', 'Sembilan pertanyaan untuk memastikan Anda punya cukup informasi sebelum menyetujui pinjaman.', '', 'cek') + `
 <div class="wrap pad narrow"><p class="notice"><strong>Daftar ini tidak menentukan apakah sebuah layanan legal atau ilegal.</strong> Kepastian izin hanya bisa didapat dari <a href="bantuan.html#cek-izin">kanal resmi OJK</a>.</p>
 <form data-check novalidate>
 ${checklist.map((c, i) => `<fieldset class="ck" data-id="${c.id}"${c.key ? ' data-key' : ''}><legend>${i + 1}. ${c.q}</legend><p class="hint">${c.hint}</p>
@@ -47,7 +47,7 @@ ${checklist.map((c, i) => `<fieldset class="ck" data-id="${c.id}"${c.key ? ' dat
 const kalk = {
   file: 'kalkulator.html', title: 'Kalkulator biaya pinjaman', scripts: ['calc.js', 'app.js'],
   desc: 'Hitung uang yang diterima, bunga, biaya tambahan, dan total yang harus dibayar dari sebuah pinjaman. Untuk belajar, dengan penjelasan sederhana.',
-  body: pageHead('Berapa yang sebenarnya dibayar?', 'Masukkan angka dari tawaran yang Anda terima. Kalkulator ini menunjukkan biaya sebenarnya dalam rupiah.') + cite(`
+  body: pageHead('Berapa yang sebenarnya dibayar?', 'Masukkan angka dari tawaran yang Anda terima. Kalkulator ini menunjukkan biaya sebenarnya dalam rupiah.', '', 'kalkulator') + cite(`
 <div class="wrap pad"><div class="calc">
 <form data-calc novalidate>
 <div class="f"><label for="pokok">Jumlah pinjaman</label><div class="in"><span aria-hidden="true">Rp</span><input id="pokok" inputmode="numeric" autocomplete="off" value="1.000.000" aria-describedby="pokok-e"></div><p class="err" id="pokok-e"></p></div>
@@ -66,12 +66,12 @@ const kalk = {
 <ul class="say" data-say><li>Untuk setiap Rp100.000 yang Anda terima, biayanya sekitar Rp14.737.</li></ul>
 <table class="steps-t"><caption>Dari mana angkanya?</caption><tbody data-steps-t><tr><th scope="row">Bunga: 0,3% × Rp1.000.000 × 30 hari</th><td>Rp90.000</td></tr><tr><th scope="row">Biaya tambahan, dipotong di depan</th><td>Rp50.000</td></tr></tbody></table>
 </section></div>
-<div class="prose calc-info"><h2>Cara menghitungnya</h2>
+<div class="calc-info"><h2>Cara menghitungnya</h2><div class="split2"><div>
 <ol class="steps"><li><strong>Bunga</strong> = jumlah pinjaman × persen bunga × lama pinjaman.</li>
 <li><strong>Uang diterima</strong> = jumlah pinjaman − biaya yang dipotong di depan.</li>
 <li><strong>Total dibayar</strong> = jumlah pinjaman + bunga + biaya yang ditambahkan ke tagihan.</li>
 <li><strong>Biaya sebenarnya</strong> = total dibayar − uang diterima.</li></ol>
-<p>Kalkulator ini memakai <strong>bunga tetap</strong> (disebut juga bunga flat): bunga selalu dihitung dari jumlah pinjaman awal. Satu bulan dianggap 30 hari dan satu tahun 365 hari. Denda keterlambatan tidak dihitung.</p>
+</div><div class="prose"><p>Kalkulator ini memakai <strong>bunga tetap</strong> (disebut juga bunga flat): bunga selalu dihitung dari jumlah pinjaman awal. Satu bulan dianggap 30 hari dan satu tahun 365 hari. Denda keterlambatan tidak dihitung.</p>
 <p>Sebagai pembanding, seluruh biaya pinjaman konsumtif di pindar berizin dibatasi paling tinggi 0,3% per hari untuk pinjaman sampai 6 bulan, dan 0,2% per hari untuk yang lebih lama. Denda, pajak, dan biaya tanda tangan elektronik tidak termasuk. [[seojk19]]</p>
 <p class="notice"><strong>Hanya untuk belajar.</strong> Biaya yang sebenarnya bergantung pada perjanjian dan ketentuan yang berlaku. Hasil di sini tidak menunjukkan apakah sebuah layanan legal, dan bukan saran untuk meminjam.</p>
 <p><a href="modul-4-meminjam-dengan-bijak.html">Pelajari cara membaca perjanjian di Modul 4</a></p></div></div>`),
