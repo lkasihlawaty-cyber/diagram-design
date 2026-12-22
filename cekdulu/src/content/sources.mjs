@@ -26,7 +26,7 @@ export const sources = {
   waspada: {
     org: 'Otoritas Jasa Keuangan',
     title: 'Waspada! Pinjaman Online Ilegal (infografis)',
-    date: '2021',
+    date: 'sekitar 2021',
     url: `${ojk}/berita-dan-kegiatan/info-terkini/Pages/Waspada!-Pinjaman-Online-Ilegal.aspx`,
     use: 'Ciri-ciri pinjaman online ilegal dan cara menghindarinya. Angka di dalamnya sudah lama, jadi kami tidak mengutipnya.',
   },
