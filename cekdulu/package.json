@@ -1,0 +1,15 @@
+{
+  "name": "cekdulu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "#CEKDULU oleh watchout: edukasi mengenali pinjaman online ilegal",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node serve.mjs",
+    "test": "node build.mjs && node --test test/*.test.mjs",
+    "test:browser": "node build.mjs && node test/browser.mjs",
+    "check:links": "node test/links.mjs"
+  }
+}
