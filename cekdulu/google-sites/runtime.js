@@ -6,7 +6,7 @@
   function show(file, hash) {
     const t = page(file); if (!t) return;
     document.body.className = t.dataset.cls; main.replaceChildren(t.content.cloneNode(true));
-    const on = file.startsWith('modul-') ? 'belajar.html' : file;
+    const on = t.dataset.nav;
     document.querySelectorAll('.top nav a').forEach((a) => { if (a.getAttribute('href') === on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     menu.open = false; self.CekMulai();
     const at = hash && document.getElementById(hash);

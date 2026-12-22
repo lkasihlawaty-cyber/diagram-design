@@ -1,15 +1,11 @@
-import { site, nav } from './content/site.mjs';
+import { site, nav, navOf } from './content/site.mjs';
 import { sources } from './content/sources.mjs';
 import { esc } from './util.mjs';
-import { headArt } from './figures.mjs';
 
 const logo = `<svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="9" fill="var(--marker)"/><circle cx="18" cy="18" r="9.5" fill="none" stroke="var(--ink)" stroke-width="4"/><path d="m25 25 8 8" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/><path d="m14 18 3 3 5.500-6" fill="none" stroke="var(--ink)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const brand = `<a class="brand" href="index.html">${logo}<span>${site.name}<small>oleh ${site.by}</small></span></a>`;
 
-const links = (file) => nav.map(([h, t]) => {
-  const on = h === file || (h === 'belajar.html' && file.startsWith('modul-'));
-  return `<li><a href="${h}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`;
-}).join('') + `<li><a class="help" href="bantuan.html"${file === 'bantuan.html' ? ' aria-current="page"' : ''}>Cari Bantuan</a></li>`;
+const links = (file) => [...nav, ['bantuan.html', 'Cari Bantuan']].map(([h, t]) => `<li><a${h === 'bantuan.html' ? ' class="help"' : ''} href="${h}"${h === navOf(file) ? ' aria-current="page"' : ''}>${t}</a></li>`).join('');
 
 export const layout = ({ file, title, desc, body, scripts = [], siteUrl, cls = '' }) => {
   const full = file === 'index.html' ? title : `${title} | ${site.name}`;
@@ -36,15 +32,15 @@ ${scripts.map((s) => `<script src="js/${s}" defer></script>`).join('\n')}
 <a class="skip" href="#isi">Langsung ke isi</a>
 <header class="top"><div class="wrap">${brand}
 <nav class="wide" aria-label="Menu utama"><ul>${links(file)}</ul></nav>
+<a class="help-m" href="bantuan.html">Bantuan</a>
 <details class="menu"><summary>Menu</summary><nav aria-label="Menu utama"><ul>${links(file)}</ul></nav></details>
 </div></header>
 <main id="isi" tabindex="-1">
 ${body}
 </main>
 <footer class="foot"><div class="wrap">
-<div class="foot-a">${brand}<p>${site.tagline}</p></div>
-<nav aria-label="Belajar dan berlatih"><h2>Belajar dan berlatih</h2><ul><li><a href="belajar.html">Lima modul belajar</a></li><li><a href="skenario.html">Skenario</a></li><li><a href="kuis.html">Kuis</a></li><li><a href="periksa-pesan.html">Periksa Pesan</a></li><li><a href="cek-sebelum-pinjam.html">Cek Sebelum Pinjam</a></li><li><a href="kalkulator.html">Kalkulator biaya</a></li><li><a href="lembar.html">Lembar untuk dicetak</a></li></ul></nav>
-<nav aria-label="Bantuan dan informasi"><h2>Bantuan dan informasi</h2><ul><li><a href="bantuan.html">Cari bantuan resmi</a></li><li><a href="kamus.html">Kamus istilah</a></li><li><a href="sumber.html">Sumber dan data</a></li><li><a href="tentang.html">Tentang kami</a></li><li><a href="tentang.html#privasi">Privasi</a></li></ul></nav>
+<p class="mast"><a href="index.html">${site.name}</a></p><p class="mast-l">${site.tagline}</p>
+<nav aria-label="Semua halaman"><ul>${[['periksa-pesan.html', 'Periksa Pesan'], ['kalkulator.html', 'Kalkulator biaya'], ['cek-sebelum-pinjam.html', 'Cek Sebelum Pinjam'], ['belajar.html', 'Lima modul'], ['skenario.html', 'Skenario'], ['kuis.html', 'Kuis'], ['kamus.html', 'Kamus istilah'], ['lembar.html', 'Lembar untuk dicetak'], ['bantuan.html', 'Bantuan resmi'], ['mitra.html', 'Untuk komunitas'], ['tentang.html', 'Tentang kami'], ['sumber.html', 'Sumber dan data'], ['tentang.html#privasi', 'Privasi']].map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></nav>
 <div class="foot-c"><h2>Kontak resmi OJK</h2><p><a href="tel:157">Telepon 157</a><br><a href="https://wa.me/6281157157157">WhatsApp 081 157 157 157</a><br><a href="https://ojk.go.id/">ojk.go.id</a></p></div>
 <p class="legal">${site.name} adalah inisiatif edukasi yang dijalankan pelajar. Kami bukan lembaga pemerintah, firma hukum, lembaga keuangan, atau penasihat keuangan, dan tidak berafiliasi dengan OJK. Isi situs diperiksa terakhir pada ${site.reviewedText}.</p>
 </div></footer>
@@ -53,7 +49,14 @@ ${body}
 `;
 };
 
-export const pageHead = (h1, lead, extra = '', art = '') => `<div class="head"><div class="wrap"><div><h1>${h1}</h1><p class="lead">${lead}</p>${extra}</div>${art ? headArt(art) : ''}</div></div>`;
+// Kepala halaman. tone: 'sun' untuk alat periksa, 'teal' untuk bantuan, kosong untuk bacaan.
+export const pageHead = (h1, lead, extra = '', tone = '') => `<div class="head ${tone}"><div class="wrap"><h1>${h1}</h1><div><p class="lead">${lead}</p>${extra}</div></div></div>`;
+
+// Bagian "siapa kami". Foto dan catatan hanya muncul bila diisi di site.mjs.
+export const people = (html) => site.team
+  ? `<div class="with-photo"><figure><img src="${site.team.photo}" width="${site.team.width}" height="${site.team.height}" alt="${esc(site.team.alt)}" loading="lazy"><figcaption>${esc(site.team.caption)}</figcaption></figure><div>${html}</div></div>`
+  : `<div class="no-photo">${html}</div>`;
+export const founderNote = () => (site.note ? `<blockquote class="note">${site.note.text.map((t) => `<p>${esc(t)}</p>`).join('')}<footer>${esc(site.note.name)}, ${esc(site.note.role)}</footer></blockquote>` : '');
 
 // Tautan bagikan ke WhatsApp. Tanpa nomor tujuan: pengguna memilih sendiri penerimanya.
 const siteUrl = (process.env.SITE_URL || '').replace(/\/+$/, '');

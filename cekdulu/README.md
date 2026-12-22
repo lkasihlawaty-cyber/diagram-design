@@ -49,6 +49,7 @@ npm run check:links  # requests every external link
 | To change | Edit |
 | --- | --- |
 | Name, contact address, review date, navigation | `src/content/site.mjs` |
+| Team photo and founder's note (hidden until filled in) | `team` and `note` in `src/content/site.mjs`; put the photo in `src/static/img/` |
 | Modules | `src/content/modules.mjs` |
 | Scenarios, quiz, checklist | `src/content/practice.mjs` |
 | Glossary | `src/content/glossary.mjs` |

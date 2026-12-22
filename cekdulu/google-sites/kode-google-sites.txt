@@ -14,22 +14,28 @@
 <meta name="theme-color" content="#0a4a4e">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@200..800&display=swap">
 <style>
+/* Hallmark · redesign: full · theme: brand · genre: editorial · shape: Workbench · hero: Counter (/), Banner (rest) · nav: edge-aligned · footer: mast · signature: the message on the desk, highlighted by hand, ready for your own */
+/* critique: philosophy 4 · hierarchy 4 · craft 4 · function 5 · variety 4 · restraint 4 */
+/* waive 38iii · .teal h1 mark only resets the mark to ink on its yellow stroke; the stroke is the site's motif */
+/* answered F4 · the second hero action is outlined · 3 · the clue rule ties the note to its message */
+/* waive 58 · the hero sentence is the owner's wording, kept whole */
 /* #CEKDULU. Motif: stabilo kuning = "bagian ini perlu dicek". */
 @font-face{font-family:"Atkinson Next";src:url(data:font/woff2;base64,d09GMgABAAAAAA8AABUAAAAAG9QAAA6SAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGlUbhQQcdj9IVkFScz9NVkFSOwZgP1NUQVSBHCcmADQvXBEICok4iBkwlgQBNgIkA0ILLAAEIAWHaAcgDAcbnhkjETaTswqI4q8LeDCkhn7Dola1qs30YugJe6KtVZ1FAd86xdA046t6/hdH3KftGXHz4kXxkiNYPLmqgYNHGEIwQpJZ+PjWYH9m9xQzbypWNZE0EqJr5BEiUUzvhzp732T3/7bRAshE8O4sGKsQTp9EepLOPdU/r9N84i9xLJkihNgy8DHPUKJhZf8my9Ybxk5MU6euzM4R2D/N+b53nDT4EdSYvGq7zbp5VECOi5RccjC4lqY4AFadmp19ISstOjlCWQBOjiBAR8AT7+3fbUOcBVFkvWzMFeBzLzgh4ve/pinV83ld5LQiBcmTaOanyyiA1OEBLIAE6q7v7cmtKZfaOkFmYWsrZdM3tdBOcHAQSwBB4flOxPcv1pZBiO1asW0rl2B76cTCRMxihFBt7dfuJkAEgPXrgwA1x2gfGe7DRwAY9GygHA3IQPilwh+dKDUatSD95VA1hOH3LX79KhBASXdk1Ix+HGPQvK4YSUHz5kA5C83UApx6Ije9xSw8CxgpK2UoPO+Qr98UA6B1QK0GAjkUQf2sm6lTHp3OVeCpsQ+4W2UT/6wIQJXpZZEs2pwfjIWlK2LpbPIbsn/Il+wzJGnQZ4BzE8ItwZxB9uGwb+WHbaMha33BJZDwXHdZzAGTb7wnSlJdVrSTXiZy8MD9gkaHQIlEuQeEGSkhTIhjiJehCQU5IUkrSK+3H0CyGFMsjcUYcGpPHN4ZDZwg74Pl5BLi16jbTyUD5N2iGc/sZa5Jac3zhGmVCQ1qkLPWKsrBohTQWlaBgz2s+tbg3+mVpLxv2OxdKhRtYYciyETeS5J2LUpA3ccQRc0ipFlEifOyQADkmJa7ysUSAOw54VIAaMxU0MKL/ES7EfGlJeAjnQRMMrqipSTCAVOLxL+wfiyc10Uavl5eBuEp8RLR1kfyUtC2mZ4cAw2Jho7g9n3xMgLwbtpLIc8i6tINigQDj1lxptniAWvR6lmk3a2go8C3CbOjviJDE88/MiWGWWjLAhULUIHMfJYb+wffXNHUpeGcp3cGB9AftqcIHouGPAnDqqUtiNDdhlUegL6VX33J3DPUBYdoyDPkac+D60B+Us76CAks3At6IuAoIr6GCbSjkKbcooxhfaGqh1Sj0etCd4B6gGYDPQVgMMDk4y6mwAs04KoH3Ad8odrK6vjuAaFmxCU+063Vt9STAx8/fYq8Va0SPnnyBDx+PL/8MfgiIXxyi65fVUXeeho1/uPrKKEGj3xSvddHqCUgVYnV/nHF436s+7zHYyTYpNU7seFJN9VLyFsXb17F45HGeNR09mYnsW6YvzMsWDr/JgkhIjECjgB4CBJqNmNUkwHsfrodmyEBcWyXv0zgCb0Wc2zlXfzHZ92+tZqxTyQmktmYkCIiJIi7nWXfGXELemOaFJyY5M635MKTmU9O7avYe7Li+O6b7jlBmDj89OnDQs1Gx6ZFFh5n7UgkTxLQE7CKW74yn1/8jyMx5L/2d8jPmxh+yaGWU3ZZ6/Y952DpmsM0o2aIMfyCCZ78oJ7jI904lawGuwnNx/mFCHeGIdCo5WwP77S/rcHywtikaoEq8irk4lQg/HrAyM17oJFhni62nva1bbJqNAx9z4tU6kDyT7vp6KDYm3H0kLltWGlWfuVtOyc3zY0q6Y6mG4GWxZN5Ntha1HNCvWEyS4fiFofbtm18+8vul7cY/tgWQj/9HF1sve1tO2pSalH9CGrmSxhGQ//wkKgh721D/W945K1n99hbqfKgUBGxOXSxFB/4/Ckb/4uYufMdRTyktNpmlLO+njsfo3yLerSAOKLjQp16USqO6FXSeFxltupc43pDVej0MHwBCPbYC547nhY78BhzbO2URqOffH57n4HC4/h8HB6PX/U8StuxvWLY8Lf8zS2NVo6xN0GhJFYPh23qnaJQpm7Dsvf8fa6n59zf9viLwtEe/I4RLZRsr5upUabSWoMxpVYmVIwuL8XKerfa1McwoqiRRqMaNdNpyDugBiMVMs6Duw7qOV7SjVOpG3qdE6TopzZDLzN2N5M6ZtrWzBqZ+TizyJ++rANNfgIMrFY91J1swD3I7bCWdwcXpnpaV5vhZYDx4SMwdIDhdgNyBwtwZ3LbCQ4hGH6awNivDUfgBPYRN4hb5NODHIbQEA/PZfMa/RX9LwNJA2aUkTKOtbC9gfPmFJoyBsesG4DhRh6xrwEvYnZziGWTCCx5TJyYY9/wsrqsuEBUroNcVq46FljgxPuuA4ogOaGwXPpLR4W/TI8kYMdnDGi2Y/JUpXYm4fo22QCXHthOQ73I+962yenAxs6lhqeRy/0MlCaOuIA7dxx5XQPL4a1PfEDupiSWsXdgwB9H+yc80JnJFFz9jySAcitwrLW0O/X2HaQ9IzBONRxN0U7WAQ3jSEi4fduRVxVwAl557+ch/qwkCc3Dkhrxa3V1z8wTNFMY1Fmd1b8IwViTayhbd3ywwHPmzCGQktfiTIRCSlbFgwHkt5R4uzpF2KZiiGtksLj2Yif0qt68n/SBnWwX27WmrSSHVlWeUtRyEI5SVbEax3QCN8B6CVfxXP7Ly9pTfo+mxF3b5pA41bFcd9ZGnHmRJK1zfzwhwr2alXVstesk5hvwIfnDFnc8jfEVPYrK07HQQrZY26iZtNvvNYTADYuzZp2Fu3bfu5p2e2OYrQ7PpmKUFNrZ4mnbFEza2cocQyRiIky2tInTHo22EsKT7Cn21N2Ht5MCmF5ISh+qul8ogy2Z79J+NM64zCkXwyBW6DhELktYYOyJUJTZABXaAEq2jOukBD7err0xkjbTLcF3wxy1QOCmfzXMLGOZ3iwLnZvbbFb5oh+5TVXaSzfPL1eRoeRWUrKKcRbJ3RrYGHsrmqaVDTTUOU3CyLhCQlj8fnn05lzHGt8SfdfadVVWjGPk5XDbbyz1o0m/jiaQjSu/6Udvxyrpg6TXW5RpY60alBPWYD9nQx6tQ4ixt4j1Vm2A5nVUhK5nXCUN+Nc52lpOZKqL2/OYhS40Q1xAYWEwo9RYl1dIkJCF76sko30vglf+vCobsJBh0QY0kMMPWrnzr5uodxXcP4D7MlztsOCjPjnyi4L+XoP4ZxBfAuAFp9mZ0jMKSG7qEtl+SGonpHl/hS6fYHJD7AZ6TLCc7ylymsB/U1jnSlT5IISXwOU1mdpIWVM4sRbaub+13s8lIg027G2wvixH9dFoibzfrP5gvfPN0HUaTT9NT64GDYz1jVhFFVnDV8jSvojMCd2uKX45fMwz/QTHnl8malvakIncX+moBRot1Sxn/evL95lfJJHtpJ00JkZ9Db1RJUVfI10j5/CwZNA1uqb4cfO5wPWTAlP7Ls6z8+z83NYNwOaZqCs38wm+jrBWPdtCEWM05jAt8Rit527l+T6rYIwei8K2XI9i1ozD9FFcSHWlHcJvvqqlQcLWqjPTirlW9AofyAdu9L8i8mlnMp11HDtIOLYm1a5VN5y+jgMBxkyUolCs5RKHnTOOOiwdTqqCEB1I0wqztkhyXkk3WxlbCnobEDM7af0rqBbODuiN0jjKS05oqLVp1Um8SyeCDGMm2SJkwFsudQHc54izSYSkQSMiDpRllV1eWJiKank2hM50pktQkDN8RCzw33Vv4sTC8HKLmNtT9JV0F/g3FZ8PjIOKyWX17fIopBUfNgob5cfz7Dn23JLd9xoqTCvdlSlB1xpdWGMPc5JZy5RtojCbjXxCMkulLSJRm09CLZbDHbwTUfC68L4d4RUjtJgKqO1dUXMWu4HQtRUqhbC1nnX1UhOU7NukdUURrdu7hRUDtmmS2vZCzi2v1fKJqQodGiQsRSVqkajCGmwT3AjNL3R8DcQmntEgUqQRmqQwnlaTr0wooooCCsNhy9KYRUihuGa1hvW6YvXgbIf0LNY2qW/ulob6bPMyqhwvNUO34n6ZEHeNK+xTYueyVgxJUeNq/5z4tdTT/rxUBymEbqIdNUoiozY1SZ0tTKQ0km3JFnv2jHydnTlRCKH7wz2mqRrZ2V+20b4vTWo2GufYOXZ2i8Qv+r3I4EMagWSUe3LLvHVVPYmIrSGvIrXykOF5uC3Uel5xTjJKTv0VfzKG33zecOU4ojIVbpg/E/78//HOhYcRxilm2qPMhrbtbM+Tw0jo1L6ngcGemoeTgnLcVdZRmmIRtPcMIY6bTOnvb1Id45LU4s3w06fXPj8wAgTjKCTSIyxL/w8t/SFfeLTIgy9QxwCn5mhcClHBnRW+WHflMhoc00FZekg7m0vW340qbpWbxQDNaEavBai9BeWC4oDP0MMIIkbFabxv8HJeqJ9vElTwM0AlKuz8b/COxDuXQUuhA6g4zc0E2RMPVU/fv8EpgBQIoIgOKxUsqomvwEFOPIcIPGkByMSHoFFPfIWbuIOHPxEQAEDCAfSFwfceSBXXrlK0BwDgp8nGYwAAv0+yH6wWWFoN6HXqEUCKARC80si936lcfnGOPwD+SjVdh/7+kELLDHkYeqzBcNSoHeTGaPMfqF5HYT+pXyQgwwYjZAYGY2CBAI3wWsI4tYieCKqzPt+YO8UC+AvGrpjoH9fU1lg3MDdjbmRhdroJzV3rpgxv74jaDPb8WIKaPumKhl7vmtKXjwgeGxR/YnfdhLq+6abkfuRm1PcPyNnX9ysoA4ySk/eSooSYuLJ+eHAWAqbJBQ98bAMRXa2ylISskpysfixekldDUVpETAR1Rz+uVbzIG+VRlJMUEUKXalWUszSnqBSB+vdPnu+Wy2DDZkvQoiqCWITkZGw8VyLmRURFdK2shE1A2rQwiQ9mkj091ISWpwUknMS0Q5jjG4uK/U8t4sGCAwcuclzcXIzkPg9olB0dg8l9GCTvg+lAUgCWaEaQYM8mcViF77u1IsdRl20gTw8RwnlpFay9oiNmojL7pDCyryoKcFj2NJc6RYTH0ooMf4PMUp2c9FPGyPJkcW49goAA4du/1gvIqgGmV30nYd3r+P/czz4D) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+30-39}
 :root{
   color-scheme:light;
   --ink:#062f33;--ink-2:#36565a;--teal:#0a4a4e;--teal-2:#0f6a6c;--mist:#e9f3f1;--line:#b9cfcd;--field:#5f7f82;
-  --marker:#ffd84d;--marker-2:#fff0b3;--paper:#fff;--clay:#a83a1a;--clay-2:#fbe9e2;--ok:#17633a;--ok-2:#e2f3e7;
+  --marker:#ffd84d;--marker-2:#fff0b3;--paper:#fcfefd;--clay:#a83a1a;--clay-2:#fbe9e2;--ok:#17633a;--ok-2:#e2f3e7;
   --on-1:#e3f0ee;--on-2:#cfe3e0;--on-3:#dcebe9;--rule-1:#4d8083;--rule-2:#35595d;
   --font:"Atkinson Next","Atkinson Hyperlegible Next","Segoe UI",Roboto,Arial,sans-serif;
-  --r:10px;--gap:clamp(1.5rem,4vw,3.5rem);
+  --r:6px;--gap:clamp(1.5rem,4vw,3.5rem);
+  --stroke:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M3 9C40 4 92 7 139 4c22-1 44-1 57 1l-2 7 5 3-3 8 3 5-4 8c-45-2-90 2-134 1-20 0-41 2-58 0l2-6-5-4 3-7-3-5z' fill='%23ffd84d'/%3E%3C/svg%3E");--stroke-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M3 9C40 4 92 7 139 4c22-1 44-1 57 1l-2 7 5 3-3 8 3 5-4 8c-45-2-90 2-134 1-20 0-41 2-58 0l2-6-5-4 3-7-3-5z' fill='%23fcfefd'/%3E%3C/svg%3E");
 }
 *{box-sizing:border-box;min-width:0}
-html{overflow-x:clip;-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem;scroll-behavior:smooth}
+html{overflow-x:clip;-webkit-text-size-adjust:100%;scroll-padding-top:6rem;scroll-behavior:smooth}
 body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 1.125rem/1.6 var(--font)}
-h1,h2,h3{line-height:1.15;margin:0;font-weight:800;overflow-wrap:break-word;text-wrap:balance;letter-spacing:-.012em}
+h1,h2,h3{min-width:0;line-height:1.12;margin:0;font-weight:800;overflow-wrap:break-word;text-wrap:balance;letter-spacing:-.02em}
 h1{font-size:clamp(2.2rem,6.2vw,3.75rem);line-height:1.05}
-h2{font-size:clamp(1.65rem,3.6vw,2.4rem)}
+h2{font-size:clamp(1.7rem,3.8vw,2.6rem)}
 h3{font-size:1.2rem;letter-spacing:0}
 p,ul,ol,dl,figure,table{margin:0}
 ul,ol{padding:0;list-style:none}
@@ -37,9 +43,13 @@ a{color:var(--teal-2);text-underline-offset:.18em}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--marker);border-radius:4px}
 main:focus,[tabindex="-1"]:focus{outline:0;box-shadow:none}
-mark,.mark{background:linear-gradient(transparent 8%,var(--marker) 8% 92%,transparent 92%);color:var(--ink);padding:0 .18em;margin:0 -.05em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+mark,.mark{background:var(--stroke) 0 0/100% 100% no-repeat;color:var(--ink);padding:.04em .22em;margin:0 -.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:is(h1,.huge) mark{background-size:100% 74%;background-position:0 72%;padding-block:0}
+.sun h1 mark{background-image:var(--stroke-w)}
+.teal h1 mark{color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 [hidden]{display:none!important}
-.wrap{max-width:1180px;margin-inline:auto;padding-inline:clamp(1.1rem,4vw,2.5rem)}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:clamp(1.1rem,4vw,2.5rem)}
 .pad{padding-block:clamp(2rem,5vw,4rem)}
 .narrow{max-width:820px}
 .small,.meta,.hint,.reviewed{font-size:1rem;color:var(--ink-2)}
@@ -55,15 +65,14 @@ html:not(.js) .js-only{display:none}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .btn.main{background:var(--teal);color:var(--paper)}
 .btn.main:hover{background:var(--ink);border-color:var(--ink)}
-.hero .btn.main,.head .btn.main{background:var(--marker);border-color:var(--marker);color:var(--ink)}
-.hero .btn.main:hover,.head .btn.main:hover{background:var(--paper);border-color:var(--paper)}
-.btn.line{background:none;border-color:var(--paper);color:var(--paper)}
+.btn.line{background:none;border-color:currentColor;color:inherit}
 .btn.line:hover{background:var(--paper);color:var(--teal)}
 .acts{display:flex;flex-wrap:wrap;gap:.75rem}
 .link{background:none;border:0;padding:.5rem 0;color:var(--teal-2);font:inherit;text-decoration:underline;cursor:pointer}
 
 /* Kepala halaman */
-.top{background:var(--paper);border-bottom:1px solid var(--line);position:relative;z-index:5}
+.top{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.help-m{display:none}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
 .brand{display:inline-flex;align-items:center;gap:.65rem;color:inherit;text-decoration:none;font-weight:800;font-size:1.25rem;line-height:1.05}
 .brand small{display:block;font-weight:500;font-size:.9rem;margin-top:.15rem}
@@ -82,84 +91,117 @@ html:not(.js) .js-only{display:none}
 .menu li+li{border-top:1px solid var(--line)}
 .menu a{display:block;padding:.85rem .5rem;color:var(--ink);text-decoration:none;font-size:1.125rem}
 .menu .help{margin:.6rem 0 0;border-radius:var(--r);text-align:center}
-@media(max-width:1160px){.wide{display:none}.menu{display:block}}
+@media(max-width:900px){.wide{display:none}.menu{display:block}
+  .help-m{display:flex;align-items:center;min-height:3rem;margin-left:auto;padding:0 .4rem;font-weight:700;color:var(--teal)}.top .wrap{gap:.75rem}}
+@media(max-width:360px){.brand svg{display:none}}
 
-.head{background:var(--teal);color:var(--paper);padding-block:clamp(2.25rem,6vw,4.25rem)}
-.head .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--gap);align-items:center}
-.art{width:clamp(210px,24vw,290px);height:auto;margin-block:-1rem}
-.head h1{max-width:18ch;font-size:clamp(2.1rem,5.2vw,3.4rem)}
-.head .lead{max-width:38em;margin-top:1rem;font-size:1.2rem;color:var(--on-1)}
-.head .meta{color:var(--on-2);margin-top:.9rem}
-.head .acts{margin-top:1.5rem}
-.head :focus-visible,.hero :focus-visible,.teal :focus-visible,.foot :focus-visible{outline-color:var(--marker);box-shadow:none}
+.head{padding-block:clamp(2.25rem,5vw,4rem);border-bottom:1px solid var(--line)}
+.head.sun,.head.teal{border:0}
+.head .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1.25rem var(--gap);align-items:end}
+.head h1{font-size:clamp(2.4rem,6.4vw,5rem);line-height:1.06;letter-spacing:-.03em}
+.head .lead{font-size:1.25rem;line-height:1.5;max-width:32em}
+.head .meta{margin-top:.6rem}
+.head .acts{margin-top:1.25rem}
+.teal .btn.main{background:var(--marker);border-color:var(--marker);color:var(--ink)}
+.teal .btn.main:hover{background:var(--paper);border-color:var(--paper)}
+.teal :focus-visible,.foot :focus-visible{outline-color:var(--marker);box-shadow:none}
+.sun :focus-visible{box-shadow:0 0 0 3px var(--paper)}
 
 /* Beranda */
-.hero{background:var(--teal);color:var(--paper)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:var(--gap);align-items:center;padding-block:clamp(2.25rem,5vw,4.5rem)}
-.hero-t p{max-width:33em;margin-top:1.25rem;font-size:1.2rem;color:var(--on-1)}
-.hero-t .acts{margin-top:1.75rem}
-.phone{background:var(--mist);color:var(--ink);border-radius:18px;padding:1rem 1rem 1.25rem}
-.phone-from{font-weight:700;padding:.1rem .25rem .75rem;border-bottom:1px solid var(--line);margin-bottom:.9rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.phone-from span{font-weight:400;font-size:1rem;color:var(--ink-2)}
-.bubble{background:var(--paper);border-radius:4px 14px 14px 14px;padding:.8rem 1rem;line-height:1.65;overflow-wrap:anywhere}
-.bubble+.bubble{margin-top:.6rem}
-.mark{text-decoration:none;font-weight:700;padding-block:.22em;cursor:pointer}
-.mark:hover{text-decoration:underline}
-.mark[aria-current]{background:var(--ink);color:var(--marker);border-radius:4px}
-.clue{background:var(--marker);color:var(--ink);border-radius:0 0 18px 18px;margin-top:-14px;padding:1.75rem 1.25rem 1.1rem;min-height:8.4rem}
-.inspect .phone{padding-bottom:2.1rem}
-.clue-t{font-weight:800;font-size:1.2rem;line-height:1.25;margin-bottom:.25rem}
-.clue-hint{margin-top:.8rem;font-size:1rem;color:var(--on-2)}
-.band{padding-block:clamp(3rem,7vw,5.5rem)}
-.mist{background:var(--mist)}
-.teal{background:var(--teal);color:var(--paper)}
 .sun{background:var(--marker)}
-.two{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:var(--gap)}
-.two h2+p{margin-top:1rem}
-.two p+p,.who p{margin-top:1rem}
-.danger{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--gap);margin-top:2rem;align-items:start}
-.danger .fig{margin:0}
-.risks li+li{margin-top:1.1rem;padding-top:1.1rem;border-top:1px solid var(--line)}
-.risks p{margin-top:.2rem}
-.fact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.25rem 2rem;align-items:center;margin-top:2.5rem}
-.fact b{font-size:clamp(3rem,9vw,5.5rem);line-height:1;letter-spacing:-.03em;color:var(--teal)}
-.fact span{max-width:34em}
-.seven{counter-reset:n;border-top:2px solid var(--ink)}
-.seven li{counter-increment:n;border-bottom:1px solid var(--line)}
-.seven a{display:flex;gap:1rem;padding:.8rem .25rem;color:var(--ink);text-decoration:none;font-weight:700;font-size:1.2rem;line-height:1.3}
-.seven a::before{content:counter(n);width:1.3em;color:var(--teal-2)}
-.seven a:hover{background:var(--marker-2)}
-.mods{margin-top:2rem;counter-reset:m}
-.mods li{counter-increment:m;border-top:1px solid var(--rule-1)}
-.mods li:last-child{border-bottom:1px solid var(--rule-1)}
-.mods a{display:grid;grid-template-columns:2.5rem minmax(0,.8fr) minmax(0,1.2fr) 5.5rem;gap:1rem;align-items:baseline;padding:1.1rem .5rem;color:var(--paper);text-decoration:none}
-.mods a::before{content:counter(m);font-weight:800;font-size:1.6rem;color:var(--marker);line-height:1}
-.mods a:hover{background:var(--teal-2)}
-.mods b{font-size:1.3rem;line-height:1.25}
-.mods span{color:var(--on-1)}
-.mods em{font-style:normal;font-size:1rem;color:var(--on-2);text-align:right}
-.try{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:var(--gap);margin-top:2rem}
-.try a{text-decoration:none;color:var(--ink)}
-.try-main{background:var(--mist);border-radius:18px;padding:clamp(1.25rem,3vw,2rem);display:grid;gap:.9rem;align-content:start;justify-items:start}
-.try-main b{font-size:1.5rem;line-height:1.2;margin-top:.5rem}
-.go{font-style:normal;font-weight:700;color:var(--teal-2);text-decoration:underline;text-underline-offset:.2em}
-.try-list li{border-top:1px solid var(--line)}
-.try-list li:last-child{border-bottom:1px solid var(--line)}
-.try-list a{display:block;padding:1.35rem .25rem}
-.try-list a:hover{background:var(--marker-2)}
-.try-list b{display:block;font-size:1.25rem}
-.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
-.routes a{display:block;height:100%;background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);padding:1rem 1.1rem;color:var(--ink);text-decoration:none}
-.routes a:hover{background:var(--mist)}
-.routes span,.routes b{display:block;line-height:1.35}
-.routes b{font-size:1.15rem}
-.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap);align-items:center}
-.warung{display:block;width:100%;height:auto;border-radius:18px}
-.who .btn{margin-top:.5rem}
+.teal{background:var(--teal);color:var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(1.75rem,5vw,4.5rem);align-items:start;padding-block:clamp(1.75rem,4vw,3.5rem) clamp(2.5rem,5vw,4.5rem)}
+.hero h1{font-size:clamp(2.75rem,6.3vw,5.25rem);line-height:1.04;letter-spacing:-.035em}
+.hero-t{padding-top:clamp(0rem,4.5vw,4.25rem)}
+.hero-t p{max-width:31em;margin-top:1.4rem;font-size:1.2rem}
+.hero-t .acts{margin-top:1.75rem}
+.desk{background:var(--paper);border-radius:4px;box-shadow:0 1.5rem 2.5rem -1.75rem var(--ink);padding:clamp(1rem,2vw,1.5rem)}
+.phone{color:var(--ink)}
+.scen .phone{background:var(--mist);border-radius:6px;padding:1rem}
+.phone-from{font-weight:700;padding-bottom:.6rem;display:flex;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap}
+.phone-from span{font-weight:400;font-size:1rem;color:var(--ink-2)}
+.bubble{background:var(--paper);border-radius:4px 16px 16px 16px;padding:.8rem 1rem;line-height:1.65;overflow-wrap:anywhere}
+.desk .bubble{background:var(--mist);font-size:1.1875rem;line-height:1.75}
+.bubble+.bubble{margin-top:.5rem}
+.mark{text-decoration:none;font-weight:700;padding-block:.24em;cursor:pointer}
+.mark:hover{text-decoration:underline;text-decoration-thickness:2px}
+.mark[aria-current]{background:var(--ink);color:var(--marker);border-radius:3px}
+.clue{border-left:4px solid var(--ink);margin-top:1rem;padding-left:1rem;min-height:5.4rem}
+.clue-t{font-weight:800;font-size:1.25rem;line-height:1.3}
+.clue-hint{margin-top:.6rem;font-size:1rem;color:var(--ink-2)}
+.desk-in{margin-top:1.1rem;padding-top:1.1rem;border-top:1px dashed var(--field)}
+.desk-in label{display:block;font-weight:800;font-size:1.2rem;margin-bottom:.5rem}
+.desk-go{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:.7rem}
+.desk-go .hint{margin-left:auto}
+.desk .scan-out .acts{margin-top:.9rem}
+.desk .scan-out{background:none;padding:0}
+.huge{font-size:clamp(1.7rem,4.4vw,3.5rem);font-weight:800;line-height:1.14;letter-spacing:-.025em;text-wrap:balance}
+.say-it{padding-block:clamp(3.5rem,8vw,7rem)}
+.aside{max-width:36em;margin:1.75rem 0 0 auto}
+.money{background:var(--mist);padding-block:clamp(3rem,6vw,5rem)}
+.money h2,.heard h2,.start h2,.call h2,.us h2{font-size:clamp(2rem,5vw,3.5rem);line-height:1.04;letter-spacing:-.03em}
+.money .fig{background:none;padding:0;margin-top:2rem}
+.money .bars{gap:.85rem}
+.money .bars i{height:clamp(4rem,8vw,6.25rem);border-radius:3px}
+.money .bars b{font-size:clamp(1.75rem,5vw,3.75rem);font-weight:800;letter-spacing:-.03em}
+.risks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem var(--gap);margin-top:2.75rem}
+.risks p{margin-top:.25rem}
+.heard{padding-block:clamp(3.5rem,8vw,7rem)}
+.heard-h{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1rem var(--gap);align-items:end}
+.heard ol{margin-top:2.25rem;border-top:3px solid var(--ink)}
+.heard li{border-bottom:1px solid var(--line)}
+.heard li a{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:.2rem var(--gap);align-items:baseline;padding:1rem 0;color:var(--ink);text-decoration:none}
+.heard q{quotes:"“" "”";font-size:clamp(1.4rem,3.2vw,2.25rem);font-weight:800;line-height:1.2;letter-spacing:-.02em;justify-self:start;padding:.06em .25em;margin-left:-.25em}
+.heard a:hover q{background:var(--stroke) 0 0/100% 100% no-repeat}
+.heard a:hover span{text-decoration:underline}
+.fact{margin-top:2.25rem;max-width:48rem}
+.fact b{font-size:1.5rem;font-variant-numeric:tabular-nums}
+.start{padding-bottom:clamp(3.5rem,8vw,7rem)}
+.mods{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:2rem;counter-reset:m;border-top:3px solid var(--ink)}
+.mods li{counter-increment:m;border-left:1px solid var(--line)}.mods li:first-child{border-left:0}
+.mods a{display:flex;flex-direction:column;height:100%;padding:1rem 1rem 1.25rem;color:var(--ink);text-decoration:none}
+.mods li:first-child a{padding-left:0}
+.mods a::before{content:counter(m);font-weight:800;font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.04em;color:var(--teal-2)}
+.mods a:hover b{text-decoration:underline}
+.mods b{font-size:1.3rem;line-height:1.25;margin-top:1.5rem}
+.mods span{margin-top:.4rem;color:var(--ink-2);font-size:1rem}
+.then{margin-top:2rem;max-width:44rem;font-size:clamp(1.2rem,2.2vw,1.5rem);line-height:1.5}
+.call{padding-block:clamp(3rem,6vw,5rem)}
+.call .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem var(--gap);align-items:end}
+.call a{color:var(--paper)}
+.call p{margin-top:1rem}
+.call .n157{display:inline-block;font-size:clamp(7rem,19vw,15rem);font-weight:800;line-height:.86;letter-spacing:-.05em;color:var(--marker);text-decoration:none;margin-top:1.25rem}
+.call .n157:hover{color:var(--paper)}
+.call ul{border-top:1px solid var(--rule-1)}
+.call li a{display:block;padding:1.15rem 0;border-bottom:1px solid var(--rule-1);font-size:clamp(1.2rem,2.3vw,1.5rem);font-weight:700;line-height:1.3;text-decoration:none}
+.call li a:hover{text-decoration:underline}
+.us{padding-block:clamp(3.5rem,8vw,7rem)}
+.no-photo{max-width:52rem}
+.with-photo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--gap);align-items:center}
+.with-photo img{display:block;width:100%;height:auto;border-radius:4px}
+.us h2+p{margin-top:1.5rem;font-size:clamp(1.2rem,2.2vw,1.5rem);line-height:1.5}
+.sign{margin-top:1.25rem;font-weight:800;font-size:1.5rem}
+.us .acts{margin-top:1.75rem}
+.note{margin:0 0 3rem;max-width:44rem;font-size:clamp(1.2rem,2.2vw,1.5rem);line-height:1.55}
+.note p+p{margin-top:1em}.note footer{margin-top:1em;font-size:1rem;font-weight:700}
 
-.strip{background:var(--marker)}
-.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;padding-block:1.6rem}
-.strip h2{font-size:1.6rem}.strip p{margin-top:.25rem}
+/* Halaman pemilih, komunitas */
+.stages{counter-reset:g}
+.stages li{counter-increment:g;display:grid;grid-template-columns:5rem minmax(0,1fr) minmax(0,1.1fr) 13rem;gap:.75rem 1.5rem;align-items:center;padding:1.9rem 0;border-bottom:1px solid var(--line)}
+.stages li:first-child{padding-top:0}
+.stages li::before{content:counter(g);font-weight:800;font-size:5rem;line-height:.9;letter-spacing:-.04em;color:var(--teal-2)}
+.stages+.notice{margin-top:2rem}
+.under{margin-top:.75rem}
+.hour{margin-top:2rem;border-top:3px solid var(--ink)}
+.hour li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:.25rem var(--gap);align-items:baseline;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+.hour li>b{font-size:clamp(1.7rem,4vw,2.75rem);line-height:1;letter-spacing:-.03em;color:var(--teal-2)}
+.hour+.rows>section:first-child{border-top:0}
+.hour h3{font-size:1.4rem}.hour p{margin-top:.25rem}
+.after-h{margin-top:clamp(2.5rem,6vw,4.5rem)}
+.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem var(--gap);margin-top:1.5rem;border-top:3px solid var(--ink);padding-top:1.25rem}
+.doors a{color:var(--ink);text-decoration:none;display:block}
+.doors b{display:block;font-size:1.4rem;line-height:1.25;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;margin-bottom:.4rem}
+.doors a:hover b{background:var(--stroke) 0 0/100% 100% no-repeat}
 
 /* Periksa pesan */
 .scan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap);align-items:start}
@@ -167,7 +209,7 @@ html:not(.js) .js-only{display:none}
 textarea{display:block;width:100%;border:2px solid var(--field);border-radius:var(--r);padding:.9rem 1rem;font:400 1.125rem/1.6 var(--font);color:var(--ink);background:var(--paper);resize:vertical}
 .scan .hint{margin-top:.5rem}.scan .acts{margin-top:1rem}
 .try-eg{margin-top:1rem}.try-eg .link{margin-right:.9rem}
-.scan-out{background:var(--mist);border-radius:18px;padding:clamp(1.1rem,3vw,1.9rem)}
+.scan-out{background:var(--mist);border-radius:6px;padding:clamp(1.1rem,3vw,1.9rem)}
 .scan-out>*+*{margin-top:1rem}.scan-out h2{font-size:1.6rem}
 .scan-out .bubble{white-space:pre-wrap;max-height:22rem;overflow:auto}
 .found{counter-reset:c}
@@ -219,7 +261,7 @@ thead th{border-bottom:2px solid var(--ink)}
 .sum .total{border-bottom:0;border-top:2px solid var(--ink);font-weight:800;font-size:1.2rem}
 
 /* Gambar penjelas */
-.prose .fig,.fig{margin-top:1.5rem;background:var(--mist);border-radius:18px;padding:clamp(1rem,3vw,1.75rem)}
+.prose .fig,.fig{margin-top:1.5rem;background:var(--mist);border-radius:6px;padding:clamp(1rem,3vw,1.75rem)}
 .mist .fig{background:var(--paper)}
 figcaption{margin-top:1rem;font-size:1rem;line-height:1.5;color:var(--ink-2)}
 .flow ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
@@ -245,7 +287,7 @@ sup{font-size:.75em;font-weight:800;margin-left:.15em;line-height:0}
 .paper-h{font-weight:800;font-size:1.2rem;border-bottom:2px solid var(--ink);padding-bottom:.5rem}
 .paper dl>div{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:.2rem 1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
 .paper dl>div:last-child{border:0}.paper dd{margin:0}
-.split{display:flex;height:4rem;border-radius:6px;overflow:clip;gap:3px;background:var(--paper)}
+.split{display:flex;height:4rem;border-radius:6px;overflow:clip;gap:4px;background:var(--paper)}
 .split span{background:var(--teal);color:var(--paper);display:grid;align-items:center;padding:0 .6rem;font-size:1rem;line-height:1.15;overflow:clip}
 .split span:nth-child(2){background:var(--teal-2)}.split span:nth-child(3){background:var(--field)}
 .split .left{background:var(--marker)}
@@ -256,6 +298,12 @@ sup{font-size:.75em;font-weight:800;margin-left:.15em;line-height:0}
 .perms li+li{margin-top:.4rem}
 .perms .yes b{color:var(--ok)}.perms .no b{color:var(--clay)}
 .perms .no span{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--clay)}
+
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.routes a{display:block;height:100%;background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);padding:1rem 1.1rem;color:var(--ink);text-decoration:none}
+.routes a:hover{background:var(--marker-2)}
+.routes span,.routes b{display:block;line-height:1.35}
+.routes b{font-size:1.15rem}
 
 /* Modul */
 .mod-wrap{display:grid;grid-template-columns:15rem minmax(0,43rem);gap:clamp(2rem,5vw,5rem);padding-block:clamp(2rem,5vw,3.5rem)}
@@ -268,10 +316,10 @@ sup{font-size:.75em;font-weight:800;margin-left:.15em;line-height:0}
 .done{display:inline-block;font-size:.95rem;font-weight:700;color:var(--ok);background:var(--ok-2);padding:.1rem .55rem;border-radius:4px}
 .side .done{margin:0 0 .6rem 1.7rem}
 .goals h2{font-size:1.35rem}
-.story{background:var(--marker-2);border-radius:18px;padding:clamp(1.25rem,4vw,2rem)}
+.story{background:var(--marker-2);border-radius:6px;padding:clamp(1.25rem,4vw,2rem)}
 .story h2,.take h2{font-size:1.6rem}
 .lesson{border-top:2px solid var(--ink);padding-top:1rem}
-.take{background:var(--teal);color:var(--paper);border-radius:18px;padding:clamp(1.25rem,4vw,2rem)}
+.take{background:var(--teal);color:var(--paper);border-radius:6px;padding:clamp(1.25rem,4vw,2rem)}
 .take li{font-size:1.2rem;font-weight:700;line-height:1.4;padding:.8rem 0;border-top:1px solid var(--rule-1)}
 .take li:last-child{padding-bottom:0}
 .refs li{padding:.85rem 0;border-top:1px solid var(--line);font-size:1rem;overflow-wrap:break-word}
@@ -285,12 +333,12 @@ sup{font-size:.75em;font-weight:800;margin-left:.15em;line-height:0}
 .pager .nx{text-align:right;border-color:var(--teal)}
 .mod-list>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem var(--gap);padding:2rem 0;border-top:1px solid var(--line)}
 .mod-list>li:first-child{border-top:0;padding-top:0}
-.mod-list h2{font-size:1.75rem}
+.mod-list h2{font-size:clamp(1.6rem,3.4vw,2.25rem)}
 .mod-list{counter-reset:m}.mod-list>li{counter-increment:m}
 .mod-list h2::before{content:counter(m) ". "}
 .mod-list h2 a{color:var(--ink)}
 .mod-list p{margin-top:.6rem}
-.next-box{background:var(--mist);border-radius:18px;padding:clamp(1.25rem,4vw,2.25rem);margin-top:2rem}
+.next-box{background:var(--mist);border-radius:6px;padding:clamp(1.25rem,4vw,2.25rem);margin-top:2rem}
 .next-box p{margin-top:.8rem;max-width:42em}
 
 /* Soal */
@@ -349,7 +397,7 @@ fieldset{border:0;margin:0;padding:0}
 form>.acts{margin-top:1.75rem}
 .err{color:var(--clay);font-weight:700;margin-top:.4rem}
 .err:empty{display:none}
-.result{margin-top:2rem;border-radius:18px;padding:clamp(1.25rem,4vw,2.25rem);background:var(--mist)}
+.result{margin-top:2rem;border-radius:6px;padding:clamp(1.25rem,4vw,2.25rem);background:var(--mist)}
 .result.stop{background:var(--clay-2)}.result.wait{background:var(--marker-2)}.result.fine{background:var(--ok-2)}
 .result>*+*{margin-top:1rem}
 .result li{padding:.7rem 0;border-top:1px solid var(--line)}
@@ -369,7 +417,7 @@ form>.acts{margin-top:1.75rem}
 .in:has([aria-invalid=true]){border-color:var(--clay);background:var(--clay-2)}
 .pair{display:flex;gap:.6rem}
 select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);border:2px solid var(--field);border-radius:var(--r);padding:0 .7rem;min-height:3.25rem}
-.out{background:var(--mist);border-radius:18px;padding:clamp(1.25rem,3vw,2rem)}
+.out{background:var(--mist);border-radius:6px;padding:clamp(1.25rem,3vw,2rem)}
 .cost{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;margin-top:1.25rem;padding-top:1rem;border-top:2px solid var(--ink);font-weight:700}
 .cost b{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.1;font-weight:800}
 .say{margin-top:.9rem;display:grid;gap:.6rem}
@@ -386,7 +434,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 .help-page>section{margin-top:3.5rem}
 .help-page>section>*+*{margin-top:1.1rem}
 .help-page>section>p,.help-page>section>.steps{max-width:44rem}
-.help-page .card157{margin-top:2rem;background:var(--teal);color:var(--paper);border-radius:18px;padding:clamp(1.25rem,4vw,2.25rem)}
+.help-page .card157{margin-top:2rem;background:var(--teal);color:var(--paper);border-radius:6px;padding:clamp(1.25rem,4vw,2.25rem)}
 .card157 a{color:var(--paper)}.card157 .small{color:var(--on-2)}.card157 :focus-visible{outline-color:var(--marker);box-shadow:none}
 .contact{display:grid;grid-template-columns:repeat(4,auto);gap:1rem 2rem;justify-content:space-between}
 .contact span{display:block;font-size:1rem;color:var(--on-2)}
@@ -399,14 +447,13 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 .split2 h3{margin-bottom:.7rem}
 
 /* Tentang, sumber, lembar */
-.about-top{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);align-items:center}
-.about-top h2{font-size:1.4rem}.about-top p{margin-top:.4rem}.about-top p+h2{margin-top:1.5rem}
+.about .no-photo{max-width:none}.about .no-photo h2,.about .with-photo h2{font-size:1.4rem}.about .huge,.about .big{margin-top:.5rem}.about .big{max-width:38em}.about .huge+h2{margin-top:2rem}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--gap);margin:1.5rem 0 3.5rem}
 .stats article{border-top:2px solid var(--ink);padding:1.25rem 0 2rem}
 .stats p{margin-top:.6rem}
-.num{font-size:clamp(2.5rem,7vw,4rem);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--teal)}
+.num{font-variant-numeric:tabular-nums;font-size:clamp(2.5rem,7vw,4rem);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--teal)}
 .pad>.refs{margin:1.25rem 0 3rem}.pad>.prose{margin-top:1rem}
-.sheet{border:3px solid var(--ink);border-radius:18px;padding:clamp(1.25rem,4vw,2.75rem);max-width:820px;margin-inline:auto}
+.sheet{border:3px solid var(--ink);border-radius:6px;padding:clamp(1.25rem,4vw,2.75rem);max-width:820px;margin-inline:auto}
 .sheet-b{font-weight:800;font-size:1.3rem;background:var(--marker);display:inline-block;padding:.1rem .6rem;margin-bottom:.7rem}
 .sheet h2{font-size:clamp(1.9rem,5vw,2.9rem)}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:1.75rem 0;padding:1.25rem 0;border-block:2px solid var(--ink)}
@@ -421,33 +468,43 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 
 /* Kaki halaman */
 .foot{background:var(--ink);color:var(--on-3);padding-block:3rem 2.5rem;font-size:1rem}
-.foot .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:1.5rem var(--gap)}
 .foot a{color:var(--paper);text-decoration:none}
 .foot a:hover{text-decoration:underline}
-.foot h2{font-size:1.1rem;margin-bottom:.5rem;letter-spacing:0}
+.mast{grid-column:1/-1;font-size:clamp(3rem,13vw,10.5rem);font-weight:800;line-height:.9;letter-spacing:-.05em}
+.mast a:hover{text-decoration:none;color:var(--marker)}
+.mast-l{grid-column:1/-1;font-size:1.25rem;margin-bottom:1rem}
+.foot nav ul{columns:3;column-gap:var(--gap)}
+.foot li{break-inside:avoid}
+.foot h2{font-size:1.1rem;margin-bottom:.35rem;letter-spacing:0}
 .foot li a,.foot-c a{display:inline-block;padding:.35rem 0}
-.foot-a p{margin-top:1rem;max-width:18em}
-.legal{grid-column:1/-1;border-top:1px solid var(--rule-2);padding-top:1.5rem;max-width:60rem}
+.legal{grid-column:1/-1;border-top:1px solid var(--rule-2);padding-top:1.5rem}
 
 @media(max-width:860px){
-  .head .wrap{grid-template-columns:minmax(0,1fr)}.art{display:none}
+  .hero .wrap,.head .wrap,.calc,.scan,.rows>section,.scen-grid,.split2,.with-photo,.mod-wrap,.mod-list>li,.heard-h,.call .wrap{grid-template-columns:minmax(0,1fr)}
   .rows>section{padding-block:1.5rem}
-  .hero .wrap,.two,.danger,.try,.who,.calc,.scan,.rows>section,.scen-grid,.split2,.about-top,.mod-wrap,.mod-list>li{grid-template-columns:minmax(0,1fr)}
   .side{display:none}
-  .mods a{grid-template-columns:2rem minmax(0,1fr) auto;gap:.2rem .8rem}
-  .mods span{grid-column:2/-1;grid-row:2}
-  .foot .wrap{grid-template-columns:1fr 1fr}.foot-a{grid-column:1/-1}
+  .risks,.doors{grid-template-columns:1fr 1fr}
+  .mods{grid-template-columns:minmax(0,1fr)}.mods li{border:0;border-bottom:1px solid var(--line)}
+  .mods a,.mods li:first-child a{display:grid;grid-template-columns:3.25rem minmax(0,1fr) auto;align-items:center;gap:1rem;padding:.8rem 0}
+  .mods a::before{font-size:3rem}.mods b,.mods span{margin:0}
+  .stages li{grid-template-columns:4rem minmax(0,1fr)}.stages p,.stages .btn{grid-column:2}.stages .btn{justify-self:start}
+  .foot .wrap{grid-template-columns:minmax(0,1fr)}
   .contact{grid-template-columns:1fr 1fr}
 }
 @media(max-width:600px){
   body{font-size:1.0625rem}
-  .hero .wrap{gap:1.75rem}
   .hero-t p,.head .lead{font-size:1.125rem}
-  .hero .acts .btn,.pager a{width:100%}
-  .fact{grid-template-columns:1fr;gap:.75rem}
+  .hero-t .acts .btn,.pager a{width:100%}
+  .hero-t{padding-top:0}
+  .desk{margin-inline:-.35rem}
+  .heard li a{grid-template-columns:minmax(0,1fr)}
+  .risks,.doors{grid-template-columns:minmax(0,1fr);gap:1.1rem}
+  .hour li,.stages li{grid-template-columns:minmax(0,1fr)}.stages p,.stages .btn{grid-column:auto}
+  .foot nav ul{columns:2}
   .flow ol{grid-template-columns:1fr;gap:1.9rem}
   .flow li{grid-template-columns:auto minmax(0,1fr);text-align:left;justify-items:start;column-gap:1rem;row-gap:0}
-  .flow svg{grid-row:1/3;width:64px;height:64px;padding:10px}
+  .flow svg{grid-row:1/3;width:64px;height:64px;padding:8px}
   .flow li b{align-self:end}
   .flow li+li::before{left:26px;top:-1.55rem;transform:rotate(135deg)}
   .stats,.pager,.sheet-2,.three,.routes{grid-template-columns:minmax(0,1fr)}
@@ -461,14 +518,15 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
   .stack td:nth-of-type(2)::before{content:"Ilegal: ";font-weight:700;color:var(--clay)}
   .split span{font-size:0}
 }
-@media(max-width:400px){.foot .wrap,.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:400px){.contact{grid-template-columns:minmax(0,1fr)}}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 @media print{
   @page{size:A4;margin:14mm}
-  .top,.foot,.skip,.side,.pager,.listen,.art,.acts,.stepnav,.prog{display:none!important}
+  .top,.foot,.skip,.side,.pager,.listen,.help-m,.acts,.stepnav,.prog{display:none!important}
   body{font-size:11.5pt}
-  .head{background:none;color:var(--ink);padding:0 0 1rem}.head .lead,.head .meta{color:inherit}
+  .head{background:none;color:var(--ink);padding:0 0 1rem}
   .sheet-page{font-size:15pt}
   .sheet-page .head{display:none}.sheet-page .pad{padding:0}
   .sheet{max-width:none;print-color-adjust:exact;-webkit-print-color-adjust:exact;break-inside:avoid}
@@ -481,36 +539,39 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <body class="home">
 <a class="skip" href="#isi">Langsung ke isi</a>
 <header class="top"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="9" fill="var(--marker)"/><circle cx="18" cy="18" r="9.5" fill="none" stroke="var(--ink)" stroke-width="4"/><path d="m25 25 8 8" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/><path d="m14 18 3 3 5.500-6" fill="none" stroke="var(--ink)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>#CEKDULU<small>oleh watchout</small></span></a>
-<nav class="wide" aria-label="Menu utama"><ul><li><a href="belajar.html">Belajar</a></li><li><a href="skenario.html">Skenario</a></li><li><a href="kuis.html">Kuis</a></li><li><a href="periksa-pesan.html">Periksa Pesan</a></li><li><a href="cek-sebelum-pinjam.html">Cek Sebelum Pinjam</a></li><li><a href="kalkulator.html">Kalkulator</a></li><li><a href="tentang.html">Tentang</a></li><li><a class="help" href="bantuan.html">Cari Bantuan</a></li></ul></nav>
-<details class="menu"><summary>Menu</summary><nav aria-label="Menu utama"><ul><li><a href="belajar.html">Belajar</a></li><li><a href="skenario.html">Skenario</a></li><li><a href="kuis.html">Kuis</a></li><li><a href="periksa-pesan.html">Periksa Pesan</a></li><li><a href="cek-sebelum-pinjam.html">Cek Sebelum Pinjam</a></li><li><a href="kalkulator.html">Kalkulator</a></li><li><a href="tentang.html">Tentang</a></li><li><a class="help" href="bantuan.html">Cari Bantuan</a></li></ul></nav></details>
+<nav class="wide" aria-label="Menu utama"><ul><li><a href="periksa.html">Periksa Tawaran</a></li><li><a href="belajar.html">Belajar</a></li><li><a href="mitra.html">Untuk Komunitas</a></li><li><a href="tentang.html">Tentang Kami</a></li><li><a class="help" href="bantuan.html">Cari Bantuan</a></li></ul></nav>
+<a class="help-m" href="bantuan.html">Bantuan</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu utama"><ul><li><a href="periksa.html">Periksa Tawaran</a></li><li><a href="belajar.html">Belajar</a></li><li><a href="mitra.html">Untuk Komunitas</a></li><li><a href="tentang.html">Tentang Kami</a></li><li><a class="help" href="bantuan.html">Cari Bantuan</a></li></ul></nav></details>
 </div></header>
 <main id="isi" tabindex="-1">
 
-<section class="hero"><div class="wrap">
-<div class="hero-t"><h1>Jangan Sampai Terjebak Pinjaman Ilegal.</h1>
+<section class="hero sun"><div class="wrap">
+<div class="hero-t"><h1>Jangan Sampai Terjebak Pinjaman <mark>Ilegal.</mark></h1>
 <p>Kenali risiko pinjaman online ilegal, pahami hak Anda sebagai konsumen, dan pelajari cara melindungi diri serta keluarga dari praktik keuangan yang merugikan.</p>
 <p class="acts"><a class="btn main" href="belajar.html">Mulai Belajar</a><a class="btn line" href="modul-2-mengenali-tanda-tanda.html">Kenali Tanda-Tandanya</a></p></div>
-
+<div class="desk" data-scan>
+<div data-eg>
 <div class="inspect" data-inspect>
 <div class="phone"><p class="phone-from">Nomor tidak dikenal<span>Contoh pesan karangan</span></p>
 <p class="bubble">Halo Kak! Butuh uang? Pinjaman RESMI, <a class="mark" data-clue="0" href="modul-2-mengenali-tanda-tanda.html#tanda-7">pasti cair 5 menit</a>. <a class="mark" data-clue="1" href="modul-2-mengenali-tanda-tanda.html#tanda-6">Bunga 0%</a>, <a class="mark" data-clue="2" href="modul-2-mengenali-tanda-tanda.html#tanda-3">biaya dijelaskan setelah cair</a>.</p>
 <p class="bubble">Pasang aplikasinya, lalu <a class="mark" data-clue="3" href="modul-2-mengenali-tanda-tanda.html#tanda-4">izinkan akses kontak &amp; foto</a> ya. Hanya hari ini! Klik <a class="mark" data-clue="4" href="modul-2-mengenali-tanda-tanda.html#tanda-2">pinjam-yuk.example</a></p></div>
 <div class="clue" role="status"><p class="clue-t">Janji yang terlalu indah</p><p>Pemberi pinjaman yang bertanggung jawab menilai kemampuan bayar dulu.</p></div>
-<p class="clue-hint">Ada 5 bagian yang distabilo. Ketuk untuk tahu alasannya.</p>
-<template><div><p class="clue-t">Janji yang terlalu indah</p><p>Pemberi pinjaman yang bertanggung jawab menilai kemampuan bayar dulu.</p></div><div><p class="clue-t">Terlalu murah untuk jadi kenyataan</p><p>Tanyakan total rupiah yang harus dibayar, termasuk potongan dan denda.</p></div><div><p class="clue-t">Biaya tidak jelas</p><p>Semua biaya seharusnya dijelaskan sebelum Anda setuju.</p></div><div><p class="clue-t">Meminta data yang tidak perlu</p><p>Pindar berizin hanya boleh mengakses kamera, mikrofon, dan lokasi.</p></div><div><p class="clue-t">Tautan dari orang asing</p><p>Jangan diklik. Cari sendiri nama perusahaannya lewat kanal resmi OJK.</p></div></template></div>
+<p class="clue-hint">Ketuk bagian yang distabilo untuk tahu alasannya.</p>
+<template><div><p class="clue-t">Janji yang terlalu indah</p><p>Pemberi pinjaman yang bertanggung jawab menilai kemampuan bayar dulu.</p></div><div><p class="clue-t">Terlalu murah untuk jadi kenyataan</p><p>Tanyakan total rupiah yang harus dibayar, termasuk potongan dan denda.</p></div><div><p class="clue-t">Biaya tidak jelas</p><p>Semua biaya seharusnya dijelaskan sebelum Anda setuju.</p></div><div><p class="clue-t">Meminta data yang tidak perlu</p><p>Pindar berizin hanya boleh mengakses kamera, mikrofon, dan lokasi.</p></div><div><p class="clue-t">Tautan dari orang asing</p><p>Jangan diklik. Cari sendiri nama perusahaannya lewat kanal resmi OJK.</p></div></template></div></div>
+<section class="scan-out" data-scan-out tabindex="-1" aria-labelledby="scan-h" hidden><h2 id="scan-h"></h2><p data-lead></p><p class="bubble" data-marked></p><ol class="found" data-found></ol>
+<div data-next><h3>Langkah berikutnya</h3><p data-next-t></p><p class="acts"><a class="btn main" href="bantuan.html" data-next-a>Cari bantuan resmi</a></p></div></section>
+<form class="desk-in js-only" novalidate><label for="pesan">Dapat pesan seperti ini? Tempel di sini.</label>
+<textarea id="pesan" rows="2" maxlength="4000" autocomplete="off" aria-describedby="pesan-h"></textarea>
+<div class="desk-go"><button class="btn main">Periksa pesan</button><button type="button" class="link" data-clear>Kosongkan</button><p class="hint" id="pesan-h">Tidak disimpan, tidak dikirim.</p></div></form>
+</div>
 </div></section>
 
-<section class="strip"><div class="wrap"><div><h2>Baru dapat pesan tawaran pinjaman?</h2><p>Tempel pesannya. Bagian yang mencurigakan langsung distabilo.</p></div><a class="btn main" href="periksa-pesan.html">Periksa pesan</a></div></section>
+<section class="say-it"><div class="wrap"><h2 class="sr">Apa itu pinjaman online ilegal?</h2>
+<p class="huge">Pinjaman online ilegal adalah layanan yang meminjamkan uang lewat internet <mark>tanpa izin OJK.</mark></p>
+<p class="aside">OJK, Otoritas Jasa Keuangan, adalah lembaga negara yang mengawasi jasa keuangan. Ada juga pinjaman online yang berizin dan diawasi. Dari luar, keduanya bisa tampak sama. Karena itu, <strong>cek dulu</strong>.</p></div></section>
 
-<section class="band"><div class="wrap two">
-<h2>Apa itu pinjaman online ilegal?</h2>
-<div class="prose"><p class="big">Layanan yang meminjamkan uang lewat internet <mark>tanpa izin</mark> dari Otoritas Jasa Keuangan (OJK), lembaga negara yang mengawasi jasa keuangan.</p>
-<p>Tidak semua pinjaman online ilegal. Ada yang berizin dan diawasi. Masalahnya, dari luar keduanya bisa tampak sama. Karena itu, sebelum memberi data atau menerima uang, <strong>cek dulu</strong>.</p></div>
-</div></section>
-
-<section class="band mist"><div class="wrap">
-<h2>Mengapa berbahaya?</h2>
-<div class="danger"><figure class="fig cutfig">
+<section class="money"><div class="wrap"><h2>Pinjam sejuta. Yang masuk Rp750.000.</h2>
+<figure class="fig cutfig">
 <dl class="bars"><div><dt>Tertulis di aplikasi</dt><dd><i style="--w:90.9%"></i><b>Rp1.000.000</b></dd></div>
 <div><dt>Yang masuk ke rekening</dt><dd><i class="low" style="--w:68.2%"></i><b>Rp750.000</b></dd></div>
 <div><dt>Yang harus dibayar 7 hari kemudian</dt><dd><i class="hot" style="--w:100%"></i><b>Rp1.100.000</b></dd></div></dl><figcaption>Contoh karangan untuk belajar. Biaya sebenarnya Rp350.000, yaitu selisih antara yang dibayar dan yang diterima.</figcaption></figure>
@@ -519,87 +580,63 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <li><h3>Data pribadi bisa tersebar</h3><p>Kontak dan foto di HP dipakai untuk menekan peminjam.</p></li>
 <li><h3>Utang terus bertambah</h3><p>Waktu yang pendek mendorong orang meminjam lagi.</p></li>
 <li><h3>Rumah ikut tertekan</h3><p>Ancaman bisa sampai ke keluarga dan teman.</p></li>
-</ul></div>
-<p class="fact"><b>43.229</b><span>pengaduan tentang pinjaman online ilegal diterima Satgas PASTI pada 1 Januari sampai 30 November 2026. Ini jumlah pengaduan, bukan jumlah korban. <a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a></span></p>
-</div></section>
-
-<section class="band"><div class="wrap two">
-<div><h2>Tujuh tanda untuk berhenti dan memeriksa</h2><p>Satu tanda belum tentu berarti ilegal. Tetapi satu tanda sudah cukup untuk mengecek dulu.</p><p><a class="btn" href="modul-2-mengenali-tanda-tanda.html">Pelajari setiap tanda</a></p></div>
-<ol class="seven"><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-1">Identitas perusahaan tidak jelas</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-2">Izinnya tidak bisa dicek</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-3">Biaya dan jatuh tempo tidak jelas</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-4">Meminta akses data yang tidak perlu</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-5">Menagih dengan ancaman</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-6">Iklan yang menyesatkan</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-7">Janji yang terlalu indah</a></li></ol>
-</div></section>
-
-<section class="band teal"><div class="wrap">
-<h2>Belajar pelan-pelan, lima modul</h2>
-<ol class="mods"><li><a href="modul-1-mengenal-pinjaman-online.html"><b>Mengenal pinjaman online</b><span>Apa itu pinjaman online, bagaimana cara kerjanya, dan apa beda layanan berizin dengan yang ilegal.</span><em>6 menit</em></a></li><li><a href="modul-2-mengenali-tanda-tanda.html"><b>Mengenali tanda-tandanya</b><span>Tujuh tanda yang membuat kita perlu berhenti sebentar dan memeriksa.</span><em>7 menit</em></a></li><li><a href="modul-3-memahami-risiko.html"><b>Memahami risikonya</b><span>Apa yang bisa terjadi pada uang, data pribadi, dan ketenangan di rumah.</span><em>6 menit</em></a></li><li><a href="modul-4-meminjam-dengan-bijak.html"><b>Meminjam dengan bijak</b><span>Cara membaca syarat, menghitung biaya, dan menimbang apakah pinjaman memang perlu.</span><em>8 menit</em></a></li><li><a href="modul-5-melindungi-diri-dan-keluarga.html"><b>Melindungi diri dan keluarga</b><span>Menjaga data, menyikapi tawaran mencurigakan, dan tahu ke mana mencari bantuan.</span><em>7 menit</em></a></li></ol>
-</div></section>
-
-<section class="band"><div class="wrap">
-<h2>Latihan sebelum kejadian sungguhan</h2>
-<div class="try"><a class="try-main" href="skenario.html"><span class="bubble">Mohon transfer biaya admin Rp350.000 ke rek. a.n. pribadi petugas kami. Dana cair 10 menit setelah transfer.</span><b>Apa yang akan Anda lakukan?</b><span>Enam skenario, dari yang mudah sampai yang menjebak. Setiap pilihan dijelaskan alasannya.</span><i class="go">Coba skenario</i></a>
-<ul class="try-list">
-<li><a href="kuis.html"><b>Kuis 10 soal</b><span>Lihat topik yang sudah Anda kuasai dan yang perlu diulang.</span></a></li>
-<li><a href="cek-sebelum-pinjam.html"><b>Cek Sebelum Pinjam</b><span>Sembilan pertanyaan sebelum menyetujui pinjaman.</span></a></li>
-<li><a href="kalkulator.html"><b>Kalkulator biaya</b><span>Lihat uang yang diterima dan total yang harus dibayar.</span></a></li>
-</ul></div>
-</div></section>
-
-<section class="band sun"><div class="wrap two">
-<div><h2>Butuh bantuan sekarang?</h2><p>Kami membantu Anda menemukan kanal resmi yang tepat. Kalau bingung mulai dari mana, hubungi <strong>Kontak OJK 157</strong>.</p><p><a class="btn main" href="bantuan.html">Buka halaman bantuan</a></p></div>
-<ul class="routes">
-<li><a href="bantuan.html#cek-izin"><span>Saya mau</span><b>mengecek izin</b></a></li>
-<li><a href="bantuan.html#ilegal"><span>Saya mau</span><b>melaporkan pinjol ilegal</b></a></li>
-<li><a href="bantuan.html#tertipu"><span>Uang saya</span><b>telanjur ditransfer ke penipu</b></a></li>
-<li><a href="bantuan.html#penagihan"><span>Saya</span><b>ditagih dengan ancaman</b></a></li>
 </ul></div></section>
 
-<section class="band"><div class="wrap who"><svg class="warung" viewBox="0 0 560 360" role="img" aria-label="Ilustrasi warung kecil dengan papan bertuliskan cek dulu">
-<rect width="560" height="360" fill="var(--marker)"/><circle cx="462" cy="78" r="40" fill="#fff"/>
-<path fill="var(--teal-2)" d="M0 292h560v68H0z"/>
-<path fill="#fff" d="M92 140h336v160H92z"/><path fill="var(--teal)" d="M92 226h336v74H92z"/>
-<path fill="var(--ink)" d="M112 152h296v74H112z"/>
-<path fill="var(--clay)" d="M76 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M128.6 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M181.2 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M233.8 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M286.4 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M339 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M391.6 92h52.6v50a26.3 20 0 0 1-52.6 0z"/>
-<path fill="var(--ink)" d="M76 84h368v12H76z"/>
-<g fill="var(--marker)"><rect x="128" y="196" width="26" height="30" rx="4"/><rect x="160" y="186" width="20" height="40" rx="4"/></g>
-<g fill="#fff"><rect x="190" y="200" width="30" height="26" rx="3"/><rect x="352" y="190" width="18" height="36" rx="4"/><rect x="376" y="198" width="22" height="28" rx="4"/></g>
-<circle cx="284" cy="184" r="20" fill="#d9936a"/><path fill="var(--clay)" d="M248 226c0-20 16-26 36-26s36 6 36 26z"/><path fill="var(--teal-2)" d="M262 186c-2-20 8-28 22-28s24 8 22 28c-3-10-10-14-22-14s-19 4-22 14z"/>
-<rect x="150" y="242" width="220" height="42" rx="4" fill="var(--marker)"/><text x="260" y="271" text-anchor="middle" font-size="24" font-weight="800" fill="var(--ink)" font-family="inherit">cek dulu, ya!</text>
-<g fill="var(--ink)"><path d="M462 250h54v10h-54z"/><path d="M468 260h7v44h-7zM503 260h7v44h-7z"/></g><g fill="var(--clay)"><circle cx="478" cy="241" r="10"/><circle cx="498" cy="241" r="10"/></g></svg>
-<div><h2>Dibuat pelajar, untuk siapa saja</h2><p>#CEKDULU adalah proyek pertama watchout, inisiatif nirlaba yang dijalankan pelajar. Kami percaya pedagang, buruh harian, dan ibu rumah tangga berhak mendapat penjelasan keuangan yang mudah dimengerti.</p><p><a class="btn" href="tentang.html">Kenalan dengan kami</a></p></div>
-</div></section>
+<section class="heard"><div class="wrap"><div class="heard-h"><h2>Kalau dengar kalimat ini, berhenti dulu.</h2><p>Satu tanda belum tentu berarti ilegal, tetapi sudah cukup untuk mengecek. Kalimatnya karangan, tandanya nyata.</p></div>
+<ol><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-1"><q>Kantornya? Online semua, Kak.</q><span>Identitas perusahaan tidak jelas</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-2"><q>Tenang, kami resmi kok.</q><span>Izinnya tidak bisa dicek</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-3"><q>Biayanya nanti dijelaskan.</q><span>Biaya dan jatuh tempo tidak jelas</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-4"><q>Izinkan akses kontaknya dulu ya.</q><span>Meminta akses data yang tidak perlu</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-5"><q>Bayar, atau kami hubungi keluarga Anda.</q><span>Menagih dengan ancaman</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-6"><q>Selamat! Nomor Anda terpilih.</q><span>Iklan yang menyesatkan</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-7"><q>Pasti cair, bunga 0%.</q><span>Janji yang terlalu indah</span></a></li></ol>
+<p class="fact"><b>43.229</b> pengaduan tentang pinjaman online ilegal masuk ke Satgas PASTI pada 1 Januari sampai 30 November 2026. Ini jumlah pengaduan, bukan jumlah korban. <a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a></p></div></section>
+
+<section class="start"><div class="wrap"><h2>Enam menit cukup untuk mulai.</h2>
+<ol class="mods"><li><a href="modul-1-mengenal-pinjaman-online.html"><b>Mengenal pinjaman online</b><span>6 menit</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html"><b>Mengenali tanda-tandanya</b><span>7 menit</span></a></li><li><a href="modul-3-memahami-risiko.html"><b>Memahami risikonya</b><span>6 menit</span></a></li><li><a href="modul-4-meminjam-dengan-bijak.html"><b>Meminjam dengan bijak</b><span>8 menit</span></a></li><li><a href="modul-5-melindungi-diri-dan-keluarga.html"><b>Melindungi diri dan keluarga</b><span>7 menit</span></a></li></ol>
+<p class="then">Sudah paham? Uji diri lewat <a href="skenario.html">enam cerita</a> atau <a href="kuis.html">kuis 10 soal</a>. Sedang ditawari pinjaman? <a href="kalkulator.html">Hitung biayanya</a>, lalu jawab <a href="cek-sebelum-pinjam.html">sembilan pertanyaan</a> sebelum setuju.</p></div></section>
+
+<section class="call teal"><div class="wrap"><div><h2>Bingung harus ke mana? Mulai dari sini.</h2><p>Kontak OJK, tempat bertanya soal pinjaman dan jasa keuangan.</p><a class="n157" href="tel:157">157</a><p>Atau WhatsApp <a href="https://wa.me/6281157157157">081 157 157 157</a></p></div>
+<ul>
+<li><a href="bantuan.html#cek-izin">Saya mau mengecek izin</a></li>
+<li><a href="bantuan.html#ilegal">Saya mau melaporkan pinjol ilegal</a></li>
+<li><a href="bantuan.html#tertipu">Uang saya telanjur ditransfer ke penipu</a></li>
+<li><a href="bantuan.html#penagihan">Saya ditagih dengan ancaman</a></li>
+</ul></div></section>
+
+<section class="us"><div class="wrap"><div class="no-photo"><h2>Kami pelajar, dan ini proyek pertama kami.</h2>
+<p>Kami percaya pedagang, buruh harian, dan ibu rumah tangga berhak mendapat penjelasan keuangan yang mudah dimengerti. Kalau ada yang masih membingungkan di sini, itu tugas kami untuk memperbaikinya, bukan salah Anda.</p>
+<p class="sign">watchout</p>
+<p class="acts"><a class="btn" href="tentang.html">Kenalan dengan kami</a><a class="btn" href="mitra.html">Ajak kami ke komunitas Anda</a></p></div></div></section>
 </main>
 <footer class="foot"><div class="wrap">
-<div class="foot-a"><a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="9" fill="var(--marker)"/><circle cx="18" cy="18" r="9.5" fill="none" stroke="var(--ink)" stroke-width="4"/><path d="m25 25 8 8" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/><path d="m14 18 3 3 5.500-6" fill="none" stroke="var(--ink)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>#CEKDULU<small>oleh watchout</small></span></a><p>Pengetahuan keuangan seharusnya bisa diakses semua orang.</p></div>
-<nav aria-label="Belajar dan berlatih"><h2>Belajar dan berlatih</h2><ul><li><a href="belajar.html">Lima modul belajar</a></li><li><a href="skenario.html">Skenario</a></li><li><a href="kuis.html">Kuis</a></li><li><a href="periksa-pesan.html">Periksa Pesan</a></li><li><a href="cek-sebelum-pinjam.html">Cek Sebelum Pinjam</a></li><li><a href="kalkulator.html">Kalkulator biaya</a></li><li><a href="lembar.html">Lembar untuk dicetak</a></li></ul></nav>
-<nav aria-label="Bantuan dan informasi"><h2>Bantuan dan informasi</h2><ul><li><a href="bantuan.html">Cari bantuan resmi</a></li><li><a href="kamus.html">Kamus istilah</a></li><li><a href="sumber.html">Sumber dan data</a></li><li><a href="tentang.html">Tentang kami</a></li><li><a href="tentang.html#privasi">Privasi</a></li></ul></nav>
+<p class="mast"><a href="index.html">#CEKDULU</a></p><p class="mast-l">Pengetahuan keuangan seharusnya bisa diakses semua orang.</p>
+<nav aria-label="Semua halaman"><ul><li><a href="periksa-pesan.html">Periksa Pesan</a></li><li><a href="kalkulator.html">Kalkulator biaya</a></li><li><a href="cek-sebelum-pinjam.html">Cek Sebelum Pinjam</a></li><li><a href="belajar.html">Lima modul</a></li><li><a href="skenario.html">Skenario</a></li><li><a href="kuis.html">Kuis</a></li><li><a href="kamus.html">Kamus istilah</a></li><li><a href="lembar.html">Lembar untuk dicetak</a></li><li><a href="bantuan.html">Bantuan resmi</a></li><li><a href="mitra.html">Untuk komunitas</a></li><li><a href="tentang.html">Tentang kami</a></li><li><a href="sumber.html">Sumber dan data</a></li><li><a href="tentang.html#privasi">Privasi</a></li></ul></nav>
 <div class="foot-c"><h2>Kontak resmi OJK</h2><p><a href="tel:157">Telepon 157</a><br><a href="https://wa.me/6281157157157">WhatsApp 081 157 157 157</a><br><a href="https://ojk.go.id/">ojk.go.id</a></p></div>
 <p class="legal">#CEKDULU adalah inisiatif edukasi yang dijalankan pelajar. Kami bukan lembaga pemerintah, firma hukum, lembaga keuangan, atau penasihat keuangan, dan tidak berafiliasi dengan OJK. Isi situs diperiksa terakhir pada 22 Desember 2026.</p>
 </div></footer>
-<template data-page="index.html" data-cls="home">
-<section class="hero"><div class="wrap">
-<div class="hero-t"><h1>Jangan Sampai Terjebak Pinjaman Ilegal.</h1>
+<template data-page="index.html" data-cls="home" data-nav="index.html">
+<section class="hero sun"><div class="wrap">
+<div class="hero-t"><h1>Jangan Sampai Terjebak Pinjaman <mark>Ilegal.</mark></h1>
 <p>Kenali risiko pinjaman online ilegal, pahami hak Anda sebagai konsumen, dan pelajari cara melindungi diri serta keluarga dari praktik keuangan yang merugikan.</p>
 <p class="acts"><a class="btn main" href="belajar.html">Mulai Belajar</a><a class="btn line" href="modul-2-mengenali-tanda-tanda.html">Kenali Tanda-Tandanya</a></p></div>
-
+<div class="desk" data-scan>
+<div data-eg>
 <div class="inspect" data-inspect>
 <div class="phone"><p class="phone-from">Nomor tidak dikenal<span>Contoh pesan karangan</span></p>
 <p class="bubble">Halo Kak! Butuh uang? Pinjaman RESMI, <a class="mark" data-clue="0" href="modul-2-mengenali-tanda-tanda.html#tanda-7">pasti cair 5 menit</a>. <a class="mark" data-clue="1" href="modul-2-mengenali-tanda-tanda.html#tanda-6">Bunga 0%</a>, <a class="mark" data-clue="2" href="modul-2-mengenali-tanda-tanda.html#tanda-3">biaya dijelaskan setelah cair</a>.</p>
 <p class="bubble">Pasang aplikasinya, lalu <a class="mark" data-clue="3" href="modul-2-mengenali-tanda-tanda.html#tanda-4">izinkan akses kontak &amp; foto</a> ya. Hanya hari ini! Klik <a class="mark" data-clue="4" href="modul-2-mengenali-tanda-tanda.html#tanda-2">pinjam-yuk.example</a></p></div>
 <div class="clue" role="status"><p class="clue-t">Janji yang terlalu indah</p><p>Pemberi pinjaman yang bertanggung jawab menilai kemampuan bayar dulu.</p></div>
-<p class="clue-hint">Ada 5 bagian yang distabilo. Ketuk untuk tahu alasannya.</p>
-<template><div><p class="clue-t">Janji yang terlalu indah</p><p>Pemberi pinjaman yang bertanggung jawab menilai kemampuan bayar dulu.</p></div><div><p class="clue-t">Terlalu murah untuk jadi kenyataan</p><p>Tanyakan total rupiah yang harus dibayar, termasuk potongan dan denda.</p></div><div><p class="clue-t">Biaya tidak jelas</p><p>Semua biaya seharusnya dijelaskan sebelum Anda setuju.</p></div><div><p class="clue-t">Meminta data yang tidak perlu</p><p>Pindar berizin hanya boleh mengakses kamera, mikrofon, dan lokasi.</p></div><div><p class="clue-t">Tautan dari orang asing</p><p>Jangan diklik. Cari sendiri nama perusahaannya lewat kanal resmi OJK.</p></div></template></div>
+<p class="clue-hint">Ketuk bagian yang distabilo untuk tahu alasannya.</p>
+<template><div><p class="clue-t">Janji yang terlalu indah</p><p>Pemberi pinjaman yang bertanggung jawab menilai kemampuan bayar dulu.</p></div><div><p class="clue-t">Terlalu murah untuk jadi kenyataan</p><p>Tanyakan total rupiah yang harus dibayar, termasuk potongan dan denda.</p></div><div><p class="clue-t">Biaya tidak jelas</p><p>Semua biaya seharusnya dijelaskan sebelum Anda setuju.</p></div><div><p class="clue-t">Meminta data yang tidak perlu</p><p>Pindar berizin hanya boleh mengakses kamera, mikrofon, dan lokasi.</p></div><div><p class="clue-t">Tautan dari orang asing</p><p>Jangan diklik. Cari sendiri nama perusahaannya lewat kanal resmi OJK.</p></div></template></div></div>
+<section class="scan-out" data-scan-out tabindex="-1" aria-labelledby="scan-h" hidden><h2 id="scan-h"></h2><p data-lead></p><p class="bubble" data-marked></p><ol class="found" data-found></ol>
+<div data-next><h3>Langkah berikutnya</h3><p data-next-t></p><p class="acts"><a class="btn main" href="bantuan.html" data-next-a>Cari bantuan resmi</a></p></div></section>
+<form class="desk-in js-only" novalidate><label for="pesan">Dapat pesan seperti ini? Tempel di sini.</label>
+<textarea id="pesan" rows="2" maxlength="4000" autocomplete="off" aria-describedby="pesan-h"></textarea>
+<div class="desk-go"><button class="btn main">Periksa pesan</button><button type="button" class="link" data-clear>Kosongkan</button><p class="hint" id="pesan-h">Tidak disimpan, tidak dikirim.</p></div></form>
+</div>
 </div></section>
 
-<section class="strip"><div class="wrap"><div><h2>Baru dapat pesan tawaran pinjaman?</h2><p>Tempel pesannya. Bagian yang mencurigakan langsung distabilo.</p></div><a class="btn main" href="periksa-pesan.html">Periksa pesan</a></div></section>
+<section class="say-it"><div class="wrap"><h2 class="sr">Apa itu pinjaman online ilegal?</h2>
+<p class="huge">Pinjaman online ilegal adalah layanan yang meminjamkan uang lewat internet <mark>tanpa izin OJK.</mark></p>
+<p class="aside">OJK, Otoritas Jasa Keuangan, adalah lembaga negara yang mengawasi jasa keuangan. Ada juga pinjaman online yang berizin dan diawasi. Dari luar, keduanya bisa tampak sama. Karena itu, <strong>cek dulu</strong>.</p></div></section>
 
-<section class="band"><div class="wrap two">
-<h2>Apa itu pinjaman online ilegal?</h2>
-<div class="prose"><p class="big">Layanan yang meminjamkan uang lewat internet <mark>tanpa izin</mark> dari Otoritas Jasa Keuangan (OJK), lembaga negara yang mengawasi jasa keuangan.</p>
-<p>Tidak semua pinjaman online ilegal. Ada yang berizin dan diawasi. Masalahnya, dari luar keduanya bisa tampak sama. Karena itu, sebelum memberi data atau menerima uang, <strong>cek dulu</strong>.</p></div>
-</div></section>
-
-<section class="band mist"><div class="wrap">
-<h2>Mengapa berbahaya?</h2>
-<div class="danger"><figure class="fig cutfig">
+<section class="money"><div class="wrap"><h2>Pinjam sejuta. Yang masuk Rp750.000.</h2>
+<figure class="fig cutfig">
 <dl class="bars"><div><dt>Tertulis di aplikasi</dt><dd><i style="--w:90.9%"></i><b>Rp1.000.000</b></dd></div>
 <div><dt>Yang masuk ke rekening</dt><dd><i class="low" style="--w:68.2%"></i><b>Rp750.000</b></dd></div>
 <div><dt>Yang harus dibayar 7 hari kemudian</dt><dd><i class="hot" style="--w:100%"></i><b>Rp1.100.000</b></dd></div></dl><figcaption>Contoh karangan untuk belajar. Biaya sebenarnya Rp350.000, yaitu selisih antara yang dibayar dan yang diterima.</figcaption></figure>
@@ -608,54 +645,29 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <li><h3>Data pribadi bisa tersebar</h3><p>Kontak dan foto di HP dipakai untuk menekan peminjam.</p></li>
 <li><h3>Utang terus bertambah</h3><p>Waktu yang pendek mendorong orang meminjam lagi.</p></li>
 <li><h3>Rumah ikut tertekan</h3><p>Ancaman bisa sampai ke keluarga dan teman.</p></li>
-</ul></div>
-<p class="fact"><b>43.229</b><span>pengaduan tentang pinjaman online ilegal diterima Satgas PASTI pada 1 Januari sampai 30 November 2026. Ini jumlah pengaduan, bukan jumlah korban. <a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a></span></p>
-</div></section>
-
-<section class="band"><div class="wrap two">
-<div><h2>Tujuh tanda untuk berhenti dan memeriksa</h2><p>Satu tanda belum tentu berarti ilegal. Tetapi satu tanda sudah cukup untuk mengecek dulu.</p><p><a class="btn" href="modul-2-mengenali-tanda-tanda.html">Pelajari setiap tanda</a></p></div>
-<ol class="seven"><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-1">Identitas perusahaan tidak jelas</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-2">Izinnya tidak bisa dicek</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-3">Biaya dan jatuh tempo tidak jelas</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-4">Meminta akses data yang tidak perlu</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-5">Menagih dengan ancaman</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-6">Iklan yang menyesatkan</a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-7">Janji yang terlalu indah</a></li></ol>
-</div></section>
-
-<section class="band teal"><div class="wrap">
-<h2>Belajar pelan-pelan, lima modul</h2>
-<ol class="mods"><li><a href="modul-1-mengenal-pinjaman-online.html"><b>Mengenal pinjaman online</b><span>Apa itu pinjaman online, bagaimana cara kerjanya, dan apa beda layanan berizin dengan yang ilegal.</span><em>6 menit</em></a></li><li><a href="modul-2-mengenali-tanda-tanda.html"><b>Mengenali tanda-tandanya</b><span>Tujuh tanda yang membuat kita perlu berhenti sebentar dan memeriksa.</span><em>7 menit</em></a></li><li><a href="modul-3-memahami-risiko.html"><b>Memahami risikonya</b><span>Apa yang bisa terjadi pada uang, data pribadi, dan ketenangan di rumah.</span><em>6 menit</em></a></li><li><a href="modul-4-meminjam-dengan-bijak.html"><b>Meminjam dengan bijak</b><span>Cara membaca syarat, menghitung biaya, dan menimbang apakah pinjaman memang perlu.</span><em>8 menit</em></a></li><li><a href="modul-5-melindungi-diri-dan-keluarga.html"><b>Melindungi diri dan keluarga</b><span>Menjaga data, menyikapi tawaran mencurigakan, dan tahu ke mana mencari bantuan.</span><em>7 menit</em></a></li></ol>
-</div></section>
-
-<section class="band"><div class="wrap">
-<h2>Latihan sebelum kejadian sungguhan</h2>
-<div class="try"><a class="try-main" href="skenario.html"><span class="bubble">Mohon transfer biaya admin Rp350.000 ke rek. a.n. pribadi petugas kami. Dana cair 10 menit setelah transfer.</span><b>Apa yang akan Anda lakukan?</b><span>Enam skenario, dari yang mudah sampai yang menjebak. Setiap pilihan dijelaskan alasannya.</span><i class="go">Coba skenario</i></a>
-<ul class="try-list">
-<li><a href="kuis.html"><b>Kuis 10 soal</b><span>Lihat topik yang sudah Anda kuasai dan yang perlu diulang.</span></a></li>
-<li><a href="cek-sebelum-pinjam.html"><b>Cek Sebelum Pinjam</b><span>Sembilan pertanyaan sebelum menyetujui pinjaman.</span></a></li>
-<li><a href="kalkulator.html"><b>Kalkulator biaya</b><span>Lihat uang yang diterima dan total yang harus dibayar.</span></a></li>
-</ul></div>
-</div></section>
-
-<section class="band sun"><div class="wrap two">
-<div><h2>Butuh bantuan sekarang?</h2><p>Kami membantu Anda menemukan kanal resmi yang tepat. Kalau bingung mulai dari mana, hubungi <strong>Kontak OJK 157</strong>.</p><p><a class="btn main" href="bantuan.html">Buka halaman bantuan</a></p></div>
-<ul class="routes">
-<li><a href="bantuan.html#cek-izin"><span>Saya mau</span><b>mengecek izin</b></a></li>
-<li><a href="bantuan.html#ilegal"><span>Saya mau</span><b>melaporkan pinjol ilegal</b></a></li>
-<li><a href="bantuan.html#tertipu"><span>Uang saya</span><b>telanjur ditransfer ke penipu</b></a></li>
-<li><a href="bantuan.html#penagihan"><span>Saya</span><b>ditagih dengan ancaman</b></a></li>
 </ul></div></section>
 
-<section class="band"><div class="wrap who"><svg class="warung" viewBox="0 0 560 360" role="img" aria-label="Ilustrasi warung kecil dengan papan bertuliskan cek dulu">
-<rect width="560" height="360" fill="var(--marker)"/><circle cx="462" cy="78" r="40" fill="#fff"/>
-<path fill="var(--teal-2)" d="M0 292h560v68H0z"/>
-<path fill="#fff" d="M92 140h336v160H92z"/><path fill="var(--teal)" d="M92 226h336v74H92z"/>
-<path fill="var(--ink)" d="M112 152h296v74H112z"/>
-<path fill="var(--clay)" d="M76 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M128.6 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M181.2 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M233.8 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M286.4 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M339 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M391.6 92h52.6v50a26.3 20 0 0 1-52.6 0z"/>
-<path fill="var(--ink)" d="M76 84h368v12H76z"/>
-<g fill="var(--marker)"><rect x="128" y="196" width="26" height="30" rx="4"/><rect x="160" y="186" width="20" height="40" rx="4"/></g>
-<g fill="#fff"><rect x="190" y="200" width="30" height="26" rx="3"/><rect x="352" y="190" width="18" height="36" rx="4"/><rect x="376" y="198" width="22" height="28" rx="4"/></g>
-<circle cx="284" cy="184" r="20" fill="#d9936a"/><path fill="var(--clay)" d="M248 226c0-20 16-26 36-26s36 6 36 26z"/><path fill="var(--teal-2)" d="M262 186c-2-20 8-28 22-28s24 8 22 28c-3-10-10-14-22-14s-19 4-22 14z"/>
-<rect x="150" y="242" width="220" height="42" rx="4" fill="var(--marker)"/><text x="260" y="271" text-anchor="middle" font-size="24" font-weight="800" fill="var(--ink)" font-family="inherit">cek dulu, ya!</text>
-<g fill="var(--ink)"><path d="M462 250h54v10h-54z"/><path d="M468 260h7v44h-7zM503 260h7v44h-7z"/></g><g fill="var(--clay)"><circle cx="478" cy="241" r="10"/><circle cx="498" cy="241" r="10"/></g></svg>
-<div><h2>Dibuat pelajar, untuk siapa saja</h2><p>#CEKDULU adalah proyek pertama watchout, inisiatif nirlaba yang dijalankan pelajar. Kami percaya pedagang, buruh harian, dan ibu rumah tangga berhak mendapat penjelasan keuangan yang mudah dimengerti.</p><p><a class="btn" href="tentang.html">Kenalan dengan kami</a></p></div>
-</div></section></template>
-<template data-page="belajar.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Pusat belajar</h1><p class="lead">Lima modul singkat. Mulai dari yang pertama, atau langsung ke yang Anda butuhkan.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><path d="M150 50C122 28 78 26 36 36v136c42-10 86-8 114 14 28-22 72-24 114-14V36c-42-10-86-8-114 14z" fill="#fff"/><path d="M150 50v136" stroke="var(--line)" stroke-width="5"/><rect x="58" y="68" width="66" height="11" rx="4" fill="var(--line)"/><rect x="58" y="92" width="70" height="18" rx="4" fill="var(--marker)"/><rect x="58" y="124" width="52" height="11" rx="4" fill="var(--line)"/><rect x="176" y="68" width="66" height="11" rx="4" fill="var(--line)"/><rect x="176" y="92" width="48" height="11" rx="4" fill="var(--line)"/><rect x="176" y="116" width="60" height="11" rx="4" fill="var(--line)"/></svg></div></div>
+<section class="heard"><div class="wrap"><div class="heard-h"><h2>Kalau dengar kalimat ini, berhenti dulu.</h2><p>Satu tanda belum tentu berarti ilegal, tetapi sudah cukup untuk mengecek. Kalimatnya karangan, tandanya nyata.</p></div>
+<ol><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-1"><q>Kantornya? Online semua, Kak.</q><span>Identitas perusahaan tidak jelas</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-2"><q>Tenang, kami resmi kok.</q><span>Izinnya tidak bisa dicek</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-3"><q>Biayanya nanti dijelaskan.</q><span>Biaya dan jatuh tempo tidak jelas</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-4"><q>Izinkan akses kontaknya dulu ya.</q><span>Meminta akses data yang tidak perlu</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-5"><q>Bayar, atau kami hubungi keluarga Anda.</q><span>Menagih dengan ancaman</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-6"><q>Selamat! Nomor Anda terpilih.</q><span>Iklan yang menyesatkan</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html#tanda-7"><q>Pasti cair, bunga 0%.</q><span>Janji yang terlalu indah</span></a></li></ol>
+<p class="fact"><b>43.229</b> pengaduan tentang pinjaman online ilegal masuk ke Satgas PASTI pada 1 Januari sampai 30 November 2026. Ini jumlah pengaduan, bukan jumlah korban. <a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a></p></div></section>
+
+<section class="start"><div class="wrap"><h2>Enam menit cukup untuk mulai.</h2>
+<ol class="mods"><li><a href="modul-1-mengenal-pinjaman-online.html"><b>Mengenal pinjaman online</b><span>6 menit</span></a></li><li><a href="modul-2-mengenali-tanda-tanda.html"><b>Mengenali tanda-tandanya</b><span>7 menit</span></a></li><li><a href="modul-3-memahami-risiko.html"><b>Memahami risikonya</b><span>6 menit</span></a></li><li><a href="modul-4-meminjam-dengan-bijak.html"><b>Meminjam dengan bijak</b><span>8 menit</span></a></li><li><a href="modul-5-melindungi-diri-dan-keluarga.html"><b>Melindungi diri dan keluarga</b><span>7 menit</span></a></li></ol>
+<p class="then">Sudah paham? Uji diri lewat <a href="skenario.html">enam cerita</a> atau <a href="kuis.html">kuis 10 soal</a>. Sedang ditawari pinjaman? <a href="kalkulator.html">Hitung biayanya</a>, lalu jawab <a href="cek-sebelum-pinjam.html">sembilan pertanyaan</a> sebelum setuju.</p></div></section>
+
+<section class="call teal"><div class="wrap"><div><h2>Bingung harus ke mana? Mulai dari sini.</h2><p>Kontak OJK, tempat bertanya soal pinjaman dan jasa keuangan.</p><a class="n157" href="tel:157">157</a><p>Atau WhatsApp <a href="https://wa.me/6281157157157">081 157 157 157</a></p></div>
+<ul>
+<li><a href="bantuan.html#cek-izin">Saya mau mengecek izin</a></li>
+<li><a href="bantuan.html#ilegal">Saya mau melaporkan pinjol ilegal</a></li>
+<li><a href="bantuan.html#tertipu">Uang saya telanjur ditransfer ke penipu</a></li>
+<li><a href="bantuan.html#penagihan">Saya ditagih dengan ancaman</a></li>
+</ul></div></section>
+
+<section class="us"><div class="wrap"><div class="no-photo"><h2>Kami pelajar, dan ini proyek pertama kami.</h2>
+<p>Kami percaya pedagang, buruh harian, dan ibu rumah tangga berhak mendapat penjelasan keuangan yang mudah dimengerti. Kalau ada yang masih membingungkan di sini, itu tugas kami untuk memperbaikinya, bukan salah Anda.</p>
+<p class="sign">watchout</p>
+<p class="acts"><a class="btn" href="tentang.html">Kenalan dengan kami</a><a class="btn" href="mitra.html">Ajak kami ke komunitas Anda</a></p></div></div></section></template>
+<template data-page="belajar.html" data-cls="" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Pusat <mark>belajar</mark></h1><div><p class="lead">Lima modul singkat. Mulai dari yang pertama, atau langsung ke yang Anda butuhkan.</p></div></div></div>
 <div class="wrap pad"><ol class="mod-list">
 <li data-mod="modul-1"><div><h2><a href="modul-1-mengenal-pinjaman-online.html">Mengenal pinjaman online</a></h2><p>Apa itu pinjaman online, bagaimana cara kerjanya, dan apa beda layanan berizin dengan yang ilegal.</p><p class="meta">Sekitar 6 menit, 3 soal latihan <span class="done" hidden>Sudah dipelajari</span></p></div>
 <ul class="ticks"><li>Menjelaskan pinjaman online dengan kata-kata sendiri</li><li>Membedakan layanan berizin dan layanan ilegal</li><li>Tahu apa yang perlu dipahami sebelum meminjam</li></ul></li>
@@ -668,8 +680,9 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <li data-mod="modul-5"><div><h2><a href="modul-5-melindungi-diri-dan-keluarga.html">Melindungi diri dan keluarga</a></h2><p>Menjaga data, menyikapi tawaran mencurigakan, dan tahu ke mana mencari bantuan.</p><p class="meta">Sekitar 7 menit, 3 soal latihan <span class="done" hidden>Sudah dipelajari</span></p></div>
 <ul class="ticks"><li>Menjaga data pribadi di HP</li><li>Tahu langkah saat bertemu pinjol yang mencurigakan</li><li>Memilih kanal bantuan yang tepat</li></ul></li></ol>
 <p class="progress-note" data-progress hidden><span></span> <button type="button" class="link">Hapus catatan ini</button></p>
-<div class="next-box"><h2>Sudah selesai membaca?</h2><p>Uji pemahaman Anda dengan skenario dan kuis. Tersedia juga lembar ringkasan untuk ditempel di rumah atau dibagikan di pertemuan warga.</p><p class="acts"><a class="btn main" href="skenario.html">Coba skenario</a><a class="btn" href="kuis.html">Kerjakan kuis</a><a class="btn" href="lembar.html">Lembar untuk dicetak</a><a class="btn" href="kamus.html">Kamus istilah</a></p></div></div></template>
-<template data-page="modul-1-mengenal-pinjaman-online.html" data-cls="module"><div class="head"><div class="wrap"><div><h1>Mengenal pinjaman online</h1><p class="lead">Apa itu pinjaman online, bagaimana cara kerjanya, dan apa beda layanan berizin dengan yang ilegal.</p><p class="meta">Modul 1 dari 5, sekitar 6 menit</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><path d="M150 50C122 28 78 26 36 36v136c42-10 86-8 114 14 28-22 72-24 114-14V36c-42-10-86-8-114 14z" fill="#fff"/><path d="M150 50v136" stroke="var(--line)" stroke-width="5"/><rect x="58" y="68" width="66" height="11" rx="4" fill="var(--line)"/><rect x="58" y="92" width="70" height="18" rx="4" fill="var(--marker)"/><rect x="58" y="124" width="52" height="11" rx="4" fill="var(--line)"/><rect x="176" y="68" width="66" height="11" rx="4" fill="var(--line)"/><rect x="176" y="92" width="48" height="11" rx="4" fill="var(--line)"/><rect x="176" y="116" width="60" height="11" rx="4" fill="var(--line)"/></svg></div></div>
+<h2 class="after-h">Sudah membaca? Sekarang berlatih.</h2>
+<ul class="doors"><li><a href="skenario.html"><b>Enam cerita</b><span>Pilih tindakan, lalu lihat alasannya. Makin lama makin menantang.</span></a></li><li><a href="kuis.html"><b>Kuis 10 soal</b><span>Tahu topik mana yang sudah dikuasai dan mana yang perlu diulang.</span></a></li><li><a href="kamus.html"><b>Kamus istilah</b><span>Tenor, agunan, jatuh tempo, dan kata lain dalam bahasa sehari-hari.</span></a></li><li><a href="lembar.html"><b>Lembar untuk dicetak</b><span>Satu halaman untuk ditempel di rumah atau dibagikan di pertemuan warga.</span></a></li></ul></div></template>
+<template data-page="modul-1-mengenal-pinjaman-online.html" data-cls="module" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Mengenal pinjaman online</h1><div><p class="lead">Apa itu pinjaman online, bagaimana cara kerjanya, dan apa beda layanan berizin dengan yang ilegal.</p><p class="meta">Modul 1 dari 5, sekitar 6 menit</p></div></div></div>
 <div class="wrap mod-wrap">
 <nav class="side" aria-label="Daftar modul"><ol><li data-mod="modul-1"><a href="modul-1-mengenal-pinjaman-online.html" aria-current="page">Mengenal pinjaman online</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-2"><a href="modul-2-mengenali-tanda-tanda.html">Mengenali tanda-tandanya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-3"><a href="modul-3-memahami-risiko.html">Memahami risikonya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-4"><a href="modul-4-meminjam-dengan-bijak.html">Meminjam dengan bijak</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-5"><a href="modul-5-melindungi-diri-dan-keluarga.html">Melindungi diri dan keluarga</a><span class="done" hidden>Sudah dipelajari</span></li></ol></nav>
 <article class="prose" data-read>
@@ -740,7 +753,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <section class="src"><h2>Sumber modul ini</h2><ol class="refs"><li id="seojk19"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI/SEOJK%2019-SEOJK06-2025%20Penyelenggaraan%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi.pdf">Surat Edaran OJK Nomor 19/SEOJK.06/2025 tentang Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi</a><span>Otoritas Jasa Keuangan. Terbit 2025.</span><span>Dipakai untuk: Akses data HP, kontak darurat, usia dan penghasilan minimum, batas biaya, dan batas cicilan pada pinjaman daring berizin.</span></li><li id="pojk22"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/Pelindungan-Konsumen-dan-Masyarakat-di-Sektor-Jasa-Keuangan/FAQ%20POJK%2022%20Tahun%202023%20Pelindungan%20Konsumen%20dan%20Masyarakat%20di%20Sektor%20Jasa%20Keuangan.pdf">Tanya Jawab POJK Nomor 22 Tahun 2023 tentang Pelindungan Konsumen dan Masyarakat di Sektor Jasa Keuangan</a><span>Otoritas Jasa Keuangan. Terbit 2023.</span><span>Dipakai untuk: Tata cara penagihan: jam, hari, dan larangan mengancam atau mempermalukan.</span></li><li id="beda"><a href="https://www.ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/P2PL%20legal%20vs%20ilegal.pdf">Bahaya Fintech P2PL Ilegal: perbedaan penyelenggara ilegal dan berizin</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Perbedaan pengawasan, keterbukaan biaya, dan cara penagihan. Batas biaya di dokumen ini sudah lama; kami memakai SEOJK 19/2025.</span></li><li id="direktori"><a href="https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/default.aspx">Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI)</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Daftar resmi pinjaman daring yang berizin. OJK memperbaruinya secara berkala.</span></li></ol><p class="reviewed">Terakhir diperiksa: <time datetime="2026-12-22">22 Desember 2026</time>. Aturan bisa berubah. Untuk kepastian, tanyakan ke Kontak OJK 157.</p><p class="small">Isi modul ini untuk belajar, bukan nasihat hukum atau keuangan.</p></section>
 <nav class="pager" aria-label="Pindah modul"><a href="belajar.html"><span>Kembali ke</span><b>Pusat belajar</b></a><a class="nx" href="modul-2-mengenali-tanda-tanda.html"><span>Berikutnya</span><b>Mengenali tanda-tandanya</b></a></nav>
 </article></div></template>
-<template data-page="modul-2-mengenali-tanda-tanda.html" data-cls="module"><div class="head"><div class="wrap"><div><h1>Mengenali tanda-tandanya</h1><p class="lead">Tujuh tanda yang membuat kita perlu berhenti sebentar dan memeriksa.</p><p class="meta">Modul 2 dari 5, sekitar 7 menit</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><path d="M28 30a14 14 0 0 1 14-14h176a14 14 0 0 1 14 14v96a14 14 0 0 1-14 14H76l-34 30v-30a14 14 0 0 1-14-14z" fill="#fff"/><rect x="50" y="42" width="130" height="11" rx="4" fill="var(--line)"/><rect x="50" y="66" width="96" height="18" rx="4" fill="var(--marker)"/><rect x="50" y="98" width="74" height="11" rx="4" fill="var(--line)"/><circle cx="206" cy="128" r="34" fill="var(--mist)" fill-opacity=".35" stroke="var(--marker)" stroke-width="11"/><path d="m232 154 27 27" stroke="var(--marker)" stroke-width="15" stroke-linecap="round"/></svg></div></div>
+<template data-page="modul-2-mengenali-tanda-tanda.html" data-cls="module" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Mengenali tanda-tandanya</h1><div><p class="lead">Tujuh tanda yang membuat kita perlu berhenti sebentar dan memeriksa.</p><p class="meta">Modul 2 dari 5, sekitar 7 menit</p></div></div></div>
 <div class="wrap mod-wrap">
 <nav class="side" aria-label="Daftar modul"><ol><li data-mod="modul-1"><a href="modul-1-mengenal-pinjaman-online.html">Mengenal pinjaman online</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-2"><a href="modul-2-mengenali-tanda-tanda.html" aria-current="page">Mengenali tanda-tandanya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-3"><a href="modul-3-memahami-risiko.html">Memahami risikonya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-4"><a href="modul-4-meminjam-dengan-bijak.html">Meminjam dengan bijak</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-5"><a href="modul-5-melindungi-diri-dan-keluarga.html">Melindungi diri dan keluarga</a><span class="done" hidden>Sudah dipelajari</span></li></ol></nav>
 <article class="prose" data-read>
@@ -802,7 +815,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <section class="src"><h2>Sumber modul ini</h2><ol class="refs"><li id="waspada"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Waspada!-Pinjaman-Online-Ilegal.aspx">Waspada! Pinjaman Online Ilegal (infografis)</a><span>Otoritas Jasa Keuangan. Terbit sekitar 2021.</span><span>Dipakai untuk: Ciri-ciri pinjaman online ilegal dan cara menghindarinya. Angka di dalamnya sudah lama, jadi kami tidak mengutipnya.</span></li><li id="seojk19"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI/SEOJK%2019-SEOJK06-2025%20Penyelenggaraan%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi.pdf">Surat Edaran OJK Nomor 19/SEOJK.06/2025 tentang Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi</a><span>Otoritas Jasa Keuangan. Terbit 2025.</span><span>Dipakai untuk: Akses data HP, kontak darurat, usia dan penghasilan minimum, batas biaya, dan batas cicilan pada pinjaman daring berizin.</span></li><li id="tagih2026"><a href="https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Tindak-Praktik-Penagihan-Melanggar-Hukum-dan-Panggil-Indosaku.aspx">Siaran Pers SP 84/DKPU/OJK/IV/2026 tentang penindakan praktik penagihan yang melanggar hukum</a><span>Otoritas Jasa Keuangan. Terbit 28 April 2026.</span><span>Dipakai untuk: Larangan penagihan yang mengintimidasi dan tanggung jawab perusahaan atas penagih pihak ketiga.</span></li><li id="pastiOkt"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Tindak-Aktivitas-Keuangan-Ilegal,-Penipuan-Transaksi-Keuangan,-dan-Pergadaian-Ilegal.aspx">Siaran Pers SP-17/STPASTI/X/2026: Satgas PASTI Tindak Aktivitas Keuangan Ilegal, Penipuan Transaksi Keuangan, dan Pergadaian Ilegal</a><span>Satgas PASTI, OJK. Terbit 27 Oktober 2026.</span><span>Dipakai untuk: Modus terbaru: pinjaman cepat lewat aplikasi tidak resmi dan penyamaran sebagai lembaga lain.</span></li><li id="direktori"><a href="https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/default.aspx">Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI)</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Daftar resmi pinjaman daring yang berizin. OJK memperbaruinya secara berkala.</span></li></ol><p class="reviewed">Terakhir diperiksa: <time datetime="2026-12-22">22 Desember 2026</time>. Aturan bisa berubah. Untuk kepastian, tanyakan ke Kontak OJK 157.</p><p class="small">Isi modul ini untuk belajar, bukan nasihat hukum atau keuangan.</p></section>
 <nav class="pager" aria-label="Pindah modul"><a href="modul-1-mengenal-pinjaman-online.html"><span>Sebelumnya</span><b>Mengenal pinjaman online</b></a><a class="nx" href="modul-3-memahami-risiko.html"><span>Berikutnya</span><b>Memahami risikonya</b></a></nav>
 </article></div></template>
-<template data-page="modul-3-memahami-risiko.html" data-cls="module"><div class="head"><div class="wrap"><div><h1>Memahami risikonya</h1><p class="lead">Apa yang bisa terjadi pada uang, data pribadi, dan ketenangan di rumah.</p><p class="meta">Modul 3 dari 5, sekitar 6 menit</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="52" y="136" width="46" height="60" rx="6" fill="#fff"/><rect x="112" y="100" width="46" height="96" rx="6" fill="var(--marker)"/><rect x="172" y="50" width="46" height="146" rx="6" fill="#d8735a"/><path d="m54 106 58-34 52-44" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="m142 26 24 0 0 24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<template data-page="modul-3-memahami-risiko.html" data-cls="module" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Memahami risikonya</h1><div><p class="lead">Apa yang bisa terjadi pada uang, data pribadi, dan ketenangan di rumah.</p><p class="meta">Modul 3 dari 5, sekitar 6 menit</p></div></div></div>
 <div class="wrap mod-wrap">
 <nav class="side" aria-label="Daftar modul"><ol><li data-mod="modul-1"><a href="modul-1-mengenal-pinjaman-online.html">Mengenal pinjaman online</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-2"><a href="modul-2-mengenali-tanda-tanda.html">Mengenali tanda-tandanya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-3"><a href="modul-3-memahami-risiko.html" aria-current="page">Memahami risikonya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-4"><a href="modul-4-meminjam-dengan-bijak.html">Meminjam dengan bijak</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-5"><a href="modul-5-melindungi-diri-dan-keluarga.html">Melindungi diri dan keluarga</a><span class="done" hidden>Sudah dipelajari</span></li></ol></nav>
 <article class="prose" data-read>
@@ -855,7 +868,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <section class="src"><h2>Sumber modul ini</h2><ol class="refs"><li id="seojk19"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI/SEOJK%2019-SEOJK06-2025%20Penyelenggaraan%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi.pdf">Surat Edaran OJK Nomor 19/SEOJK.06/2025 tentang Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi</a><span>Otoritas Jasa Keuangan. Terbit 2025.</span><span>Dipakai untuk: Akses data HP, kontak darurat, usia dan penghasilan minimum, batas biaya, dan batas cicilan pada pinjaman daring berizin.</span></li><li id="pastiOkt"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Tindak-Aktivitas-Keuangan-Ilegal,-Penipuan-Transaksi-Keuangan,-dan-Pergadaian-Ilegal.aspx">Siaran Pers SP-17/STPASTI/X/2026: Satgas PASTI Tindak Aktivitas Keuangan Ilegal, Penipuan Transaksi Keuangan, dan Pergadaian Ilegal</a><span>Satgas PASTI, OJK. Terbit 27 Oktober 2026.</span><span>Dipakai untuk: Modus terbaru: pinjaman cepat lewat aplikasi tidak resmi dan penyamaran sebagai lembaga lain.</span></li><li id="pasti"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-Pasti-Perkuat-Pencegahan-dan-Percepat-Penanganan-Aktivitas-Keuangan-Ilegal-Serta-Penipuan-Digital.aspx">Siaran Pers SP 22/STPASTI/XII/2026: Satgas PASTI Perkuat Pencegahan dan Percepat Penanganan Aktivitas Keuangan Ilegal serta Penipuan Digital</a><span>Satgas PASTI, OJK. Terbit 17 Desember 2026.</span><span>Dipakai untuk: Jumlah pinjol ilegal yang dihentikan, jumlah pengaduan, dan data laporan IASC.</span></li><li id="iasc"><a href="https://iasc.ojk.go.id/">Situs resmi IASC: tentang IASC dan langkah pelaporan</a><span>Indonesia Anti-Scam Centre. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Peran IASC dan data yang perlu disiapkan sebelum melapor.</span></li></ol><p class="reviewed">Terakhir diperiksa: <time datetime="2026-12-22">22 Desember 2026</time>. Aturan bisa berubah. Untuk kepastian, tanyakan ke Kontak OJK 157.</p><p class="small">Isi modul ini untuk belajar, bukan nasihat hukum atau keuangan.</p></section>
 <nav class="pager" aria-label="Pindah modul"><a href="modul-2-mengenali-tanda-tanda.html"><span>Sebelumnya</span><b>Mengenali tanda-tandanya</b></a><a class="nx" href="modul-4-meminjam-dengan-bijak.html"><span>Berikutnya</span><b>Meminjam dengan bijak</b></a></nav>
 </article></div></template>
-<template data-page="modul-4-meminjam-dengan-bijak.html" data-cls="module"><div class="head"><div class="wrap"><div><h1>Meminjam dengan bijak</h1><p class="lead">Cara membaca syarat, menghitung biaya, dan menimbang apakah pinjaman memang perlu.</p><p class="meta">Modul 4 dari 5, sekitar 8 menit</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="76" y="12" width="138" height="196" rx="18" fill="#fff"/><rect x="94" y="30" width="102" height="42" rx="8" fill="var(--ink)"/><text x="186" y="59" text-anchor="end" font-family="inherit" font-size="22" font-weight="800" fill="var(--marker)">Rp ?</text><rect x="94" y="88" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="130" y="88" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="166" y="88" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="94" y="124" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="130" y="124" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="166" y="124" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="94" y="160" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="130" y="160" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="166" y="160" width="28" height="26" rx="6" fill="var(--marker)"/></svg></div></div>
+<template data-page="modul-4-meminjam-dengan-bijak.html" data-cls="module" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Meminjam dengan bijak</h1><div><p class="lead">Cara membaca syarat, menghitung biaya, dan menimbang apakah pinjaman memang perlu.</p><p class="meta">Modul 4 dari 5, sekitar 8 menit</p></div></div></div>
 <div class="wrap mod-wrap">
 <nav class="side" aria-label="Daftar modul"><ol><li data-mod="modul-1"><a href="modul-1-mengenal-pinjaman-online.html">Mengenal pinjaman online</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-2"><a href="modul-2-mengenali-tanda-tanda.html">Mengenali tanda-tandanya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-3"><a href="modul-3-memahami-risiko.html">Memahami risikonya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-4"><a href="modul-4-meminjam-dengan-bijak.html" aria-current="page">Meminjam dengan bijak</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-5"><a href="modul-5-melindungi-diri-dan-keluarga.html">Melindungi diri dan keluarga</a><span class="done" hidden>Sudah dipelajari</span></li></ol></nav>
 <article class="prose" data-read>
@@ -924,7 +937,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <section class="src"><h2>Sumber modul ini</h2><ol class="refs"><li id="seojk19"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI/SEOJK%2019-SEOJK06-2025%20Penyelenggaraan%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi.pdf">Surat Edaran OJK Nomor 19/SEOJK.06/2025 tentang Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi</a><span>Otoritas Jasa Keuangan. Terbit 2025.</span><span>Dipakai untuk: Akses data HP, kontak darurat, usia dan penghasilan minimum, batas biaya, dan batas cicilan pada pinjaman daring berizin.</span></li><li id="pojk22"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/Pelindungan-Konsumen-dan-Masyarakat-di-Sektor-Jasa-Keuangan/FAQ%20POJK%2022%20Tahun%202023%20Pelindungan%20Konsumen%20dan%20Masyarakat%20di%20Sektor%20Jasa%20Keuangan.pdf">Tanya Jawab POJK Nomor 22 Tahun 2023 tentang Pelindungan Konsumen dan Masyarakat di Sektor Jasa Keuangan</a><span>Otoritas Jasa Keuangan. Terbit 2023.</span><span>Dipakai untuk: Tata cara penagihan: jam, hari, dan larangan mengancam atau mempermalukan.</span></li></ol><p class="reviewed">Terakhir diperiksa: <time datetime="2026-12-22">22 Desember 2026</time>. Aturan bisa berubah. Untuk kepastian, tanyakan ke Kontak OJK 157.</p><p class="small">Isi modul ini untuk belajar, bukan nasihat hukum atau keuangan.</p></section>
 <nav class="pager" aria-label="Pindah modul"><a href="modul-3-memahami-risiko.html"><span>Sebelumnya</span><b>Memahami risikonya</b></a><a class="nx" href="modul-5-melindungi-diri-dan-keluarga.html"><span>Berikutnya</span><b>Melindungi diri dan keluarga</b></a></nav>
 </article></div></template>
-<template data-page="modul-5-melindungi-diri-dan-keluarga.html" data-cls="module"><div class="head"><div class="wrap"><div><h1>Melindungi diri dan keluarga</h1><p class="lead">Menjaga data, menyikapi tawaran mencurigakan, dan tahu ke mana mencari bantuan.</p><p class="meta">Modul 5 dari 5, sekitar 7 menit</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><path d="M150 12 230 40v60c0 54-34 88-80 106-46-18-80-52-80-106V40z" fill="#fff"/><path d="M150 36 208 56v44c0 40-24 64-58 80-34-16-58-40-58-80V56z" fill="var(--marker)"/><path d="m124 106 20 20 36-42" fill="none" stroke="var(--ink)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<template data-page="modul-5-melindungi-diri-dan-keluarga.html" data-cls="module" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Melindungi diri dan keluarga</h1><div><p class="lead">Menjaga data, menyikapi tawaran mencurigakan, dan tahu ke mana mencari bantuan.</p><p class="meta">Modul 5 dari 5, sekitar 7 menit</p></div></div></div>
 <div class="wrap mod-wrap">
 <nav class="side" aria-label="Daftar modul"><ol><li data-mod="modul-1"><a href="modul-1-mengenal-pinjaman-online.html">Mengenal pinjaman online</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-2"><a href="modul-2-mengenali-tanda-tanda.html">Mengenali tanda-tandanya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-3"><a href="modul-3-memahami-risiko.html">Memahami risikonya</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-4"><a href="modul-4-meminjam-dengan-bijak.html">Meminjam dengan bijak</a><span class="done" hidden>Sudah dipelajari</span></li><li data-mod="modul-5"><a href="modul-5-melindungi-diri-dan-keluarga.html" aria-current="page">Melindungi diri dan keluarga</a><span class="done" hidden>Sudah dipelajari</span></li></ol></nav>
 <article class="prose" data-read>
@@ -993,7 +1006,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <section class="src"><h2>Sumber modul ini</h2><ol class="refs"><li id="pojk22"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/Pelindungan-Konsumen-dan-Masyarakat-di-Sektor-Jasa-Keuangan/FAQ%20POJK%2022%20Tahun%202023%20Pelindungan%20Konsumen%20dan%20Masyarakat%20di%20Sektor%20Jasa%20Keuangan.pdf">Tanya Jawab POJK Nomor 22 Tahun 2023 tentang Pelindungan Konsumen dan Masyarakat di Sektor Jasa Keuangan</a><span>Otoritas Jasa Keuangan. Terbit 2023.</span><span>Dipakai untuk: Tata cara penagihan: jam, hari, dan larangan mengancam atau mempermalukan.</span></li><li id="seojk19"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI/SEOJK%2019-SEOJK06-2025%20Penyelenggaraan%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi.pdf">Surat Edaran OJK Nomor 19/SEOJK.06/2025 tentang Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi</a><span>Otoritas Jasa Keuangan. Terbit 2025.</span><span>Dipakai untuk: Akses data HP, kontak darurat, usia dan penghasilan minimum, batas biaya, dan batas cicilan pada pinjaman daring berizin.</span></li><li id="tagih2026"><a href="https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Tindak-Praktik-Penagihan-Melanggar-Hukum-dan-Panggil-Indosaku.aspx">Siaran Pers SP 84/DKPU/OJK/IV/2026 tentang penindakan praktik penagihan yang melanggar hukum</a><span>Otoritas Jasa Keuangan. Terbit 28 April 2026.</span><span>Dipakai untuk: Larangan penagihan yang mengintimidasi dan tanggung jawab perusahaan atas penagih pihak ketiga.</span></li><li id="sipasti"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Kanal-Pengaduan-Satgas-PASTI-Berpindah-ke-SIPASTI.aspx">Kanal Pengaduan Satgas PASTI Berpindah ke SIPASTI</a><span>Satgas PASTI, OJK. Terbit 24 April 2025.</span><span>Dipakai untuk: Kanal resmi untuk melaporkan pinjol ilegal.</span></li><li id="iasc"><a href="https://iasc.ojk.go.id/">Situs resmi IASC: tentang IASC dan langkah pelaporan</a><span>Indonesia Anti-Scam Centre. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Peran IASC dan data yang perlu disiapkan sebelum melapor.</span></li><li id="iascPalsu"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Waspada-Penipuan-Website-Mengatasnamakan-Indonesia-Anti-Scam-Centre-IASC.aspx">Siaran Pers SP 3/STPASTI/III/2025: Waspada Penipuan Website Mengatasnamakan IASC</a><span>Satgas PASTI, OJK. Terbit 28 Maret 2025.</span><span>Dipakai untuk: Laporan ke IASC hanya lewat iasc.ojk.go.id. Memuat kontak resmi OJK.</span></li><li id="polri110"><a href="https://inp.polri.go.id/artikel/110-hotline-service-to-be-accessible-across-the-country">110 hotline service to be accessible across the country (bahasa Inggris)</a><span>Kepolisian Negara Republik Indonesia. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Layanan darurat kepolisian 110.</span></li></ol><p class="reviewed">Terakhir diperiksa: <time datetime="2026-12-22">22 Desember 2026</time>. Aturan bisa berubah. Untuk kepastian, tanyakan ke Kontak OJK 157.</p><p class="small">Isi modul ini untuk belajar, bukan nasihat hukum atau keuangan.</p></section>
 <nav class="pager" aria-label="Pindah modul"><a href="modul-4-meminjam-dengan-bijak.html"><span>Sebelumnya</span><b>Meminjam dengan bijak</b></a><a class="nx" href="skenario.html"><span>Berikutnya</span><b>Coba skenario</b></a></nav>
 </article></div></template>
-<template data-page="skenario.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Apa yang akan Anda lakukan?</h1><p class="lead">Enam cerita, makin lama makin menantang. Salah pilih tidak apa-apa. Di sini tempatnya berlatih.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="40" y="16" width="104" height="188" rx="18" fill="#fff"/><rect x="54" y="42" width="76" height="46" rx="8" fill="var(--marker)"/><rect x="54" y="104" width="60" height="11" rx="4" fill="var(--line)"/><rect x="54" y="126" width="44" height="11" rx="4" fill="var(--line)"/><circle cx="92" cy="180" r="9" fill="var(--line)"/><path d="M156 76h30c18 0 18-32 40-32M156 144h30c18 0 18 32 40 32" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="246" cy="44" r="24" fill="var(--ok-2)"/><path d="m235 44 8 8 15-17" fill="none" stroke="var(--ok)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="246" cy="176" r="24" fill="var(--clay-2)"/><path d="m237 167 18 18m0-18-18 18" stroke="var(--clay)" stroke-width="6" stroke-linecap="round"/></svg></div></div>
+<template data-page="skenario.html" data-cls="" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Apa yang akan <mark>Anda</mark> lakukan?</h1><div><p class="lead">Enam cerita, makin lama makin menantang. Salah pilih tidak apa-apa. Di sini tempatnya berlatih.</p></div></div></div>
 <div class="wrap pad" data-steps="Skenario"><p class="small">Semua nama, pesan, dan layanan di halaman ini karangan.</p>
 <section class="step scen" data-step><h2 tabindex="-1"><small>Skenario 1 dari 6, tingkat dasar</small>Pesan yang datang tiba-tiba</h2>
 <div class="scen-grid"><div><p>Yuni sedang butuh uang untuk bayar sekolah anaknya. Ia tidak pernah mengajukan pinjaman ke mana pun, lalu pesan ini masuk.</p><div class="phone"><p class="phone-from">Nomor tidak dikenal<span>SMS</span></p><p class="bubble">Selamat! Anda terpilih dpt pinjaman 5jt. Cair 5 menit, tanpa syarat. Klik: cair-kilat.example</p></div></div>
@@ -1054,7 +1067,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <section class="step end" data-end hidden><h2 tabindex="-1">Enam skenario selesai</h2><p data-score></p>
 <p>Pola yang sama muncul berulang kali: <strong>berhenti, cek lewat jalur yang Anda buka sendiri, baru putuskan</strong>. Bahkan setelah semuanya terbukti resmi, tetap hitung kemampuan bayar.</p>
 <p class="acts"><a class="btn main" href="kuis.html">Lanjut ke kuis</a><button type="button" class="btn" data-restart>Ulangi skenario</button></p></section></div></template>
-<template data-page="kuis.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Kuis keamanan finansial</h1><p class="lead">Sepuluh soal. Penjelasan langsung muncul setelah setiap jawaban. Di akhir, Anda tahu topik mana yang perlu diulang.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="70" y="14" width="150" height="192" rx="14" fill="#fff"/><circle cx="102" cy="44" r="12" fill="var(--mist)" stroke="var(--teal)" stroke-width="4"/><rect x="126" y="37" width="70" height="15" rx="4" fill="var(--line)"/><circle cx="102" cy="92" r="12" fill="var(--teal)" stroke="var(--teal)" stroke-width="4"/><rect x="126" y="85" width="74" height="15" rx="4" fill="var(--marker)"/><circle cx="102" cy="140" r="12" fill="var(--mist)" stroke="var(--teal)" stroke-width="4"/><rect x="126" y="133" width="52" height="15" rx="4" fill="var(--line)"/><circle cx="222" cy="172" r="34" fill="var(--marker)"/><path d="m207 173 11 11 21-24" fill="none" stroke="var(--ink)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<template data-page="kuis.html" data-cls="" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Kuis <mark>keamanan</mark> finansial</h1><div><p class="lead">Sepuluh soal. Penjelasan langsung muncul setelah setiap jawaban. Di akhir, Anda tahu topik mana yang perlu diulang.</p></div></div></div>
 <div class="wrap pad narrow" data-steps="Soal" data-quiz>
 <section class="step" data-step><fieldset class="q" data-q="kuis-1" data-topic="dasar">
 <legend><span class="q-n">Soal 1 dari 10</span>Lembaga yang memberi izin dan mengawasi pinjaman daring di Indonesia adalah...</legend>
@@ -1140,7 +1153,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <h3>Pemahaman per topik</h3><ul class="topics"><li data-topic="dasar"><b>Dasar pinjaman online</b><span data-r></span><a href="modul-1-mengenal-pinjaman-online.html">Pelajari modulnya</a></li><li data-topic="tanda"><b>Tanda yang perlu diperiksa</b><span data-r></span><a href="modul-2-mengenali-tanda-tanda.html">Pelajari modulnya</a></li><li data-topic="risiko"><b>Risiko</b><span data-r></span><a href="modul-3-memahami-risiko.html">Pelajari modulnya</a></li><li data-topic="hitung"><b>Menghitung dan menimbang</b><span data-r></span><a href="modul-4-meminjam-dengan-bijak.html">Pelajari modulnya</a></li><li data-topic="lindung"><b>Perlindungan dan bantuan</b><span data-r></span><a href="modul-5-melindungi-diri-dan-keluarga.html">Pelajari modulnya</a></li></ul>
 <p class="acts"><button type="button" class="btn main" data-restart>Ulangi kuis</button><a class="btn" href="cek-sebelum-pinjam.html">Lanjut ke Cek Sebelum Pinjam</a></p>
 <p class="small">Hasil ini tidak disimpan dan tidak dikirim ke mana pun.</p></section></div></template>
-<template data-page="cek-sebelum-pinjam.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Cek Sebelum Pinjam</h1><p class="lead">Sembilan pertanyaan untuk memastikan Anda punya cukup informasi sebelum menyetujui pinjaman.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="70" y="14" width="150" height="192" rx="14" fill="#fff"/><rect x="112" y="4" width="66" height="26" rx="8" fill="var(--marker)"/><rect x="90" y="45" width="28" height="28" rx="6" fill="var(--mist)"/><path d="m92 59 8 8 15-17" fill="none" stroke="var(--teal)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="130" y="53" width="66" height="13" rx="4" fill="var(--line)"/><rect x="90" y="85" width="28" height="28" rx="6" fill="var(--mist)"/><path d="m92 99 8 8 15-17" fill="none" stroke="var(--teal)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="130" y="93" width="54" height="13" rx="4" fill="var(--line)"/><rect x="90" y="125" width="28" height="28" rx="6" fill="var(--mist)"/><rect x="130" y="133" width="62" height="13" rx="4" fill="var(--marker)"/></svg></div></div>
+<template data-page="cek-sebelum-pinjam.html" data-cls="" data-nav="periksa.html"><div class="head sun"><div class="wrap"><h1><mark>Cek</mark> Sebelum Pinjam</h1><div><p class="lead">Sembilan pertanyaan untuk memastikan Anda punya cukup informasi sebelum menyetujui pinjaman.</p></div></div></div>
 <div class="wrap pad narrow"><p class="notice"><strong>Daftar ini tidak menentukan apakah sebuah layanan legal atau ilegal.</strong> Kepastian izin hanya bisa didapat dari <a href="bantuan.html#cek-izin">kanal resmi OJK</a>.</p>
 <form data-check novalidate>
 <fieldset class="ck" data-id="identitas" data-key><legend>1. Apakah Anda sudah memastikan identitas perusahaannya?</legend><p class="hint">Nama perusahaan lengkap, alamat kantor, dan layanan pengaduan.</p>
@@ -1173,7 +1186,7 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <p class="acts js-only"><button class="btn main">Lihat hasil</button><button type="reset" class="btn">Kosongkan jawaban</button></p>
 <p class="err" data-err role="alert" hidden></p></form>
 <section class="result" data-result tabindex="-1" hidden aria-labelledby="hasil"><h2 id="hasil"></h2><p data-msg></p><div data-todo></div><p class="small">Hasil ini berdasarkan jawaban Anda sendiri, bukan pemeriksaan terhadap perusahaannya. Jawaban tidak disimpan dan tidak dikirim.</p></section></div></template>
-<template data-page="kalkulator.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Berapa yang sebenarnya dibayar?</h1><p class="lead">Masukkan angka dari tawaran yang Anda terima. Kalkulator ini menunjukkan biaya sebenarnya dalam rupiah.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="76" y="12" width="138" height="196" rx="18" fill="#fff"/><rect x="94" y="30" width="102" height="42" rx="8" fill="var(--ink)"/><text x="186" y="59" text-anchor="end" font-family="inherit" font-size="22" font-weight="800" fill="var(--marker)">Rp ?</text><rect x="94" y="88" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="130" y="88" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="166" y="88" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="94" y="124" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="130" y="124" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="166" y="124" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="94" y="160" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="130" y="160" width="28" height="26" rx="6" fill="var(--mist)"/><rect x="166" y="160" width="28" height="26" rx="6" fill="var(--marker)"/></svg></div></div>
+<template data-page="kalkulator.html" data-cls="" data-nav="periksa.html"><div class="head sun"><div class="wrap"><h1>Berapa yang <mark>sebenarnya</mark> dibayar?</h1><div><p class="lead">Masukkan angka dari tawaran yang Anda terima. Kalkulator ini menunjukkan biaya sebenarnya dalam rupiah.</p></div></div></div>
 <div class="wrap pad"><div class="calc">
 <form data-calc novalidate>
 <div class="f"><label for="pokok">Jumlah pinjaman</label><div class="in"><span aria-hidden="true">Rp</span><input id="pokok" inputmode="numeric" autocomplete="off" value="1.000.000" aria-describedby="pokok-e"></div><p class="err" id="pokok-e"></p></div>
@@ -1201,7 +1214,14 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <p>Sebagai pembanding, seluruh biaya pinjaman konsumtif di pindar berizin dibatasi paling tinggi 0,3% per hari untuk pinjaman sampai 6 bulan, dan 0,2% per hari untuk yang lebih lama. Denda, pajak, dan biaya tanda tangan elektronik tidak termasuk. <a class="cite" href="sumber.html#seojk19">OJK, 2025</a></p>
 <p class="notice"><strong>Hanya untuk belajar.</strong> Biaya yang sebenarnya bergantung pada perjanjian dan ketentuan yang berlaku. Hasil di sini tidak menunjukkan apakah sebuah layanan legal, dan bukan saran untuk meminjam.</p>
 <p><a href="modul-4-meminjam-dengan-bijak.html">Pelajari cara membaca perjanjian di Modul 4</a></p></div></div></template>
-<template data-page="periksa-pesan.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Dapat pesan mencurigakan?</h1><p class="lead">Tempel pesannya di sini. Bagian yang perlu diperiksa akan kami stabilo dan jelaskan.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><path d="M28 30a14 14 0 0 1 14-14h176a14 14 0 0 1 14 14v96a14 14 0 0 1-14 14H76l-34 30v-30a14 14 0 0 1-14-14z" fill="#fff"/><rect x="50" y="42" width="130" height="11" rx="4" fill="var(--line)"/><rect x="50" y="66" width="96" height="18" rx="4" fill="var(--marker)"/><rect x="50" y="98" width="74" height="11" rx="4" fill="var(--line)"/><circle cx="206" cy="128" r="34" fill="var(--mist)" fill-opacity=".35" stroke="var(--marker)" stroke-width="11"/><path d="m232 154 27 27" stroke="var(--marker)" stroke-width="15" stroke-linecap="round"/></svg></div></div>
+<template data-page="periksa.html" data-cls="" data-nav="periksa.html"><div class="head sun"><div class="wrap"><h1>Sudah sampai mana <mark>tawarannya?</mark></h1><div><p class="lead">Pilih yang paling mirip dengan keadaan Anda. Kalau tidak yakin, mulai dari yang pertama.</p></div></div></div>
+<div class="wrap pad"><ol class="stages">
+<li><h2>Baru dapat pesannya</h2><p>Lewat SMS, WhatsApp, atau media sosial. Tempel pesannya, dan bagian yang perlu diperiksa langsung distabilo.</p><a class="btn main" href="periksa-pesan.html">Periksa pesan</a></li>
+<li><h2>Sudah disebut angkanya</h2><p>Ada jumlah pinjaman, bunga, dan lama pinjaman. Lihat berapa yang benar-benar masuk dan berapa yang harus dibayar.</p><a class="btn main" href="kalkulator.html">Hitung biayanya</a></li>
+<li><h2>Hampir setuju</h2><p>Sembilan pertanyaan untuk memastikan tidak ada yang terlewat sebelum memberi data atau menandatangani apa pun.</p><a class="btn main" href="cek-sebelum-pinjam.html">Jawab pertanyaannya</a></li>
+<li><h2>Sudah telanjur</h2><p>Uang sudah dikirim, data sudah diberikan, atau mulai ditagih dengan kasar. Masih ada yang bisa dilakukan.</p><a class="btn main" href="bantuan.html">Cari bantuan resmi</a></li></ol>
+<p class="notice">Alat-alat ini membantu Anda berpikir. Tidak satu pun bisa memastikan sebuah layanan legal atau ilegal. Kepastian izin hanya ada di <a href="bantuan.html#cek-izin">kanal resmi OJK</a>.</p></div></template>
+<template data-page="periksa-pesan.html" data-cls="" data-nav="periksa.html"><div class="head sun"><div class="wrap"><h1>Dapat pesan <mark>mencurigakan?</mark></h1><div><p class="lead">Tempel pesannya di sini. Bagian yang perlu diperiksa akan kami stabilo dan jelaskan.</p></div></div></div>
 <div class="wrap pad"><div class="scan js-only" data-scan>
 <form novalidate><label for="pesan">Isi pesan</label>
 <textarea id="pesan" rows="7" maxlength="4000" autocomplete="off" aria-describedby="pesan-h"></textarea>
@@ -1216,12 +1236,12 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <p class="notice scan-note"><strong>Alat ini mencocokkan kata, bukan memeriksa perusahaan.</strong> Pesan tanpa stabilo belum tentu aman, dan pesan dengan stabilo belum tentu ilegal. Izin hanya bisa dipastikan lewat <a href="bantuan.html#cek-izin">kanal resmi OJK</a>.</p>
 <h2>Yang kami cari di dalam pesan</h2>
 <dl class="rules"><div><dt>Ancaman atau mempermalukan<small>Contoh: sebar foto, hubungi semua kontak, permalukan</small></dt><dd>Menagih dengan ancaman atau menyebarkan data tidak diperbolehkan, siapa pun penagihnya. Simpan pesannya sebagai bukti. <a href="bantuan.html#penagihan">Langkah kalau diancam</a></dd></div><div><dt>Diminta membayar lebih dulu<small>Contoh: transfer biaya admin, bayar deposit, biaya pencairan</small></dt><dd>Meminta transfer sebelum pinjaman cair adalah pola penipuan yang umum. Jangan kirim uang apa pun. <a href="bantuan.html#tertipu">Kalau uang telanjur dikirim</a></dd></div><div><dt>Meminta data rahasia<small>Contoh: kode OTP, PIN, kata sandi, foto KTP</small></dt><dd>Kode OTP, PIN, dan kata sandi tidak boleh diberikan kepada siapa pun. Foto KTP bisa dipakai orang lain untuk meminjam atas nama Anda. <a href="modul-5-melindungi-diri-dan-keluarga.html">Cara menjaga data pribadi</a></dd></div><div><dt>Meminta akses isi HP<small>Contoh: izinkan akses kontak, buka galeri</small></dt><dd>Pindar berizin hanya boleh mengakses kamera, mikrofon, dan lokasi. Kontak dan galeri foto tidak perlu untuk menilai pinjaman. <a href="modul-2-mengenali-tanda-tanda.html#tanda-4">Pelajari tanda ini</a></dd></div><div><dt>Janji yang terlalu indah<small>Contoh: pasti cair, cair 5 menit, tanpa syarat</small></dt><dd>Pemberi pinjaman yang bertanggung jawab menilai kemampuan bayar dulu. Tidak ada pinjaman yang pasti disetujui. <a href="modul-2-mengenali-tanda-tanda.html#tanda-7">Pelajari tanda ini</a></dd></div><div><dt>Biaya yang tidak masuk akal atau tidak jelas<small>Contoh: bunga 0%, tanpa bunga, biaya dijelaskan nanti</small></dt><dd>Setiap pinjaman punya biaya. Tanyakan total rupiah yang diterima dan total yang harus dibayar, secara tertulis. <a href="kalkulator.html">Hitung biaya sebenarnya</a></dd></div><div><dt>Mengaku resmi<small>Contoh: resmi OJK, terdaftar OJK, berizin</small></dt><dd>Siapa pun bisa menulis “resmi”. Cocokkan nama perusahaannya huruf demi huruf di daftar OJK, atau tanyakan ke 157. <a href="bantuan.html#cek-izin">Cara mengecek izin</a></dd></div><div><dt>Tautan atau aplikasi kiriman<small>Contoh: klik tautan, pasang aplikasi, berkas .apk</small></dt><dd>Jangan dibuka, termasuk yang namanya mirip OJK atau bank. Cari sendiri alamat resminya. <a href="modul-2-mengenali-tanda-tanda.html#tanda-6">Pelajari tanda ini</a></dd></div><div><dt>Membuat Anda terburu-buru<small>Contoh: hanya hari ini, segera, kuota terbatas</small></dt><dd>Tekanan waktu membuat orang tidak sempat memeriksa. Tawaran yang baik masih akan ada besok. <a href="modul-2-mengenali-tanda-tanda.html#tanda-6">Pelajari tanda ini</a></dd></div></dl></div></template>
-<template data-page="kamus.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Kamus istilah</h1><p class="lead">Kata-kata yang sering muncul di tawaran dan perjanjian pinjaman, dalam bahasa sehari-hari.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><path d="M150 50C122 28 78 26 36 36v136c42-10 86-8 114 14 28-22 72-24 114-14V36c-42-10-86-8-114 14z" fill="#fff"/><path d="M150 50v136" stroke="var(--line)" stroke-width="5"/><rect x="58" y="68" width="66" height="11" rx="4" fill="var(--line)"/><rect x="58" y="92" width="70" height="18" rx="4" fill="var(--marker)"/><rect x="58" y="124" width="52" height="11" rx="4" fill="var(--line)"/><rect x="176" y="68" width="66" height="11" rx="4" fill="var(--line)"/><rect x="176" y="92" width="48" height="11" rx="4" fill="var(--line)"/><rect x="176" y="116" width="60" height="11" rx="4" fill="var(--line)"/></svg></div></div>
+<template data-page="kamus.html" data-cls="" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Kamus <mark>istilah</mark></h1><div><p class="lead">Kata-kata yang sering muncul di tawaran dan perjanjian pinjaman, dalam bahasa sehari-hari.</p></div></div></div>
 <div class="wrap pad"><dl class="gloss"><div id="agunan"><dt>Agunan</dt><dd>Barang berharga yang dijaminkan untuk pinjaman, misalnya BPKB atau sertifikat. Disebut juga jaminan. Kalau pinjaman tidak dibayar, barang itu bisa diambil.</dd></div><div id="biaya-admin"><dt>Biaya admin</dt><dd>Biaya untuk mengurus pinjaman. Kadang langsung dipotong, sehingga uang yang masuk ke rekening lebih kecil dari jumlah pinjaman.</dd></div><div id="bunga"><dt>Bunga</dt><dd>Biaya karena memakai uang orang lain. Biasanya ditulis dalam persen per hari, per bulan, atau per tahun. Selalu perhatikan yang mana.</dd></div><div id="bunga-flat"><dt>Bunga flat</dt><dd>Bunga yang selalu dihitung dari jumlah pinjaman awal, walaupun utangnya sudah dicicil sebagian.</dd></div><div id="cicilan"><dt>Cicilan</dt><dd>Uang yang dibayar secara bertahap sampai pinjaman lunas.</dd></div><div id="debt-collector"><dt>Debt collector</dt><dd>Orang yang bertugas menagih utang. Disebut juga penagih. Ia tidak boleh mengancam atau mempermalukan. <a class="cite" href="sumber.html#tagih2026">OJK, 2026</a></dd></div><div id="denda"><dt>Denda</dt><dd>Biaya tambahan karena terlambat membayar.</dd></div><div id="iasc"><dt>IASC</dt><dd>Indonesia Anti-Scam Centre, tempat melaporkan penipuan transaksi keuangan. Bukan tempat mengadukan bunga atau penagihan. <a class="cite" href="sumber.html#iasc">IASC</a></dd></div><div id="jatuh-tempo"><dt>Jatuh tempo</dt><dd>Tanggal terakhir untuk membayar. Lewat dari tanggal ini, denda bisa mulai dihitung.</dd></div><div id="kode-otp"><dt>Kode OTP</dt><dd>Kode sekali pakai yang dikirim ke HP untuk membuktikan bahwa itu benar Anda. Jangan berikan kepada siapa pun.</dd></div><div id="ojk"><dt>OJK</dt><dd>Otoritas Jasa Keuangan, lembaga negara yang mengatur dan mengawasi jasa keuangan. Kontaknya 157.</dd></div><div id="pindar"><dt>Pindar</dt><dd>Singkatan dari pinjaman daring. Dipakai untuk layanan pinjaman online yang berizin OJK.</dd></div><div id="pinjol-ilegal"><dt>Pinjol ilegal</dt><dd>Pinjaman online yang berjalan tanpa izin OJK.</dd></div><div id="pokok-pinjaman"><dt>Pokok pinjaman</dt><dd>Jumlah uang yang dipinjam, belum termasuk bunga dan biaya lain.</dd></div><div id="satgas-pasti"><dt>Satgas PASTI</dt><dd>Satuan tugas yang memberantas aktivitas keuangan ilegal. Laporannya lewat SIPASTI. <a class="cite" href="sumber.html#sipasti">Satgas PASTI, OJK, 2025</a></dd></div><div id="tenor"><dt>Tenor</dt><dd>Lama pinjaman, dari uang diterima sampai harus lunas.</dd></div></dl>
 <div class="next-box"><h2>Masih ada kata yang tidak jelas?</h2><p>Minta pemberi pinjaman menjelaskannya secara tertulis. Kalau mereka tidak mau menjelaskan, jangan setuju dulu.</p><p class="acts"><a class="btn main" href="cek-sebelum-pinjam.html">Cek Sebelum Pinjam</a><a class="btn" href="modul-4-meminjam-dengan-bijak.html">Cara membaca perjanjian</a></p></div></div></template>
-<template data-page="bantuan.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Apa yang sedang Anda hadapi?</h1><p class="lead">Pilih yang paling sesuai. Kami arahkan ke lembaga resmi yang menanganinya.</p>
+<template data-page="bantuan.html" data-cls="" data-nav="bantuan.html"><div class="head teal"><div class="wrap"><h1>Apa yang sedang Anda hadapi?</h1><div><p class="lead">Pilih yang paling sesuai. Kami arahkan ke lembaga resmi yang menanganinya.</p>
 <ul class="pick">
-<li><a href="#cek-izin">Saya mau mengecek izin</a></li><li><a href="#ilegal">Saya menemukan pinjol ilegal</a></li><li><a href="#tertipu">Uang saya telanjur ditransfer ke penipu</a></li><li><a href="#penagihan">Saya ditagih dengan cara yang buruk</a></li><li><a href="#umum">Saya punya pertanyaan lain</a></li></ul></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="96" y="12" width="112" height="196" rx="20" fill="#fff"/><rect x="110" y="40" width="84" height="66" rx="10" fill="var(--marker)"/><text x="152" y="84" text-anchor="middle" font-family="inherit" font-size="34" font-weight="800" fill="var(--ink)">157</text><rect x="118" y="124" width="68" height="11" rx="4" fill="var(--line)"/><rect x="118" y="144" width="46" height="11" rx="4" fill="var(--line)"/><circle cx="152" cy="184" r="10" fill="var(--teal)"/><path d="M74 78c-16 20-16 44 0 64M230 78c16 20 16 44 0 64" fill="none" stroke="var(--marker)" stroke-width="8" stroke-linecap="round"/></svg></div></div>
+<li><a href="#cek-izin">Saya mau mengecek izin</a></li><li><a href="#ilegal">Saya menemukan pinjol ilegal</a></li><li><a href="#tertipu">Uang saya telanjur ditransfer ke penipu</a></li><li><a href="#penagihan">Saya ditagih dengan cara yang buruk</a></li><li><a href="#umum">Saya punya pertanyaan lain</a></li></ul></div></div></div>
 <div class="wrap pad help-page">
 <p class="notice urgent"><strong>Merasa terancam atau dalam bahaya?</strong> Hubungi polisi di <a href="tel:110">110</a>. <a class="cite" href="sumber.html#polri110">Polri</a></p>
 
@@ -1257,38 +1277,38 @@ select{font:700 1.0625rem var(--font);color:var(--ink);background:var(--paper);b
 <section id="umum"><h2>Pertanyaan umum soal hak konsumen</h2>
 <ul class="chan"><li><a href="#ojk157">Kontak OJK 157</a><span>Bank, pinjaman, asuransi, investasi, dan lembaga keuangan lain.</span></li><li><a href="https://bicara131.bi.go.id/">Bank Indonesia Bicara 131</a><span>Sistem pembayaran seperti QRIS, dan uang rupiah.</span></li></ul></section>
 <section class="src"><h2>Sumber halaman ini</h2><ol class="refs"><li id="iascPalsu"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Waspada-Penipuan-Website-Mengatasnamakan-Indonesia-Anti-Scam-Centre-IASC.aspx">Siaran Pers SP 3/STPASTI/III/2025: Waspada Penipuan Website Mengatasnamakan IASC</a><span>Satgas PASTI, OJK. Terbit 28 Maret 2025.</span><span>Dipakai untuk: Laporan ke IASC hanya lewat iasc.ojk.go.id. Memuat kontak resmi OJK.</span></li><li id="sipasti"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Kanal-Pengaduan-Satgas-PASTI-Berpindah-ke-SIPASTI.aspx">Kanal Pengaduan Satgas PASTI Berpindah ke SIPASTI</a><span>Satgas PASTI, OJK. Terbit 24 April 2025.</span><span>Dipakai untuk: Kanal resmi untuk melaporkan pinjol ilegal.</span></li><li id="iasc"><a href="https://iasc.ojk.go.id/">Situs resmi IASC: tentang IASC dan langkah pelaporan</a><span>Indonesia Anti-Scam Centre. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Peran IASC dan data yang perlu disiapkan sebelum melapor.</span></li><li id="pojk22"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/Pelindungan-Konsumen-dan-Masyarakat-di-Sektor-Jasa-Keuangan/FAQ%20POJK%2022%20Tahun%202023%20Pelindungan%20Konsumen%20dan%20Masyarakat%20di%20Sektor%20Jasa%20Keuangan.pdf">Tanya Jawab POJK Nomor 22 Tahun 2023 tentang Pelindungan Konsumen dan Masyarakat di Sektor Jasa Keuangan</a><span>Otoritas Jasa Keuangan. Terbit 2023.</span><span>Dipakai untuk: Tata cara penagihan: jam, hari, dan larangan mengancam atau mempermalukan.</span></li><li id="laps"><a href="https://ojk.go.id/id/kanal/edukasi-dan-perlindungan-konsumen/Pages/Lembaga-Alternatif-Penyelesaian-Sengketa.aspx">Lembaga Alternatif Penyelesaian Sengketa (LAPS SJK)</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Jalur sengketa dengan lembaga keuangan resmi setelah pengaduan ke lembaga itu tidak selesai.</span></li><li id="direktori"><a href="https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/default.aspx">Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI)</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Daftar resmi pinjaman daring yang berizin. OJK memperbaruinya secara berkala.</span></li><li id="aduan"><a href="https://aduankonten.id/">Aduan Konten</a><span>Kementerian Komunikasi dan Digital. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Kanal pelaporan konten negatif, serta rujukan resmi ke SIPASTI dan IASC.</span></li><li id="polri110"><a href="https://inp.polri.go.id/artikel/110-hotline-service-to-be-accessible-across-the-country">110 hotline service to be accessible across the country (bahasa Inggris)</a><span>Kepolisian Negara Republik Indonesia. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Layanan darurat kepolisian 110.</span></li></ol><p class="reviewed">Terakhir diperiksa: <time datetime="2026-12-22">22 Desember 2026</time>. Aturan bisa berubah. Untuk kepastian, tanyakan ke Kontak OJK 157.</p></section></div></template>
-<template data-page="tentang.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Dibuat pelajar, untuk siapa saja</h1><p class="lead">watchout adalah inisiatif nirlaba yang dijalankan pelajar, di bidang pelindungan keuangan dan pemberdayaan ekonomi. #CEKDULU adalah proyek pertama kami.</p></div></div></div>
-<div class="wrap pad about"><div class="about-top"><svg class="warung" viewBox="0 0 560 360" role="img" aria-label="Ilustrasi warung kecil dengan papan bertuliskan cek dulu">
-<rect width="560" height="360" fill="var(--marker)"/><circle cx="462" cy="78" r="40" fill="#fff"/>
-<path fill="var(--teal-2)" d="M0 292h560v68H0z"/>
-<path fill="#fff" d="M92 140h336v160H92z"/><path fill="var(--teal)" d="M92 226h336v74H92z"/>
-<path fill="var(--ink)" d="M112 152h296v74H112z"/>
-<path fill="var(--clay)" d="M76 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M128.6 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M181.2 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M233.8 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M286.4 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="#fff" d="M339 92h52.6v50a26.3 20 0 0 1-52.6 0z"/><path fill="var(--clay)" d="M391.6 92h52.6v50a26.3 20 0 0 1-52.6 0z"/>
-<path fill="var(--ink)" d="M76 84h368v12H76z"/>
-<g fill="var(--marker)"><rect x="128" y="196" width="26" height="30" rx="4"/><rect x="160" y="186" width="20" height="40" rx="4"/></g>
-<g fill="#fff"><rect x="190" y="200" width="30" height="26" rx="3"/><rect x="352" y="190" width="18" height="36" rx="4"/><rect x="376" y="198" width="22" height="28" rx="4"/></g>
-<circle cx="284" cy="184" r="20" fill="#d9936a"/><path fill="var(--clay)" d="M248 226c0-20 16-26 36-26s36 6 36 26z"/><path fill="var(--teal-2)" d="M262 186c-2-20 8-28 22-28s24 8 22 28c-3-10-10-14-22-14s-19 4-22 14z"/>
-<rect x="150" y="242" width="220" height="42" rx="4" fill="var(--marker)"/><text x="260" y="271" text-anchor="middle" font-size="24" font-weight="800" fill="var(--ink)" font-family="inherit">cek dulu, ya!</text>
-<g fill="var(--ink)"><path d="M462 250h54v10h-54z"/><path d="M468 260h7v44h-7zM503 260h7v44h-7z"/></g><g fill="var(--clay)"><circle cx="478" cy="241" r="10"/><circle cx="498" cy="241" r="10"/></g></svg><div><h2>Visi</h2><p class="big">Indonesia di mana setiap orang, apa pun keadaan ekonominya, punya pengetahuan dan sumber daya untuk mengambil keputusan keuangan yang tepat.</p>
-<h2>Misi</h2><p>Meningkatkan kesadaran dan ketahanan keuangan masyarakat yang kurang terlayani melalui edukasi digital yang mudah diakses, keterlibatan komunitas, dan materi belajar yang praktis.</p></div></div>
+<template data-page="mitra.html" data-cls="" data-nav="mitra.html"><div class="head "><div class="wrap"><h1>Satu jam, satu RT, <mark>lebih siap.</mark></h1><div><p class="lead">Untuk PKK, karang taruna, sekolah, koperasi, rumah ibadah, dan organisasi masyarakat. Semua materi boleh dipakai gratis.</p><p class="acts"><a class="btn main" href="lembar.html">Ambil lembar ringkasan</a></p></div></div></div>
+<div class="wrap pad"><h2>Contoh sesi untuk 20 sampai 30 warga</h2><p class="under">Ini usulan, bukan aturan. Silakan ubah sesuai waktu dan peserta Anda.</p>
+<ol class="hour">
+<li><b>10 menit</b><div><h3>Baca satu pesan bersama</h3><p>Tampilkan <a href="skenario.html">skenario pertama</a>. Tanya peserta: apa yang akan Anda lakukan? Belum perlu dijawab.</p></div></li>
+<li><b>20 menit</b><div><h3>Kenali tujuh tanda</h3><p>Pakai <a href="modul-2-mengenali-tanda-tanda.html">Modul 2</a>. Minta peserta menyebut kalimat yang pernah mereka dengar sendiri.</p></div></li>
+<li><b>15 menit</b><div><h3>Berlatih dalam kelompok kecil</h3><p>Setiap kelompok mendapat satu skenario, lalu menceritakan pilihannya kepada yang lain.</p></div></li>
+<li><b>10 menit</b><div><h3>Simpan nomor yang benar</h3><p>Bersama-sama simpan <a href="bantuan.html">Kontak OJK 157</a> dan kenali kapan menghubungi SIPASTI, IASC, atau polisi.</p></div></li>
+<li><b>5 menit</b><div><h3>Bawa pulang</h3><p>Bagikan <a href="lembar.html">lembar ringkasan</a> untuk ditempel di rumah.</p></div></li></ol>
+<div class="rows">
+<section><h2>Yang perlu disiapkan</h2><div class="prose"><ul class="ticks"><li>Satu HP atau laptop, lebih baik dengan proyektor</li><li>Lembar ringkasan yang sudah dicetak, satu per keluarga</li><li>Seseorang yang dikenal warga untuk memandu</li></ul></div></section>
+<section><h2>Yang perlu dijaga</h2><div class="prose"><p>Jangan minta peserta menceritakan utangnya di depan umum. Kalau ada yang ingin bercerita, bicaralah berdua setelah acara, lalu arahkan ke <a href="bantuan.html">kanal resmi</a>.</p><p>Jangan mengumpulkan foto KTP, nomor rekening, atau dokumen pinjaman siapa pun.</p></div></section>
+<section><h2>Yang kami harapkan dari Anda</h2><div class="prose"><p>Kabar tentang bagian mana yang membingungkan warga. Kami juga mencari praktisi keuangan atau hukum yang bersedia memeriksa isi situs ini.</p>
+<p>Alamat kontak kemitraan akan kami umumkan di halaman ini. Sementara itu, semua materi boleh langsung dipakai.</p></div></section></div></div></template>
+<template data-page="tentang.html" data-cls="" data-nav="tentang.html"><div class="head "><div class="wrap"><h1>Dibuat pelajar, untuk <mark>siapa saja</mark></h1><div><p class="lead">watchout adalah inisiatif nirlaba yang dijalankan pelajar, di bidang pelindungan keuangan dan pemberdayaan ekonomi. #CEKDULU adalah proyek pertama kami.</p></div></div></div>
+<div class="wrap pad about"><div class="no-photo"><h2>Visi</h2><p class="huge">Indonesia di mana setiap orang, apa pun keadaan ekonominya, punya pengetahuan dan sumber daya untuk mengambil keputusan keuangan yang tepat.</p>
+<h2>Misi</h2><p class="big">Meningkatkan kesadaran dan ketahanan keuangan masyarakat yang kurang terlayani melalui edukasi digital yang mudah diakses, keterlibatan komunitas, dan materi belajar yang praktis.</p></div>
 <div class="rows">
 <section><h2>Mengapa pelindungan keuangan?</h2><div class="prose"><p>Layanan keuangan digital kini ada di hampir setiap HP. Penjelasan yang mudah dimengerti belum sebanyak itu. Survei nasional 2026 mencatat indeks literasi keuangan 72,54% di perkotaan dan 64,42% di perdesaan. <a class="cite" href="sumber.html#snlik">OJK, LPS, dan BPS, 2026</a> Kami ingin membantu memperkecil jarak itu.</p></div></section>
 <section><h2>Mengapa mulai dari pinjol ilegal?</h2><div class="prose"><p>Karena masalahnya dekat dan bisa dicegah. Dari 48.047 pengaduan yang diterima Satgas PASTI pada Januari sampai November 2026, 43.229 di antaranya tentang pinjaman online ilegal. <a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a> Banyak kerugian bisa dihindari dengan satu kebiasaan sederhana: cek dulu.</p></div></section>
 <section><h2>Siapa yang ingin kami bantu?</h2><div class="prose"><ul class="ticks"><li>Keluarga berpenghasilan rendah</li><li>Pekerja informal, seperti buruh harian, pengemudi, dan asisten rumah tangga</li><li>Pedagang kecil</li><li>Siapa pun yang memakai layanan keuangan digital tetapi belum pernah mendapat penjelasannya</li></ul></div></section>
 <section><h2>Cara kami mengajar</h2><div class="prose"><p><strong>Berlatih, bukan menghafal.</strong> Setiap modul punya cerita, contoh hitungan, dan soal. <strong>Tanpa menghakimi.</strong> Orang meminjam karena punya kebutuhan nyata, dan kami menghormati itu. <strong>Bisa dibawa pulang.</strong> Ringkasannya <a href="lembar.html">tersedia untuk dicetak</a>.</p></div></section>
 <section><h2>Janji kami soal isi</h2><div class="prose"><p>Setiap angka dan aturan disertai sumber yang bisa Anda buka. Kami mengutamakan OJK dan lembaga negara, mencantumkan tanggal pemeriksaan, dan tidak mengarang angka. Kami tidak merekomendasikan pemberi pinjaman mana pun dan tidak menerima bayaran untuk itu.</p></div></section>
-<section><h2 id="mitra">Bekerja sama</h2><div class="prose"><p>Kami terbuka bekerja sama dengan sekolah, karang taruna, PKK, koperasi, rumah ibadah, dan organisasi masyarakat. Contohnya:</p>
-<ul class="ticks"><li>Sesi belajar bersama untuk 20 sampai 30 warga</li><li>Pembagian lembar ringkasan di posyandu, pasar, atau balai warga</li><li>Pemeriksaan isi oleh praktisi keuangan atau hukum</li></ul>
-<p>Alamat kontak kemitraan akan kami umumkan di halaman ini. Sementara itu, semua materi di situs ini boleh langsung dipakai untuk kegiatan belajar di komunitas Anda.</p></div></section>
+<section><h2 id="mitra">Bekerja sama</h2><div class="prose"><p>Kami terbuka bekerja sama dengan sekolah, karang taruna, PKK, koperasi, rumah ibadah, dan organisasi masyarakat. <a href="mitra.html">Lihat contoh sesi belajar bersama</a>.</p></div></section>
 <section><h2 id="privasi">Privasi</h2><div class="prose"><p>Tidak ada akun, formulir pendaftaran, iklan, atau pelacak di situs ini. Jawaban kuis, angka kalkulator, dan pesan yang Anda periksa hanya diproses di HP Anda. Tombol “Dengarkan” memakai suara bawaan peramban Anda. Satu-satunya yang disimpan adalah catatan modul yang sudah Anda selesaikan, di peramban Anda sendiri, dan bisa dihapus dari <a href="belajar.html">Pusat belajar</a>.</p></div></section>
 <section><h2>Yang perlu diketahui</h2><div class="prose"><p class="notice">Kami bukan lembaga pemerintah, firma hukum, lembaga keuangan, atau penasihat keuangan, dan tidak berafiliasi dengan OJK. Isi situs ini untuk belajar dan tidak menggantikan nasihat profesional atau informasi resmi.</p></div></section>
 </div></div></template>
-<template data-page="sumber.html" data-cls=""><div class="head"><div class="wrap"><div><h1>Sumber dan data</h1><p class="lead">Dari mana informasi kami berasal, dan cara membaca angkanya dengan benar.</p></div><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="70" y="14" width="150" height="192" rx="14" fill="#fff"/><rect x="112" y="4" width="66" height="26" rx="8" fill="var(--marker)"/><rect x="90" y="45" width="28" height="28" rx="6" fill="var(--mist)"/><path d="m92 59 8 8 15-17" fill="none" stroke="var(--teal)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="130" y="53" width="66" height="13" rx="4" fill="var(--line)"/><rect x="90" y="85" width="28" height="28" rx="6" fill="var(--mist)"/><path d="m92 99 8 8 15-17" fill="none" stroke="var(--teal)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="130" y="93" width="54" height="13" rx="4" fill="var(--line)"/><rect x="90" y="125" width="28" height="28" rx="6" fill="var(--mist)"/><rect x="130" y="133" width="62" height="13" rx="4" fill="var(--marker)"/></svg></div></div>
+<template data-page="sumber.html" data-cls="" data-nav="tentang.html"><div class="head "><div class="wrap"><h1>Sumber dan <mark>data</mark></h1><div><p class="lead">Dari mana informasi kami berasal, dan cara membaca angkanya dengan benar.</p></div></div></div>
 <div class="wrap pad"><h2>Membaca angka dengan hati-hati</h2>
 <div class="stats"><article><p class="num">43.229</p><h3>pengaduan tentang pinjol ilegal</h3><p class="meta">1 Januari sampai 30 November 2026</p><p>Jumlah pengaduan masyarakat tentang pinjaman online ilegal yang diterima Satgas PASTI, dari total 48.047 pengaduan. Artinya sekitar 9 dari 10 pengaduan.</p><p><strong>Yang tidak ditunjukkan:</strong> Ini jumlah pengaduan, bukan jumlah korban. Satu orang bisa mengadu lebih dari sekali, dan banyak orang tidak melapor.</p><p><a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a></p></article><article><p class="num">1.199</p><h3>pinjol ilegal dihentikan</h3><p class="meta">1 Januari sampai 30 November 2026</p><p>Jumlah pinjaman online ilegal yang dihentikan Satgas PASTI pada periode itu.</p><p><strong>Yang tidak ditunjukkan:</strong> Ini bukan jumlah semua pinjol ilegal yang ada. Layanan yang belum ditemukan tidak terhitung, dan nama baru bisa muncul kapan saja.</p><p><a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a></p></article><article><p class="num">64,42%</p><h3>indeks literasi keuangan di perdesaan</h3><p class="meta">Survei 26 Januari sampai 18 Februari 2026</p><p>Hasil survei nasional OJK, LPS, dan BPS. Di perkotaan 72,54%, secara nasional 69,57%. Survei ini mengukur pengetahuan, keterampilan, keyakinan, sikap, dan perilaku keuangan.</p><p><strong>Yang tidak ditunjukkan:</strong> Ini hasil survei atas 75.000 responden berusia 15 sampai 79 tahun, bukan sensus. Survei ini tidak mengukur pinjol ilegal secara khusus.</p><p><a class="cite" href="sumber.html#snlik">OJK, LPS, dan BPS, 2026</a></p></article><article><p class="num">780.706</p><h3>laporan penipuan diterima IASC</h3><p class="meta">22 November 2024 sampai 30 November 2026</p><p>Jumlah laporan penipuan transaksi keuangan yang masuk ke Indonesia Anti-Scam Centre sejak mulai beroperasi.</p><p><strong>Yang tidak ditunjukkan:</strong> Angka ini mencakup semua jenis penipuan transaksi, bukan hanya yang terkait pinjaman.</p><p><a class="cite" href="sumber.html#pasti">Satgas PASTI, OJK, 2026</a></p></article></div>
 <h2>Daftar sumber</h2><ol class="refs"><li id="seojk19"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI/SEOJK%2019-SEOJK06-2025%20Penyelenggaraan%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi.pdf">Surat Edaran OJK Nomor 19/SEOJK.06/2025 tentang Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi</a><span>Otoritas Jasa Keuangan. Terbit 2025.</span><span>Dipakai untuk: Akses data HP, kontak darurat, usia dan penghasilan minimum, batas biaya, dan batas cicilan pada pinjaman daring berizin.</span></li><li id="pojk22"><a href="https://www.ojk.go.id/id/regulasi/Documents/Pages/Pelindungan-Konsumen-dan-Masyarakat-di-Sektor-Jasa-Keuangan/FAQ%20POJK%2022%20Tahun%202023%20Pelindungan%20Konsumen%20dan%20Masyarakat%20di%20Sektor%20Jasa%20Keuangan.pdf">Tanya Jawab POJK Nomor 22 Tahun 2023 tentang Pelindungan Konsumen dan Masyarakat di Sektor Jasa Keuangan</a><span>Otoritas Jasa Keuangan. Terbit 2023.</span><span>Dipakai untuk: Tata cara penagihan: jam, hari, dan larangan mengancam atau mempermalukan.</span></li><li id="tagih2026"><a href="https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Tindak-Praktik-Penagihan-Melanggar-Hukum-dan-Panggil-Indosaku.aspx">Siaran Pers SP 84/DKPU/OJK/IV/2026 tentang penindakan praktik penagihan yang melanggar hukum</a><span>Otoritas Jasa Keuangan. Terbit 28 April 2026.</span><span>Dipakai untuk: Larangan penagihan yang mengintimidasi dan tanggung jawab perusahaan atas penagih pihak ketiga.</span></li><li id="waspada"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Waspada!-Pinjaman-Online-Ilegal.aspx">Waspada! Pinjaman Online Ilegal (infografis)</a><span>Otoritas Jasa Keuangan. Terbit sekitar 2021.</span><span>Dipakai untuk: Ciri-ciri pinjaman online ilegal dan cara menghindarinya. Angka di dalamnya sudah lama, jadi kami tidak mengutipnya.</span></li><li id="beda"><a href="https://www.ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/P2PL%20legal%20vs%20ilegal.pdf">Bahaya Fintech P2PL Ilegal: perbedaan penyelenggara ilegal dan berizin</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Perbedaan pengawasan, keterbukaan biaya, dan cara penagihan. Batas biaya di dokumen ini sudah lama; kami memakai SEOJK 19/2025.</span></li><li id="pasti"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-Pasti-Perkuat-Pencegahan-dan-Percepat-Penanganan-Aktivitas-Keuangan-Ilegal-Serta-Penipuan-Digital.aspx">Siaran Pers SP 22/STPASTI/XII/2026: Satgas PASTI Perkuat Pencegahan dan Percepat Penanganan Aktivitas Keuangan Ilegal serta Penipuan Digital</a><span>Satgas PASTI, OJK. Terbit 17 Desember 2026.</span><span>Dipakai untuk: Jumlah pinjol ilegal yang dihentikan, jumlah pengaduan, dan data laporan IASC.</span></li><li id="pastiOkt"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Tindak-Aktivitas-Keuangan-Ilegal,-Penipuan-Transaksi-Keuangan,-dan-Pergadaian-Ilegal.aspx">Siaran Pers SP-17/STPASTI/X/2026: Satgas PASTI Tindak Aktivitas Keuangan Ilegal, Penipuan Transaksi Keuangan, dan Pergadaian Ilegal</a><span>Satgas PASTI, OJK. Terbit 27 Oktober 2026.</span><span>Dipakai untuk: Modus terbaru: pinjaman cepat lewat aplikasi tidak resmi dan penyamaran sebagai lembaga lain.</span></li><li id="sipasti"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Kanal-Pengaduan-Satgas-PASTI-Berpindah-ke-SIPASTI.aspx">Kanal Pengaduan Satgas PASTI Berpindah ke SIPASTI</a><span>Satgas PASTI, OJK. Terbit 24 April 2025.</span><span>Dipakai untuk: Kanal resmi untuk melaporkan pinjol ilegal.</span></li><li id="iasc"><a href="https://iasc.ojk.go.id/">Situs resmi IASC: tentang IASC dan langkah pelaporan</a><span>Indonesia Anti-Scam Centre. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Peran IASC dan data yang perlu disiapkan sebelum melapor.</span></li><li id="iascPalsu"><a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Waspada-Penipuan-Website-Mengatasnamakan-Indonesia-Anti-Scam-Centre-IASC.aspx">Siaran Pers SP 3/STPASTI/III/2025: Waspada Penipuan Website Mengatasnamakan IASC</a><span>Satgas PASTI, OJK. Terbit 28 Maret 2025.</span><span>Dipakai untuk: Laporan ke IASC hanya lewat iasc.ojk.go.id. Memuat kontak resmi OJK.</span></li><li id="direktori"><a href="https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/default.aspx">Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI)</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Daftar resmi pinjaman daring yang berizin. OJK memperbaruinya secara berkala.</span></li><li id="laps"><a href="https://ojk.go.id/id/kanal/edukasi-dan-perlindungan-konsumen/Pages/Lembaga-Alternatif-Penyelesaian-Sengketa.aspx">Lembaga Alternatif Penyelesaian Sengketa (LAPS SJK)</a><span>Otoritas Jasa Keuangan. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Jalur sengketa dengan lembaga keuangan resmi setelah pengaduan ke lembaga itu tidak selesai.</span></li><li id="snlik"><a href="https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Hasil-SNLIK-Tahun-2026.aspx">Siaran Pers Bersama: Hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) Tahun 2026</a><span>OJK, LPS, dan BPS. Terbit 11 Agustus 2026.</span><span>Dipakai untuk: Tingkat literasi dan inklusi keuangan nasional, perkotaan, dan perdesaan.</span></li><li id="aduan"><a href="https://aduankonten.id/">Aduan Konten</a><span>Kementerian Komunikasi dan Digital. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Kanal pelaporan konten negatif, serta rujukan resmi ke SIPASTI dan IASC.</span></li><li id="polri110"><a href="https://inp.polri.go.id/artikel/110-hotline-service-to-be-accessible-across-the-country">110 hotline service to be accessible across the country (bahasa Inggris)</a><span>Kepolisian Negara Republik Indonesia. Halaman resmi yang diperbarui berkala.</span><span>Dipakai untuk: Layanan darurat kepolisian 110.</span></li></ol>
 <h2>Kalau aturannya berubah</h2><p class="prose">Kami memeriksa isi situs terhadap dokumen di atas pada 22 Desember 2026. Aturan, kontak, dan angka bisa berubah setelah tanggal itu. Kalau ada perbedaan, yang berlaku adalah informasi dari lembaga resminya.</p></div></template>
-<template data-page="lembar.html" data-cls="sheet-page"><div class="head"><div class="wrap"><div><h1>Lembar untuk dicetak</h1><p class="lead">Satu halaman A4. Boleh diperbanyak dan dibagikan gratis.</p><p class="acts"><a class="btn line" data-wa href="https://wa.me/?text=Ada%20tawaran%20pinjaman%3F%20Cek%20dulu.%0A1.%20Berhenti.%20Jangan%20klik%20tautan.%20Jangan%20kirim%20uang%2C%20KTP%2C%20atau%20kode%20OTP.%0A2.%20Cek.%20Tanyakan%20nama%20perusahaannya%20ke%20OJK%20157%20atau%20WhatsApp%20OJK%20081157157157.%0A3.%20Cerita.%20Bicarakan%20dengan%20orang%20yang%20Anda%20percaya%20sebelum%20setuju.%0A%0A%23CEKDULU%20oleh%20watchout">Kirim lewat WhatsApp</a></p></div></div></div>
+<template data-page="lembar.html" data-cls="sheet-page" data-nav="belajar.html"><div class="head "><div class="wrap"><h1>Lembar untuk dicetak</h1><div><p class="lead">Satu halaman A4. Boleh diperbanyak dan dibagikan gratis.</p><p class="acts"><a class="btn line" data-wa href="https://wa.me/?text=Ada%20tawaran%20pinjaman%3F%20Cek%20dulu.%0A1.%20Berhenti.%20Jangan%20klik%20tautan.%20Jangan%20kirim%20uang%2C%20KTP%2C%20atau%20kode%20OTP.%0A2.%20Cek.%20Tanyakan%20nama%20perusahaannya%20ke%20OJK%20157%20atau%20WhatsApp%20OJK%20081157157157.%0A3.%20Cerita.%20Bicarakan%20dengan%20orang%20yang%20Anda%20percaya%20sebelum%20setuju.%0A%0A%23CEKDULU%20oleh%20watchout">Kirim lewat WhatsApp</a></p></div></div></div>
 <div class="wrap pad"><article class="sheet"><header><p class="sheet-b">#CEKDULU</p><h2>Ada tawaran pinjaman? Cek dulu.</h2></header>
 <ol class="three"><li><b>Berhenti</b><span>Jangan klik tautan. Jangan kirim uang, KTP, atau kode OTP.</span></li><li><b>Cek</b><span>Tanyakan nama perusahaannya ke OJK 157 atau WhatsApp 081 157 157 157.</span></li><li><b>Cerita</b><span>Bicarakan dengan orang yang Anda percaya sebelum setuju.</span></li></ol>
 <div class="sheet-2"><section><h3>Sebelum setuju, pastikan:</h3><ul class="boxes"><li>Nama dan alamat perusahaan jelas</li><li>Izinnya sudah dicek ke OJK</li><li>Yang menghubungi memang perusahaan itu</li><li>Tahu berapa rupiah yang diterima</li><li>Tahu berapa rupiah yang harus dibayar</li><li>Tahu tanggal jatuh temponya</li><li>Aplikasi tidak meminta kontak atau foto</li><li>Cicilannya sanggup dibayar dari sisa uang</li></ul></section>
@@ -1707,7 +1727,7 @@ self.CekMulai();
   function show(file, hash) {
     const t = page(file); if (!t) return;
     document.body.className = t.dataset.cls; main.replaceChildren(t.content.cloneNode(true));
-    const on = file.startsWith('modul-') ? 'belajar.html' : file;
+    const on = t.dataset.nav;
     document.querySelectorAll('.top nav a').forEach((a) => { if (a.getAttribute('href') === on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     menu.open = false; self.CekMulai();
     const at = hash && document.getElementById(hash);

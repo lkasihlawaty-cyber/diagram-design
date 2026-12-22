@@ -90,8 +90,11 @@ const tests = {
   },
   async 'beranda: menu HP dan pesan yang bisa diperiksa'() {
     const c = await ctx(), p = await open(c, 'index.html');
-    await p.locator('.menu summary').click(); assert.equal(await p.locator('.menu a:visible').count(), 8); await p.locator('.menu summary').click();
+    await p.locator('.menu summary').click(); assert.equal(await p.locator('.menu a:visible').count(), 5); await p.locator('.menu summary').click();
     const seen = new Set(); for (let i = 0; i < 5; i++) { await p.locator('.mark').nth(i).click(); seen.add(await p.locator('.clue').innerText()); } assert.equal(seen.size, 5);
+    await p.fill('#pesan', 'Selamat, pinjaman pasti cair! Transfer biaya admin dulu'); await p.getByRole('button', { name: 'Periksa pesan' }).click();
+    const out = p.locator('[data-scan-out]'); assert.ok(await out.locator('mark').count() >= 2); assert.equal(await p.locator('.phone').isVisible(), false);
+    await p.getByRole('button', { name: 'Kosongkan' }).click(); assert.equal(await out.isVisible(), false); assert.ok(await p.locator('.phone').isVisible());
   },
   async 'periksa pesan: stabilo, penjelasan, langkah berikutnya, kode HTML tidak dijalankan'() {
     const c = await ctx(), p = await open(c, 'periksa-pesan.html'), go = () => p.getByRole('button', { name: 'Periksa pesan' }).click(), out = p.locator('[data-scan-out]');
@@ -121,10 +124,10 @@ const tests = {
     h.on('pageerror', (e) => errs.push(e.message)); await h.route('https://fonts.*/**', (r) => r.abort());
     await h.setContent('<iframe sandbox="allow-scripts allow-popups" style="width:100%;height:760px;border:0"></iframe>');
     await h.evaluate((x) => { document.querySelector('iframe').srcdoc = x; }, code);
-    const f = h.frameLocator('iframe'), menu = async (n) => { await f.locator('.menu summary').click(); await f.locator('.menu nav').getByRole('link', { name: n, exact: true }).click(); };
-    await menu('Kuis'); for (const [i, q] of quiz.entries()) { await answer(f.locator('[data-step]').nth(i), right(q)); await f.locator('.stepnav .main').click(); } assert.equal(await f.locator('[data-score]').innerText(), '10 dari 10 jawaban tepat');
-    await menu('Kalkulator'); await f.locator('#pokok').fill('2000000'); await f.getByRole('button', { name: 'Hitung' }).click(); assert.equal(await f.locator('[data-v=biaya]').innerText(), 'Rp230.000');
-    await menu('Periksa Pesan'); await f.locator('#pesan').fill('pasti cair'); await f.getByRole('button', { name: 'Periksa pesan' }).click(); assert.equal(await f.locator('[data-marked] mark').count(), 1);
+    const f = h.frameLocator('iframe'), menu = async (n) => { await f.locator('.menu summary').click(); await f.locator('.menu nav').getByRole('link', { name: n, exact: true }).click(); }, foot = (n) => f.locator('.foot nav').getByRole('link', { name: n, exact: true }).click();
+    await foot('Kuis'); for (const [i, q] of quiz.entries()) { await answer(f.locator('[data-step]').nth(i), right(q)); await f.locator('.stepnav .main').click(); } assert.equal(await f.locator('[data-score]').innerText(), '10 dari 10 jawaban tepat');
+    await foot('Kalkulator biaya'); await f.locator('#pokok').fill('2000000'); await f.getByRole('button', { name: 'Hitung' }).click(); assert.equal(await f.locator('[data-v=biaya]').innerText(), 'Rp230.000');
+    await foot('Periksa Pesan'); await f.locator('#pesan').fill('pasti cair'); await f.getByRole('button', { name: 'Periksa pesan' }).click(); assert.equal(await f.locator('[data-marked] mark').count(), 1);
     await f.locator('[data-found] a').click(); assert.match(await f.locator('h1').innerText(), /tanda-tanda/i); assert.ok(await f.locator('#tanda-7').isVisible());
     await menu('Belajar'); const n = await f.locator('.mod-list h2 a').count(); assert.equal(n, 5);
     for (const t of await f.locator('template[data-page]').evaluateAll((x) => x.map((e) => e.dataset.page))) { await f.locator('body').evaluate((_, u) => { const a = document.createElement('a'); a.href = u; document.body.append(a); a.click(); a.remove(); }, t); assert.equal(await f.locator('h1').count(), 1, t); }
@@ -140,7 +143,7 @@ const tests = {
     const s = await open(c, 'skenario.html'); assert.equal(await s.locator('.scen:visible').count(), 6); await s.locator('.key summary').first().click(); assert.ok(await s.locator('.after').first().isVisible());
     const k = await open(c, 'kuis.html'); assert.equal(await k.locator('.q:visible').count(), 10);
     const l = await open(c, 'cek-sebelum-pinjam.html'); assert.equal(await l.locator('.why:visible').count(), 9); assert.equal(await l.getByRole('button', { name: 'Lihat hasil' }).count(), 0);
-    const m = await open(c, 'index.html'); await m.locator('.menu summary').click(); assert.equal(await m.locator('.menu a:visible').count(), 8);
+    const m = await open(c, 'index.html'); await m.locator('.menu summary').click(); assert.equal(await m.locator('.menu a:visible').count(), 5);
     const q = await open(c, 'periksa-pesan.html'); assert.equal(await q.locator('textarea:visible').count(), 0); assert.ok(await q.locator('.rules > div:visible').count() >= 9);
   },
 };

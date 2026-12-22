@@ -1,7 +1,6 @@
 import { site } from '../content/site.mjs';
 import { sources, stats } from '../content/sources.mjs';
-import { pageHead, waShare, refList, reviewed } from '../components.mjs';
-import { warung } from '../figures.mjs';
+import { pageHead, people, founderNote, waShare, refList, reviewed } from '../components.mjs';
 import { cite } from '../util.mjs';
 
 const ch = (name, href, note) => `<li><a href="${href}">${name}</a><span>${note}</span></li>`;
@@ -11,7 +10,7 @@ const bantuan = {
   desc: 'Kanal resmi untuk mengecek izin pinjaman online, melaporkan pinjol ilegal, menangani penipuan transfer, dan mengadukan penagihan: OJK 157, SIPASTI, IASC, LAPS SJK, polisi.',
   body: pageHead('Apa yang sedang Anda hadapi?', 'Pilih yang paling sesuai. Kami arahkan ke lembaga resmi yang menanganinya.', `
 <ul class="pick">
-<li><a href="#cek-izin">Saya mau mengecek izin</a></li><li><a href="#ilegal">Saya menemukan pinjol ilegal</a></li><li><a href="#tertipu">Uang saya telanjur ditransfer ke penipu</a></li><li><a href="#penagihan">Saya ditagih dengan cara yang buruk</a></li><li><a href="#umum">Saya punya pertanyaan lain</a></li></ul>`, 'bantuan') + cite(`
+<li><a href="#cek-izin">Saya mau mengecek izin</a></li><li><a href="#ilegal">Saya menemukan pinjol ilegal</a></li><li><a href="#tertipu">Uang saya telanjur ditransfer ke penipu</a></li><li><a href="#penagihan">Saya ditagih dengan cara yang buruk</a></li><li><a href="#umum">Saya punya pertanyaan lain</a></li></ul>`, 'teal') + cite(`
 <div class="wrap pad help-page">
 <p class="notice urgent"><strong>Merasa terancam atau dalam bahaya?</strong> Hubungi polisi di <a href="tel:110">110</a>. [[polri110]]</p>
 
@@ -52,27 +51,43 @@ const bantuan = {
 const tentang = {
   file: 'tentang.html', title: 'Tentang kami',
   desc: '#CEKDULU adalah proyek edukasi watchout, inisiatif nirlaba yang dijalankan pelajar untuk membantu masyarakat Indonesia terhindar dari pinjaman online ilegal.',
-  body: pageHead('Dibuat pelajar, untuk siapa saja', 'watchout adalah inisiatif nirlaba yang dijalankan pelajar, di bidang pelindungan keuangan dan pemberdayaan ekonomi. #CEKDULU adalah proyek pertama kami.') + cite(`
-<div class="wrap pad about"><div class="about-top">${warung}<div><h2>Visi</h2><p class="big">Indonesia di mana setiap orang, apa pun keadaan ekonominya, punya pengetahuan dan sumber daya untuk mengambil keputusan keuangan yang tepat.</p>
-<h2>Misi</h2><p>Meningkatkan kesadaran dan ketahanan keuangan masyarakat yang kurang terlayani melalui edukasi digital yang mudah diakses, keterlibatan komunitas, dan materi belajar yang praktis.</p></div></div>
+  body: pageHead('Dibuat pelajar, untuk <mark>siapa saja</mark>', 'watchout adalah inisiatif nirlaba yang dijalankan pelajar, di bidang pelindungan keuangan dan pemberdayaan ekonomi. #CEKDULU adalah proyek pertama kami.') + cite(`
+<div class="wrap pad about">${founderNote()}${people(`<h2>Visi</h2><p class="huge">Indonesia di mana setiap orang, apa pun keadaan ekonominya, punya pengetahuan dan sumber daya untuk mengambil keputusan keuangan yang tepat.</p>
+<h2>Misi</h2><p class="big">Meningkatkan kesadaran dan ketahanan keuangan masyarakat yang kurang terlayani melalui edukasi digital yang mudah diakses, keterlibatan komunitas, dan materi belajar yang praktis.</p>`)}
 <div class="rows">
 <section><h2>Mengapa pelindungan keuangan?</h2><div class="prose"><p>Layanan keuangan digital kini ada di hampir setiap HP. Penjelasan yang mudah dimengerti belum sebanyak itu. Survei nasional 2026 mencatat indeks literasi keuangan 72,54% di perkotaan dan 64,42% di perdesaan. [[snlik]] Kami ingin membantu memperkecil jarak itu.</p></div></section>
 <section><h2>Mengapa mulai dari pinjol ilegal?</h2><div class="prose"><p>Karena masalahnya dekat dan bisa dicegah. Dari 48.047 pengaduan yang diterima Satgas PASTI pada Januari sampai November 2026, 43.229 di antaranya tentang pinjaman online ilegal. [[pasti]] Banyak kerugian bisa dihindari dengan satu kebiasaan sederhana: cek dulu.</p></div></section>
 <section><h2>Siapa yang ingin kami bantu?</h2><div class="prose"><ul class="ticks"><li>Keluarga berpenghasilan rendah</li><li>Pekerja informal, seperti buruh harian, pengemudi, dan asisten rumah tangga</li><li>Pedagang kecil</li><li>Siapa pun yang memakai layanan keuangan digital tetapi belum pernah mendapat penjelasannya</li></ul></div></section>
 <section><h2>Cara kami mengajar</h2><div class="prose"><p><strong>Berlatih, bukan menghafal.</strong> Setiap modul punya cerita, contoh hitungan, dan soal. <strong>Tanpa menghakimi.</strong> Orang meminjam karena punya kebutuhan nyata, dan kami menghormati itu. <strong>Bisa dibawa pulang.</strong> Ringkasannya <a href="lembar.html">tersedia untuk dicetak</a>.</p></div></section>
 <section><h2>Janji kami soal isi</h2><div class="prose"><p>Setiap angka dan aturan disertai sumber yang bisa Anda buka. Kami mengutamakan OJK dan lembaga negara, mencantumkan tanggal pemeriksaan, dan tidak mengarang angka. Kami tidak merekomendasikan pemberi pinjaman mana pun dan tidak menerima bayaran untuk itu.</p></div></section>
-<section><h2 id="mitra">Bekerja sama</h2><div class="prose"><p>Kami terbuka bekerja sama dengan sekolah, karang taruna, PKK, koperasi, rumah ibadah, dan organisasi masyarakat. Contohnya:</p>
-<ul class="ticks"><li>Sesi belajar bersama untuk 20 sampai 30 warga</li><li>Pembagian lembar ringkasan di posyandu, pasar, atau balai warga</li><li>Pemeriksaan isi oleh praktisi keuangan atau hukum</li></ul>
-<p>${site.contactEmail ? `Hubungi kami di <a href="mailto:${site.contactEmail}">${site.contactEmail}</a>.` : 'Alamat kontak kemitraan akan kami umumkan di halaman ini. Sementara itu, semua materi di situs ini boleh langsung dipakai untuk kegiatan belajar di komunitas Anda.'}</p></div></section>
+<section><h2 id="mitra">Bekerja sama</h2><div class="prose"><p>Kami terbuka bekerja sama dengan sekolah, karang taruna, PKK, koperasi, rumah ibadah, dan organisasi masyarakat. <a href="mitra.html">Lihat contoh sesi belajar bersama</a>.</p></div></section>
 <section><h2 id="privasi">Privasi</h2><div class="prose"><p>Tidak ada akun, formulir pendaftaran, iklan, atau pelacak di situs ini. Jawaban kuis, angka kalkulator, dan pesan yang Anda periksa hanya diproses di HP Anda. Tombol “Dengarkan” memakai suara bawaan peramban Anda. Satu-satunya yang disimpan adalah catatan modul yang sudah Anda selesaikan, di peramban Anda sendiri, dan bisa dihapus dari <a href="belajar.html">Pusat belajar</a>.</p></div></section>
 <section><h2>Yang perlu diketahui</h2><div class="prose"><p class="notice">Kami bukan lembaga pemerintah, firma hukum, lembaga keuangan, atau penasihat keuangan, dan tidak berafiliasi dengan OJK. Isi situs ini untuk belajar dan tidak menggantikan nasihat profesional atau informasi resmi.</p></div></section>
 </div></div>`),
 };
 
+const mitra = {
+  file: 'mitra.html', title: 'Untuk komunitas dan sekolah',
+  desc: 'Contoh sesi belajar satu jam tentang pinjaman online ilegal untuk PKK, karang taruna, sekolah, koperasi, dan rumah ibadah. Materinya gratis dan siap dipakai.',
+  body: pageHead('Satu jam, satu RT, <mark>lebih siap.</mark>', 'Untuk PKK, karang taruna, sekolah, koperasi, rumah ibadah, dan organisasi masyarakat. Semua materi boleh dipakai gratis.', '<p class="acts"><a class="btn main" href="lembar.html">Ambil lembar ringkasan</a></p>') + `
+<div class="wrap pad"><h2>Contoh sesi untuk 20 sampai 30 warga</h2><p class="under">Ini usulan, bukan aturan. Silakan ubah sesuai waktu dan peserta Anda.</p>
+<ol class="hour">
+<li><b>10 menit</b><div><h3>Baca satu pesan bersama</h3><p>Tampilkan <a href="skenario.html">skenario pertama</a>. Tanya peserta: apa yang akan Anda lakukan? Belum perlu dijawab.</p></div></li>
+<li><b>20 menit</b><div><h3>Kenali tujuh tanda</h3><p>Pakai <a href="modul-2-mengenali-tanda-tanda.html">Modul 2</a>. Minta peserta menyebut kalimat yang pernah mereka dengar sendiri.</p></div></li>
+<li><b>15 menit</b><div><h3>Berlatih dalam kelompok kecil</h3><p>Setiap kelompok mendapat satu skenario, lalu menceritakan pilihannya kepada yang lain.</p></div></li>
+<li><b>10 menit</b><div><h3>Simpan nomor yang benar</h3><p>Bersama-sama simpan <a href="bantuan.html">Kontak OJK 157</a> dan kenali kapan menghubungi SIPASTI, IASC, atau polisi.</p></div></li>
+<li><b>5 menit</b><div><h3>Bawa pulang</h3><p>Bagikan <a href="lembar.html">lembar ringkasan</a> untuk ditempel di rumah.</p></div></li></ol>
+<div class="rows">
+<section><h2>Yang perlu disiapkan</h2><div class="prose"><ul class="ticks"><li>Satu HP atau laptop, lebih baik dengan proyektor</li><li>Lembar ringkasan yang sudah dicetak, satu per keluarga</li><li>Seseorang yang dikenal warga untuk memandu</li></ul></div></section>
+<section><h2>Yang perlu dijaga</h2><div class="prose"><p>Jangan minta peserta menceritakan utangnya di depan umum. Kalau ada yang ingin bercerita, bicaralah berdua setelah acara, lalu arahkan ke <a href="bantuan.html">kanal resmi</a>.</p><p>Jangan mengumpulkan foto KTP, nomor rekening, atau dokumen pinjaman siapa pun.</p></div></section>
+<section><h2>Yang kami harapkan dari Anda</h2><div class="prose"><p>Kabar tentang bagian mana yang membingungkan warga. Kami juga mencari praktisi keuangan atau hukum yang bersedia memeriksa isi situs ini.</p>
+<p>${site.contactEmail ? `Tulis kepada kami di <a href="mailto:${site.contactEmail}">${site.contactEmail}</a>.` : 'Alamat kontak kemitraan akan kami umumkan di halaman ini. Sementara itu, semua materi boleh langsung dipakai.'}</p></div></section></div></div>`,
+};
+
 const sumber = {
   file: 'sumber.html', title: 'Sumber dan data',
   desc: 'Semua sumber yang dipakai #CEKDULU beserta tanggal terbitnya, dan penjelasan apa yang sebenarnya diukur oleh setiap angka.',
-  body: pageHead('Sumber dan data', 'Dari mana informasi kami berasal, dan cara membaca angkanya dengan benar.', '', 'cek') + cite(`
+  body: pageHead('Sumber dan <mark>data</mark>', 'Dari mana informasi kami berasal, dan cara membaca angkanya dengan benar.') + cite(`
 <div class="wrap pad"><h2>Membaca angka dengan hati-hati</h2>
 <div class="stats">${stats.map((s) => `<article><p class="num">${s.value}</p><h3>${s.label}</h3><p class="meta">${s.period}</p><p>${s.means}</p><p><strong>Yang tidak ditunjukkan:</strong> ${s.not}</p><p>[[${s.source}]]</p></article>`).join('')}</div>
 <h2>Daftar sumber</h2>${refList(Object.keys(sources))}
@@ -94,4 +109,4 @@ const nf = {
   file: '404.html', title: 'Halaman tidak ditemukan', desc: 'Halaman yang Anda cari tidak ada.',
   body: pageHead('Halaman ini tidak ditemukan', 'Mungkin alamatnya salah ketik atau halamannya sudah pindah.', '<p class="acts"><a class="btn main" href="index.html">Ke beranda</a><a class="btn line" href="bantuan.html">Cari bantuan resmi</a></p>'),
 };
-export default (preview) => [bantuan, tentang, sumber, lembar(preview), nf];
+export default (preview) => [bantuan, mitra, tentang, sumber, lembar(preview), nf];

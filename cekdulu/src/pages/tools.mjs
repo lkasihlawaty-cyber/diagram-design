@@ -14,7 +14,7 @@ export const samples = [
 const periksa = {
   file: 'periksa-pesan.html', title: 'Periksa Pesan', scripts: ['pesan.js', 'app.js'],
   desc: 'Tempel pesan tawaran pinjaman atau penagihan. Bagian yang perlu diperiksa langsung distabilo dan dijelaskan. Pesan tidak dikirim ke mana pun.',
-  body: pageHead('Dapat pesan mencurigakan?', 'Tempel pesannya di sini. Bagian yang perlu diperiksa akan kami stabilo dan jelaskan.', '', 'pesan') + `
+  body: pageHead('Dapat pesan <mark>mencurigakan?</mark>', 'Tempel pesannya di sini. Bagian yang perlu diperiksa akan kami stabilo dan jelaskan.', '', 'sun') + `
 <div class="wrap pad"><div class="scan js-only" data-scan>
 <form novalidate><label for="pesan">Isi pesan</label>
 <textarea id="pesan" rows="7" maxlength="4000" autocomplete="off" aria-describedby="pesan-h"></textarea>
@@ -34,8 +34,19 @@ const periksa = {
 const kamus = {
   file: 'kamus.html', title: 'Kamus istilah pinjaman',
   desc: 'Arti istilah pinjaman dalam bahasa sehari-hari: tenor, bunga flat, jatuh tempo, agunan, kode OTP, pindar, dan lainnya.',
-  body: pageHead('Kamus istilah', 'Kata-kata yang sering muncul di tawaran dan perjanjian pinjaman, dalam bahasa sehari-hari.', '', 'belajar') + cite(`
+  body: pageHead('Kamus <mark>istilah</mark>', 'Kata-kata yang sering muncul di tawaran dan perjanjian pinjaman, dalam bahasa sehari-hari.') + cite(`
 <div class="wrap pad"><dl class="gloss">${glossary.map(([t, d]) => `<div id="${t.toLowerCase().replace(/[^a-z]+/g, '-')}"><dt>${t}</dt><dd>${d}</dd></div>`).join('')}</dl>
 <div class="next-box"><h2>Masih ada kata yang tidak jelas?</h2><p>Minta pemberi pinjaman menjelaskannya secara tertulis. Kalau mereka tidak mau menjelaskan, jangan setuju dulu.</p><p class="acts"><a class="btn main" href="cek-sebelum-pinjam.html">Cek Sebelum Pinjam</a><a class="btn" href="modul-4-meminjam-dengan-bijak.html">Cara membaca perjanjian</a></p></div></div>`),
 };
-export default [periksa, kamus];
+const pusat = {
+  file: 'periksa.html', title: 'Periksa tawaran pinjaman',
+  desc: 'Pilih alat sesuai keadaan Anda: periksa pesan yang masuk, hitung biaya sebenarnya, atau jawab sembilan pertanyaan sebelum menyetujui pinjaman.',
+  body: pageHead('Sudah sampai mana <mark>tawarannya?</mark>', 'Pilih yang paling mirip dengan keadaan Anda. Kalau tidak yakin, mulai dari yang pertama.', '', 'sun') + `
+<div class="wrap pad"><ol class="stages">
+<li><h2>Baru dapat pesannya</h2><p>Lewat SMS, WhatsApp, atau media sosial. Tempel pesannya, dan bagian yang perlu diperiksa langsung distabilo.</p><a class="btn main" href="periksa-pesan.html">Periksa pesan</a></li>
+<li><h2>Sudah disebut angkanya</h2><p>Ada jumlah pinjaman, bunga, dan lama pinjaman. Lihat berapa yang benar-benar masuk dan berapa yang harus dibayar.</p><a class="btn main" href="kalkulator.html">Hitung biayanya</a></li>
+<li><h2>Hampir setuju</h2><p>Sembilan pertanyaan untuk memastikan tidak ada yang terlewat sebelum memberi data atau menandatangani apa pun.</p><a class="btn main" href="cek-sebelum-pinjam.html">Jawab pertanyaannya</a></li>
+<li><h2>Sudah telanjur</h2><p>Uang sudah dikirim, data sudah diberikan, atau mulai ditagih dengan kasar. Masih ada yang bisa dilakukan.</p><a class="btn main" href="bantuan.html">Cari bantuan resmi</a></li></ol>
+<p class="notice">Alat-alat ini membantu Anda berpikir. Tidak satu pun bisa memastikan sebuah layanan legal atau ilegal. Kepastian izin hanya ada di <a href="bantuan.html#cek-izin">kanal resmi OJK</a>.</p></div>`,
+};
+export default [pusat, periksa, kamus];
